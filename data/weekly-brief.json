@@ -1,9 +1,9 @@
 {
-  "window_start": "2026-11-21",
-  "window_end": "2026-11-27",
-  "generated_at": "2026-11-27T23:42:00-03:00",
-  "last_monitor_at": "2026-11-28T02:40:35Z",
-  "extra_checked_at": "2026-11-27T23:42:00-03:00",
+  "window_start": "2026-11-22",
+  "window_end": "2026-11-28",
+  "generated_at": "2026-11-28T19:11:07-03:00",
+  "last_monitor_at": "2026-11-28T22:10:16Z",
+  "extra_checked_at": "2026-11-28T19:11:07-03:00",
   "legislative_tracker": {
     "updated": "2026-11-27",
     "projects": [
@@ -87,6 +87,86 @@
   },
   "schedule": "Cada 3 horas en jornada hábil; fin de semana, corte diario. Horario aproximado según UTC y estación.",
   "verified": [
+    {
+      "id": "sernac-estudio-fertilidad-2026-11-26",
+      "published": "2026-11-28",
+      "title": "Estudio de SERNAC identifica barreras económicas e informativas en fertilización asistida",
+      "authority": "SERNAC",
+      "source_type": "Prensa",
+      "url": "https://chocale.cl/2026/11/sernac-alerta-por-altos-costos-y-falta-de-informacion-en-tratamientos-de-fertilidad/",
+      "topic": "Acceso y cobertura",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 0,
+      "status": "Verificado",
+      "summary": "Según la cobertura de prensa del 28 de noviembre, el estudio exploratorio difundido el 26 analizó 19 clínicas especializadas y detectó escasa transparencia de precios, costos elevados y dispersión normativa.",
+      "implications": "El diagnóstico puede alimentar medidas de transparencia y debate sobre acceso a medicina reproductiva. No implica por sí mismo ampliación de prestaciones o nuevas obligaciones regulatorias.",
+      "new_since_previous": true
+    },
+    {
+      "id": "gremios-presupuesto-salud-2027-2026-11-27",
+      "published": "2026-11-27",
+      "title": "Gremios sanitarios mantienen estado de alerta tras despacho del Presupuesto 2027",
+      "authority": "Gremios de salud · Ministerio de Salud",
+      "source_type": "Prensa",
+      "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/27/gremios-salud-cuestionan-presupuesto-minsal-2027.html",
+      "topic": "Presupuesto y financiamiento",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 12,
+      "status": "Verificado",
+      "summary": "Diario Concepción informó el 27 de noviembre que organizaciones de trabajadores de salud cuestionaron la suficiencia de los recursos sectoriales y advirtieron que mantienen un estado de alerta. La discusión se produce después de la recuperación de recursos para la Ley Ricarte Soto durante la tramitación presupuestaria.",
+      "implications": "Persiste riesgo de conflictividad gremial y presión por suficiencia financiera y ejecución de recursos. Las declaraciones no equivalen a un paro confirmado ni a una nueva modificación presupuestaria.",
+      "new_since_previous": true
+    },
+    {
+      "id": "minsal-directorio-normativa-medicamentos-2026-11-27",
+      "published": "2026-11-27",
+      "title": "Minsal publica página de referencia de normativa farmacéutica y agenda regulatoria 2026–2028",
+      "authority": "Ministerio de Salud",
+      "source_type": "Fuente oficial",
+      "url": "https://www.minsal.cl/normativas-de-medicamentos/",
+      "topic": "Medicamentos y seguridad",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 3,
+      "status": "Verificado",
+      "summary": "La página fechada el 27 de noviembre reúne la política de medicamentos, legislación y documentos regulatorios, incluida la Resolución Exenta 896/2026 sobre la agenda del grupo coordinador de regulación de medicamentos, dispositivos médicos y cosméticos para 2026–2028.",
+      "implications": "Facilita el seguimiento de iniciativas regulatorias farmacéuticas. La fecha corresponde a la publicación de la página; no acredita la dictación de una resolución nueva ese día.",
+      "new_since_previous": true
+    },
+    {
+      "id": "minsal-influenza-a-vigilancia-2026-11-27",
+      "published": "2026-11-27",
+      "title": "Minsal refuerza vigilancia y gestión clínica ante aumento de influenza A",
+      "authority": "Ministerio de Salud · ISP",
+      "source_type": "Fuente oficial",
+      "url": "https://www.minsal.cl/minsal-informa-aumento-de-circulacion-de-influenza-a-y-refuerza-llamado-a-la-prevencion/",
+      "topic": "Actualidad sanitaria",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 0,
+      "status": "Verificado",
+      "summary": "El Minsal instruyó a seremis y servicios de salud reforzar la vigilancia y gestión clínica. En la semana epidemiológica 46 (15–21 de noviembre), la positividad global de virus respiratorios fue 52,3%; influenza A representó el 27,0% de las muestras positivas y la tasa de notificación de enfermedad tipo influenza alcanzó 58,8 por 100.000 habitantes. La cobertura nacional de vacunación llegó a 80,32%.",
+      "implications": "La instrucción aumenta la relevancia de la preparación asistencial y la vigilancia de demanda respiratoria. No constituye un cambio de cobertura GES ni una modificación de registro sanitario.",
+      "new_since_previous": true
+    },
+    {
+      "id": "isp-calor-riesgo-ocupacional-2026-11-27",
+      "published": "2026-11-27",
+      "title": "ISP reúne a instituciones para abordar riesgos ocupacionales por temperaturas extremas",
+      "authority": "Instituto de Salud Pública de Chile",
+      "source_type": "Fuente oficial",
+      "url": "https://www.ispch.cl/noticia/isp-realizo-el-conversatorio-temperaturas-extremas-en-el-trabajo-acciones-y-desafios-desde-la-institucionalidad-y-los-organismos-administradores/",
+      "topic": "Actualidad sanitaria",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 0,
+      "status": "Verificado",
+      "summary": "El Departamento de Salud Ocupacional del ISP informó sobre un encuentro con organismos públicos y administradores para revisar evidencia y desafíos de prevención de riesgos asociados al calor en sectores como construcción, agricultura, transporte y minería.",
+      "implications": "Señal de coordinación técnica y prevención de riesgos laborales; no se identificó en el comunicado una nueva norma obligatoria.",
+      "new_since_previous": true
+    },
     {
       "id": "cenabast-lrs-audiencias-2026-11-26",
       "published": "2026-11-26",
@@ -490,20 +570,20 @@
   ],
   "candidates": [
     {
-      "id": "minsal-noticias-1f9deadc6307462215",
-      "published": "2026-11-27",
-      "title": "Normativas de medicamentos",
-      "authority": "Ministerio de Salud",
-      "source_type": "Fuente oficial",
-      "url": "https://www.minsal.cl/normativas-de-medicamentos",
-      "topic": "Actualidad sanitaria",
+      "id": "media-portal-red-salud-5d720e29055e6f963b",
+      "published": "2026-11-28",
+      "title": "Columna de opinión | “Ya me siento bien”: Experto advierte sobre el riesgo oculto de abandonar el tratamiento con medicamentos antes de tiempo",
+      "authority": "Portal Red Salud",
+      "source_type": "Prensa",
+      "url": "https://portalredsalud.cl/2026/11/28/columna-de-opinion-ya-me-siento-bien-experto-advierte-sobre-el-riesgo-oculto-de-abandonar-el-tratamiento-con-medicamentos-antes-de-tiempo",
+      "topic": "Prensa especializada",
       "vote_result": "",
       "vote_totals": "",
       "score": 3,
       "status": "Pendiente de revisión",
       "summary": "",
       "implications": "",
-      "new_since_previous": false
+      "new_since_previous": true
     },
     {
       "id": "media-portal-red-salud-d4bd294d65500b9928",
@@ -532,22 +612,6 @@
       "vote_result": "",
       "vote_totals": "",
       "score": 3,
-      "status": "Pendiente de revisión",
-      "summary": "",
-      "implications": "",
-      "new_since_previous": false
-    },
-    {
-      "id": "minsal-noticias-0bbc8b049ce8a5cc0d",
-      "published": "2026-11-27",
-      "title": "Minsal informa aumento de circulación de Influenza A y refuerza llamado a la prevención",
-      "authority": "Ministerio de Salud",
-      "source_type": "Fuente oficial",
-      "url": "https://www.minsal.cl/minsal-informa-aumento-de-circulacion-de-influenza-a-y-refuerza-llamado-a-la-prevencion",
-      "topic": "Actualidad sanitaria",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 0,
       "status": "Pendiente de revisión",
       "summary": "",
       "implications": "",
@@ -658,7 +722,7 @@
       "name": "Cenabast",
       "url": "https://www.cenabast.cl/feed/",
       "status": "ok",
-      "items_seen": 9,
+      "items_seen": 8,
       "errors": []
     },
     {
@@ -693,14 +757,14 @@
       "name": "Cooperativa",
       "url": "https://www.cooperativa.cl/noticias/site/tax/port/all/rss____1.xml",
       "status": "ok",
-      "items_seen": 2,
+      "items_seen": 3,
       "errors": []
     },
     {
       "name": "Diario El Día",
       "url": "https://www.diarioeldia.cl/rss/salud/",
       "status": "ok",
-      "items_seen": 3,
+      "items_seen": 4,
       "errors": []
     },
     {
@@ -720,11 +784,9 @@
     {
       "name": "FENPOF Chile",
       "url": "https://fenpof.cl/feed/",
-      "status": "error",
+      "status": "ok",
       "items_seen": 0,
-      "errors": [
-        "HTTP Error 415: Unsupported Media Type"
-      ]
+      "errors": []
     },
     {
       "name": "ISP · Publicaciones oficiales",
@@ -752,11 +814,9 @@
     {
       "name": "Colegio de Enfermeras de Chile",
       "url": "https://colegiodeenfermeras.cl/feed/",
-      "status": "error",
+      "status": "ok",
       "items_seen": 0,
-      "errors": [
-        "HTTP Error 415: Unsupported Media Type"
-      ]
+      "errors": []
     },
     {
       "id": "diario-oficial-ediciones",
@@ -764,13 +824,13 @@
       "url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php",
       "status": "ok",
       "dates_checked": [
+        "2026-11-28",
         "2026-11-27",
         "2026-11-26",
         "2026-11-25",
         "2026-11-24",
         "2026-11-23",
-        "2026-11-22",
-        "2026-11-21"
+        "2026-11-22"
       ],
       "errors": [],
       "items_seen": 1
@@ -815,6 +875,11 @@
     }
   ],
   "all_ids": [
+    "sernac-estudio-fertilidad-2026-11-26",
+    "gremios-presupuesto-salud-2027-2026-11-27",
+    "minsal-directorio-normativa-medicamentos-2026-11-27",
+    "minsal-influenza-a-vigilancia-2026-11-27",
+    "isp-calor-riesgo-ocupacional-2026-11-27",
     "cenabast-lrs-audiencias-2026-11-26",
     "castro-salida-comite-socialismo-democratico-2026-11-26",
     "supersalud-ip9551-oftalmologia-2026-11-26",
@@ -840,10 +905,9 @@
     "isp-ram-esavi-base-2026-11-23",
     "supersalud-re-13656-2026-11-23",
     "minsal-revision-orientaciones-hormonizacion-2026-11-22",
-    "minsal-noticias-1f9deadc6307462215",
+    "media-portal-red-salud-5d720e29055e6f963b",
     "media-portal-red-salud-d4bd294d65500b9928",
     "media-portal-red-salud-36ab6ff0e822493e4f",
-    "minsal-noticias-0bbc8b049ce8a5cc0d",
     "media-portal-red-salud-c633c98866cabcdd86",
     "minsal-noticias-cd1100eb6977d5e421"
   ]
