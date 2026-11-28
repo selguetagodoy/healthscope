@@ -1,25 +1,108 @@
 [
   {
-    "id": "cenabast-lrs-audiencias-2026-11-26",
-    "date": "2026-11-24",
-    "published": "2026-11-26",
-    "category": "acceso",
-    "authority": "Comisión de Salud del Senado · Cenabast",
-    "title": "Cenabast plantea trazabilidad diaria y ajustes de compras en la reforma de la Ley Ricarte Soto",
-    "summary": "En la audiencia del 24 de noviembre, difundida el 26 por Diario Estrategia, Cenabast expuso la concentración de proveedores para seis medicamentos de alto costo, entre ellos Trikafta, y explicó la adopción de trazabilidad GS1, ajustes al precio máximo industrial y desafíos operativos del eventual traspaso de tratamientos al GES. La comisión acordó continuar las audiencias con participación de Cenabast.",
-    "implications": "La discusión afecta el diseño futuro de compras, inventarios y acuerdos de riesgo compartido. No se aprobó el traspaso de medicamentos específicos al GES ni se ampliaron coberturas en esta sesión.",
-    "medication": "Trikafta; terapias de alto costo",
-    "topics": [
-      "Ley Ricarte Soto",
-      "GES",
-      "Cenabast",
-      "Acuerdos de riesgo compartido",
-      "Trikafta",
-      "Boletín 15.047-11"
-    ],
     "status": "Verificado",
-    "source_type": "Prensa · audiencia parlamentaria",
-    "url": "https://www.diarioestrategia.cl/texto-diario/mostrar/6109741/cenabast-comienza-ronda-audiencias-cambios-ley-ricarte-soto"
+    "medication": "",
+    "published": "2026-11-27",
+    "date": "2026-11-27",
+    "id": "minsal-influenza-a-vigilancia-2026-11-27",
+    "category": "actualidad",
+    "authority": "Ministerio de Salud · ISP",
+    "title": "Minsal refuerza vigilancia y gestión clínica ante aumento de influenza A",
+    "summary": "El Minsal instruyó a seremis y servicios de salud reforzar la vigilancia y gestión clínica. En la semana epidemiológica 46 (15–21 de noviembre), la positividad global de virus respiratorios fue 52,3%; influenza A representó el 27,0% de las muestras positivas y la tasa de notificación de enfermedad tipo influenza alcanzó 58,8 por 100.000 habitantes. La cobertura nacional de vacunación llegó a 80,32%.",
+    "implications": "La instrucción aumenta la relevancia de la preparación asistencial y la vigilancia de demanda respiratoria. No constituye un cambio de cobertura GES ni una modificación de registro sanitario.",
+    "topics": [
+      "Influenza A",
+      "Vigilancia epidemiológica",
+      "Vacunación",
+      "ISP",
+      "Minsal"
+    ],
+    "source_type": "Fuente oficial",
+    "url": "https://www.minsal.cl/minsal-informa-aumento-de-circulacion-de-influenza-a-y-refuerza-llamado-a-la-prevencion/"
+  },
+  {
+    "status": "Verificado",
+    "medication": "",
+    "published": "2026-11-27",
+    "date": "2026-11-27",
+    "id": "gremios-presupuesto-salud-2027-2026-11-27",
+    "category": "datos",
+    "authority": "Gremios de salud · Ministerio de Salud",
+    "title": "Gremios sanitarios mantienen estado de alerta tras despacho del Presupuesto 2027",
+    "summary": "Diario Concepción informó el 27 de noviembre que organizaciones de trabajadores de salud cuestionaron la suficiencia de los recursos sectoriales y advirtieron que mantienen un estado de alerta. La discusión se produce después de la recuperación de recursos para la Ley Ricarte Soto durante la tramitación presupuestaria.",
+    "implications": "Persiste riesgo de conflictividad gremial y presión por suficiencia financiera y ejecución de recursos. Las declaraciones no equivalen a un paro confirmado ni a una nueva modificación presupuestaria.",
+    "topics": [
+      "Presupuesto 2027",
+      "Gremios",
+      "APS",
+      "Ley Ricarte Soto",
+      "Financiamiento"
+    ],
+    "source_type": "Prensa",
+    "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/27/gremios-salud-cuestionan-presupuesto-minsal-2027.html"
+  },
+  {
+    "status": "Verificado",
+    "medication": "",
+    "published": "2026-11-27",
+    "date": "2026-11-27",
+    "id": "minsal-directorio-normativa-medicamentos-2026-11-27",
+    "category": "farmaceutico",
+    "authority": "Ministerio de Salud",
+    "title": "Minsal publica página de referencia de normativa farmacéutica y agenda regulatoria 2026–2028",
+    "summary": "La página fechada el 27 de noviembre reúne la política de medicamentos, legislación y documentos regulatorios, incluida la Resolución Exenta 896/2026 sobre la agenda del grupo coordinador de regulación de medicamentos, dispositivos médicos y cosméticos para 2026–2028.",
+    "implications": "Facilita el seguimiento de iniciativas regulatorias farmacéuticas. La fecha corresponde a la publicación de la página; no acredita la dictación de una resolución nueva ese día.",
+    "topics": [
+      "Medicamentos",
+      "Dispositivos médicos",
+      "Cosméticos",
+      "Agenda regulatoria",
+      "GTCA",
+      "Resolución 896/2026"
+    ],
+    "source_type": "Fuente oficial",
+    "url": "https://www.minsal.cl/normativas-de-medicamentos/"
+  },
+  {
+    "status": "Verificado",
+    "medication": "",
+    "published": "2026-11-27",
+    "date": "2026-11-27",
+    "id": "isp-calor-riesgo-ocupacional-2026-11-27",
+    "category": "actualidad",
+    "authority": "Instituto de Salud Pública de Chile",
+    "title": "ISP reúne a instituciones para abordar riesgos ocupacionales por temperaturas extremas",
+    "summary": "El Departamento de Salud Ocupacional del ISP informó sobre un encuentro con organismos públicos y administradores para revisar evidencia y desafíos de prevención de riesgos asociados al calor en sectores como construcción, agricultura, transporte y minería.",
+    "implications": "Señal de coordinación técnica y prevención de riesgos laborales; no se identificó en el comunicado una nueva norma obligatoria.",
+    "topics": [
+      "Salud ocupacional",
+      "Cambio climático",
+      "Prevención",
+      "ISP"
+    ],
+    "source_type": "Fuente oficial",
+    "url": "https://www.ispch.cl/noticia/isp-realizo-el-conversatorio-temperaturas-extremas-en-el-trabajo-acciones-y-desafios-desde-la-institucionalidad-y-los-organismos-administradores/"
+  },
+  {
+    "status": "Verificado",
+    "medication": "",
+    "published": "2026-11-28",
+    "date": "2026-11-26",
+    "id": "sernac-estudio-fertilidad-2026-11-26",
+    "category": "acceso",
+    "authority": "SERNAC",
+    "title": "Estudio de SERNAC identifica barreras económicas e informativas en fertilización asistida",
+    "summary": "Según la cobertura de prensa del 28 de noviembre, el estudio exploratorio difundido el 26 analizó 19 clínicas especializadas y detectó escasa transparencia de precios, costos elevados y dispersión normativa.",
+    "implications": "El diagnóstico puede alimentar medidas de transparencia y debate sobre acceso a medicina reproductiva. No implica por sí mismo ampliación de prestaciones o nuevas obligaciones regulatorias.",
+    "topics": [
+      "Fertilización asistida",
+      "SERNAC",
+      "Precios",
+      "Clínicas",
+      "Acceso"
+    ],
+    "source_type": "Prensa",
+    "url": "https://chocale.cl/2026/11/sernac-alerta-por-altos-costos-y-falta-de-informacion-en-tratamientos-de-fertilidad/"
   },
   {
     "id": "pnl-reunion-minsal-2026-11-26",
@@ -44,50 +127,6 @@
     "url": "https://www.emol.com/noticias/Nacional/2026/11/26/1218274/libertarios-reunion-chomali-hormonizacion.html"
   },
   {
-    "id": "isp-terapias-avanzadas-ops-2026-11-24",
-    "date": "2026-11-24",
-    "published": "2026-11-24",
-    "category": "acceso",
-    "authority": "Instituto de Salud Pública de Chile · OPS",
-    "title": "ISP participa en encuentro regional sobre acceso sostenible a terapias avanzadas",
-    "summary": "El ISP informó su participación en el encuentro de São Paulo, realizado entre el 18 y el 20 de noviembre y organizado por la OPS con apoyo de la AECID. La instancia abordó barreras y recomendaciones para el acceso equitativo y sostenible a terapias avanzadas en América Latina y el Caribe.",
-    "implications": "La participación chilena constituye una señal de seguimiento para la evaluación, regulación y financiamiento de terapias innovadoras, incluidas las aplicables a enfermedades poco frecuentes. No representa por sí sola una autorización sanitaria, incorporación a GES o Ley Ricarte Soto ni un nuevo mecanismo de financiamiento.",
-    "medication": "Terapias avanzadas",
-    "topics": [
-      "Terapias avanzadas",
-      "Terapia génica",
-      "Enfermedades poco frecuentes",
-      "Acceso",
-      "Evaluación de tecnologías sanitarias",
-      "OPS",
-      "ISP"
-    ],
-    "status": "Verificado",
-    "source_type": "Fuente oficial",
-    "url": "https://www.ispch.cl/noticia/isp-participo-del-encuentro-regional-sobre-diagnostico-del-acceso-a-terapias-avanzadas-en-america-latina-y-el-caribe/"
-  },
-  {
-    "id": "minsal-educacion-prevencion-suicidio-2026-11-24",
-    "date": "2026-11-24",
-    "published": "2026-11-24",
-    "category": "actualidad",
-    "authority": "Ministerio de Salud · Ministerio de Educación",
-    "title": "Más de 20 instituciones de educación superior se suman a la estrategia nacional de prevención del suicidio",
-    "summary": "Salud y Educación anunciaron un convenio con instituciones de educación superior para fortalecer la detección temprana, el acompañamiento y la derivación a las redes asistenciales, en el marco de la estrategia nacional 2026–2035.",
-    "implications": "El acuerdo refuerza la coordinación territorial y la formación de equipos universitarios en salud mental. Es un hito de implementación intersectorial, no una nueva garantía de cobertura ni una asignación presupuestaria específica.",
-    "medication": "",
-    "topics": [
-      "Salud mental",
-      "Prevención del suicidio",
-      "Educación superior",
-      "Estrategia nacional 2026–2035",
-      "Red asistencial"
-    ],
-    "status": "Verificado",
-    "source_type": "Fuente oficial",
-    "url": "https://www.minsal.cl/salud-y-educacion-sellan-compromiso-con-casas-de-estudio-para-sumarse-activamente-a-la-estrategia-para-la-prevencion-del-suicidio/"
-  },
-  {
     "id": "castro-salida-comite-socialismo-democratico-2026-11-26",
     "date": "2026-11-26",
     "published": "2026-11-26",
@@ -108,951 +147,6 @@
     "status": "Verificado",
     "source_type": "Prensa",
     "url": "https://puranoticia.pnt.cl/nacional/senador-saavedra-confirma-salida-de-juan-luis-castro-de-la-presidencia-del"
-  },
-  {
-    "id": "congreso-despacho-final-presupuesto-salud-2027-2026-11-25",
-    "date": "2026-11-25",
-    "published": "2026-11-25",
-    "category": "datos",
-    "authority": "Congreso Nacional",
-    "title": "Congreso despacha Presupuesto 2027: se recuperan recursos para Ley Ricarte Soto y Hospital Digital",
-    "summary": "El Senado ratificó el informe de la Comisión Mixta el 25 de noviembre, completando la tramitación del boletín 18.702-05, según información de prensa. En Salud, durante la tramitación se repuso el aporte fiscal de $28.208 millones al Fondo de Alto Costo y se redujeron en $22.744 millones sus transferencias a Fonasa; el ajuste combinado informado es de $5.464 millones. El acuerdo de Mixta recupera $10.910 millones para Hospital Digital, incluidos $133 millones para el Telecomité Oncológico.",
-    "implications": "El proyecto queda listo para promulgación y publicación. La reversión del recorte fiscal inicial de Ley Ricarte Soto favorece la continuidad de tratamientos vigentes. La ampliación de coberturas GES o LRS, los acuerdos de riesgo compartido y el acceso a nuevas terapias requieren decisiones adicionales; los montos definitivos de la Partida 16 deberán contrastarse con la ley publicada.",
-    "medication": "Tratamientos de alto costo",
-    "topics": [
-      "Presupuesto 2027",
-      "Partida 16",
-      "Ley Ricarte Soto",
-      "Enfermedades raras",
-      "Enfermedades poco frecuentes",
-      "GES",
-      "Fonasa",
-      "Hospital Digital",
-      "Oncología",
-      "Cenabast",
-      "ISP",
-      "Acuerdos de riesgo compartido",
-      "Boletín 18.702-05"
-    ],
-    "status": "Verificado",
-    "source_type": "Prensa · despacho legislativo",
-    "project_status": "Despachado a ley · pendiente de promulgación y publicación",
-    "url": "https://www.elmostrador.cl/noticias/pais/2026/11/25/congreso-despacha-primer-presupuesto-de-kast-tras-acuerdo-para-reponer-recursos-a-programas-sociales/",
-    "metric": {
-      "value": "5.464",
-      "unit": "millones CLP",
-      "qualification": "Ajuste combinado informado para Ley Ricarte Soto respecto del proyecto inicial; no es el saldo total del fondo"
-    }
-  },
-  {
-    "id": "supersalud-re-13656-2026-11-23",
-    "date": "2026-11-20",
-    "published": "2026-11-23",
-    "category": "legislacion",
-    "authority": "Superintendencia de Salud",
-    "title": "Superintendencia rechaza reposición de Nueva Masvida contra instrucción sobre licencias médicas",
-    "summary": "La Resolución Exenta IF/N.º 13656 rechaza el recurso contra la Circular IF/N.º 535, de 14 de septiembre de 2026, que prohíbe compensar obligaciones de las ISAPRES con empleadores públicos cuyos trabajadores hagan uso de licencia médica.",
-    "implications": "Se mantiene la instrucción impugnada en el ámbito de las licencias médicas del sector público. No modifica coberturas farmacéuticas.",
-    "medication": "",
-    "topics": [
-      "Licencias médicas",
-      "ISAPRE",
-      "Resolución IF 13656",
-      "Circular IF 535"
-    ],
-    "status": "Verificado",
-    "source_type": "Resolución oficial",
-    "url": "https://www.superdesalud.gob.cl/normativa/resolucion-exenta-if-n13656-emision-20-11-2026/"
-  },
-  {
-    "id": "senado-fuero-colegios-salud-18906-13",
-    "date": "2026-11-24",
-    "published": "2026-11-24",
-    "category": "legislacion",
-    "authority": "Congreso Nacional",
-    "title": "Ingresa proyecto que propone fuero laboral para dirigentes de colegios profesionales de salud",
-    "summary": "El boletín 18.906-13, ingresado el 24 de noviembre, propone establecer fuero laboral para dirigentes de colegios profesionales del área de la salud.",
-    "implications": "Inicia la discusión legislativa sobre protección de dirigentes profesionales. No constituye una obligación vigente.",
-    "medication": "",
-    "topics": [
-      "Boletín 18.906-13",
-      "Colegios profesionales",
-      "Fuero laboral"
-    ],
-    "status": "Verificado",
-    "project_status": "Ingresado, en tramitación",
-    "source_type": "Tramitación legislativa oficial",
-    "url": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18906-13&prmID=19593"
-  },
-  {
-    "id": "minsal-linares-contrato-2026-11-24",
-    "date": "2026-11-24",
-    "published": "2026-11-24",
-    "category": "actualidad",
-    "authority": "Ministerio de Salud",
-    "title": "Contraloría toma razón del término anticipado del contrato del Hospital de Linares",
-    "summary": "MINSAL informó que la Contraloría Regional del Maule tomó razón del término unilateral y anticipado del contrato con Astaldi, tras la paralización de las obras del nuevo hospital desde julio de 2025.",
-    "implications": "El trámite permite avanzar hacia una nueva licitación de infraestructura. No acredita que el nuevo proceso haya sido publicado ni adjudicado.",
-    "medication": "",
-    "topics": [
-      "Infraestructura hospitalaria",
-      "Contraloría",
-      "Hospital de Linares",
-      "Licitaciones"
-    ],
-    "status": "Verificado",
-    "source_type": "Comunicado oficial",
-    "url": "https://www.minsal.cl/hospital-de-linares-contraloria-toma-razon-de-termino-anticipado-de-contrato-por-incumplimiento-y-despeja-el-camino-para-nueva-licitacion/"
-  },
-  {
-    "id": "minsal-hospital-dia-collipulli-2026-11-25",
-    "date": "2026-11-25",
-    "published": "2026-11-25",
-    "category": "actualidad",
-    "authority": "Ministerio de Salud",
-    "title": "MINSAL inaugura Hospital de Día de Salud Mental para adultos en Collipulli",
-    "summary": "La ministra de Salud inauguró el dispositivo de atención ambulatoria intensiva para adultos con trastornos mentales graves. Según MINSAL, el recinto comenzó a operar durante 2026.",
-    "implications": "Fortalece la oferta especializada local y busca reducir desplazamientos para acceder a atención de mayor complejidad.",
-    "medication": "",
-    "topics": [
-      "Salud mental",
-      "Red asistencial",
-      "Collipulli",
-      "Acceso territorial"
-    ],
-    "status": "Verificado",
-    "source_type": "Comunicado oficial",
-    "url": "https://www.minsal.cl/ministra-de-salud-inaugura-hospital-de-dia-de-salud-mental-para-adultos-en-collipulli/"
-  },
-  {
-    "id": "cenabast-programa-hemofilia-621-1112-lr26",
-    "date": "2026-11-19",
-    "published": "2026-11-19",
-    "category": "compras",
-    "authority": "Cenabast",
-    "title": "Cenabast publica licitación para el Programa Hemofilia por $11.164 millones",
-    "summary": "El proceso 621-1112-LR26 solicita factor VIII recombinante de 500 y 1.000 UI. El índice público basado en Mercado Público informa un monto estimado de $11.164.133.750 CLP y cierre de ofertas el 21 de diciembre de 2026.",
-    "implications": "Proceso licitatorio, no adjudicación ni cobertura nueva. Las bases y el estado actualizado se consultan en Mercado Público por el código 621-1112-LR26.",
-    "medication": "Factor VIII recombinante",
-    "topics": [
-      "Hemofilia",
-      "Factor VIII",
-      "Cenabast",
-      "621-1112-LR26",
-      "Licitaciones"
-    ],
-    "status": "Verificado",
-    "source_type": "Índice de licitaciones con datos de Mercado Público",
-    "url": "https://calza.cl/licitacion/621-1112-LR26",
-    "metric": {
-      "value": "CLP 11.164.133.750",
-      "unit": "monto estimado",
-      "qualification": "Monto informado en índice de procesos"
-    }
-  },
-  {
-    "category": "legislacion",
-    "status": "Verificado",
-    "id": "do-decreto-81-acreditacion-2026-11-24",
-    "date": "2026-11-09",
-    "published": "2026-11-24",
-    "authority": "Ministerio de Salud · Subsecretaría de Salud Pública",
-    "title": "Decreto Exento N.º 81 aprueba nuevo estándar de acreditación hospitalaria",
-    "summary": "El Diario Oficial publicó el decreto que aprueba la segunda versión del estándar de acreditación de prestadores institucionales de atención cerrada y su pauta de cotejo. El manual comprende 18 páginas y la pauta 143.",
-    "implications": "El manual y su pauta entrarán en vigor el 24 de noviembre de 2028, a los 24 meses de su publicación. En esa fecha se derogará el estándar del Decreto Exento N.º 18/2009. Hospitales y clínicas de atención cerrada disponen de ese período para preparar su adecuación.",
-    "medication": "",
-    "topics": [
-      "Acreditación",
-      "Calidad asistencial",
-      "Decreto 81/2026",
-      "CVE 2902520"
-    ],
-    "source_type": "Diario Oficial",
-    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/24/44607/01/2902520.pdf"
-  },
-  {
-    "category": "legislacion",
-    "status": "Verificado",
-    "id": "do-decreto-80-osorno-2026-11-24",
-    "date": "2026-11-09",
-    "published": "2026-11-24",
-    "authority": "Ministerio de Salud · Subsecretaría de Salud Pública",
-    "title": "Decreto Exento N.º 80 rectifica subrogación del Servicio de Salud Osorno",
-    "summary": "Corrige el tercer orden de subrogación de la dirección del Servicio de Salud Osorno: corresponde al director del Hospital Río Negro y no al del Hospital Río Bueno.",
-    "implications": "Rectificación administrativa de alcance local; no modifica el financiamiento ni las prestaciones sanitarias.",
-    "medication": "",
-    "topics": [
-      "Servicio de Salud Osorno",
-      "Decreto 80/2026",
-      "CVE 2902519"
-    ],
-    "source_type": "Diario Oficial",
-    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/24/44607/01/2902519.pdf"
-  },
-  {
-    "category": "legislacion",
-    "status": "Verificado",
-    "id": "do-decreto-67-lrs-2026-11-05",
-    "date": "2026-10-22",
-    "published": "2026-11-05",
-    "authority": "Ministerio de Salud · Subsecretaría de Salud Pública",
-    "title": "Decreto Exento N.º 67 aprueba cinco establecimientos para la red Ricarte Soto",
-    "summary": "Aprueba prestadores para esclerosis múltiple, enfermedad de Crohn, lupus eritematoso sistémico, artritis psoriásica y artritis reumatoide refractaria. El Hospital Herminda Martín de Chillán queda aprobado solo para tratamiento de lupus; los demás registros incluyen confirmación, tratamiento y seguimiento.",
-    "implications": "Modifica la red autorizada de atención, no la nómina de tratamientos cubiertos. Fonasa debe publicar el listado de prestadores aprobados y con convenio suscrito.",
-    "medication": "Ley Ricarte Soto",
-    "topics": [
-      "Ley 20.850",
-      "Red de prestadores",
-      "Decreto 67/2026",
-      "CVE 2893876"
-    ],
-    "source_type": "Diario Oficial",
-    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/05/44591/01/2893876.pdf"
-  },
-  {
-    "category": "legislacion",
-    "status": "Verificado",
-    "id": "supersalud-circular-539-2026-11-05",
-    "date": "2026-10-30",
-    "published": "2026-11-05",
-    "authority": "Superintendencia de Salud",
-    "title": "Circular IF/N.º 539 precisa plazo de notificación en urgencias GES y Ricarte Soto",
-    "summary": "Aclara desde cuándo se computa el plazo de información de pacientes en urgencia por riesgo de muerte o secuela grave en el marco GES y de la Ley 20.850.",
-    "implications": "Precisión operativa para la notificación de urgencias; no incorpora nuevas patologías o medicamentos.",
-    "medication": "GES y Ley Ricarte Soto",
-    "topics": [
-      "Circular IF 539",
-      "GES",
-      "Ley 20.850",
-      "Urgencias"
-    ],
-    "source_type": "Circular oficial",
-    "url": "https://www.superdesalud.gob.cl/normativa/circular-if-n539-emision-30-10-2026/"
-  },
-  {
-    "category": "legislacion",
-    "status": "Verificado",
-    "id": "supersalud-circular-541-2026-11-05",
-    "date": "2026-11-05",
-    "published": "2026-11-05",
-    "authority": "Superintendencia de Salud",
-    "title": "Circular IF/N.º 541 aclara cálculo del deducible CAEC",
-    "summary": "La Superintendencia precisa la determinación de la base de cálculo del deducible de la Cobertura Adicional para Enfermedades Catastróficas.",
-    "implications": "Relevante para el financiamiento de atenciones catastróficas bajo CAEC; no equivale a una ampliación del GES o de la Ley Ricarte Soto.",
-    "medication": "",
-    "topics": [
-      "CAEC",
-      "Circular IF 541",
-      "Financiamiento"
-    ],
-    "source_type": "Circular oficial",
-    "url": "https://www.superdesalud.gob.cl/normativa/circular-if-n541-emision-5-11-2026/"
-  },
-  {
-    "category": "legislacion",
-    "status": "Verificado",
-    "id": "minsal-consulta-condiciones-comerciales-2026-10-26",
-    "date": "2026-10-26",
-    "published": "2026-10-26",
-    "authority": "Ministerio de Salud",
-    "title": "MINSAL consulta actualización del formulario de condiciones comerciales de medicamentos 2026",
-    "summary": "La consulta publicada el 26 de octubre propone actualizar el formulario aprobado por Resolución Exenta 957/2024. El periodo indicado es de 30 días corridos desde la publicación.",
-    "implications": "El calendario publicado sitúa el término previsto del periodo el 25 de noviembre. La propuesta no equivale a una norma definitiva; corresponde verificar el cierre y la eventual resolución posterior.",
-    "medication": "Medicamentos en general",
-    "topics": [
-      "Condiciones comerciales",
-      "Consulta pública",
-      "Resolución 957/2024",
-      "Medicamentos"
-    ],
-    "source_type": "Consulta pública oficial",
-    "url": "https://www.minsal.cl/consultas-publicas-vigentes/"
-  },
-  {
-    "id": "camara-presupuesto-mixta-2026-11-25",
-    "date": "2026-11-25",
-    "published": "2026-11-25",
-    "category": "datos",
-    "authority": "Cámara de Diputadas y Diputados",
-    "title": "Cámara aprueba el acuerdo de la Comisión Mixta del Presupuesto 2027",
-    "summary": "Según información publicada por T13 el 25 de noviembre, la Cámara aprobó el informe de la Comisión Mixta por 113 votos a favor, 9 en contra y sin abstenciones, remitiéndolo al Senado. La Partida 16 no figuraba entre las discrepancias enviadas a Mixta el 23 de noviembre.",
-    "implications": "Se mantiene el acuerdo previo sobre Salud y los recursos para Ley Ricarte Soto. La aprobación de la Cámara no acredita por sí sola el despacho definitivo del Congreso, la promulgación ni nuevas coberturas.",
-    "medication": "Presupuesto sanitario",
-    "topics": [
-      "Presupuesto 2027",
-      "Partida 16",
-      "Ley Ricarte Soto",
-      "Boletín 18.702-05"
-    ],
-    "status": "Verificado",
-    "project_status": "Informe de Mixta aprobado por Cámara; pronunciamiento final del Senado no confirmado",
-    "source_type": "Prensa",
-    "url": "https://www.t13.cl/noticia/nacional/camara-diputados-aprueba-proyecto-presupuesto-2027-tras-acuerdo-comision-mixta-25-11-2026"
-  },
-  {
-    "id": "mixta-presupuesto-2027-despacho-2026-11-24",
-    "date": "2026-11-24",
-    "published": "2026-11-24",
-    "category": "datos",
-    "authority": "Comisión Mixta del Congreso Nacional",
-    "title": "Comisión Mixta despacha acuerdo sobre las discrepancias del Presupuesto 2027",
-    "summary": "Emol y otros medios informaron el despacho del acuerdo de la Comisión Mixta el 24 de noviembre. La Partida 16 no estaba incluida en las diez materias remitidas a esa instancia por la Cámara el día anterior.",
-    "implications": "El acuerdo no constituye una nueva reasignación sanitaria. El seguimiento del financiamiento de alto costo debe considerar el texto final y sus glosas, además de la ejecución durante 2027.",
-    "medication": "Presupuesto sanitario",
-    "topics": [
-      "Presupuesto 2027",
-      "Partida 16",
-      "Ley Ricarte Soto",
-      "Comisión Mixta"
-    ],
-    "status": "Verificado",
-    "project_status": "Acuerdo de Mixta despachado, según prensa",
-    "source_type": "Prensa",
-    "url": "https://www.emol.com/noticias/Nacional/2026/11/24/1218087/comision-mixta-despacha-presupuesto-2027.html"
-  },
-  {
-    "id": "isp-ram-esavi-base-2026-11-23",
-    "date": "2026-11-23",
-    "published": "2026-11-23",
-    "category": "datos",
-    "authority": "Instituto de Salud Pública · ANAMED",
-    "title": "El ISP publica la base anonimizada de notificaciones RAM y ESAVI desde 2014",
-    "summary": "El instituto habilitó una base descargable y de actualización periódica sobre sospechas de reacciones adversas a medicamentos y eventos supuestamente atribuibles a vacunas. La ficha técnica informa registros desde 2014 y un periodo disponible hasta octubre de 2026.",
-    "implications": "El conjunto permite investigación secundaria en farmacovigilancia; su uso requiere considerar el carácter de notificación de sospecha y las notas metodológicas del ISP.",
-    "medication": "Farmacovigilancia",
-    "topics": [
-      "RAM",
-      "ESAVI",
-      "datos abiertos"
-    ],
-    "status": "Verificado",
-    "source_type": "Base de datos pública",
-    "url": "https://www.ispch.gob.cl/noticia/el-isp-disponibiliza-la-base-de-datos-de-reportes-de-sospechas-de-reacciones-adversas-a-medicamentos-ram-y-eventos-supuestamente-atribuibles-a-vacunacion-e-inmunizacion-esavi-registrados-desde-201/"
-  },
-  {
-    "id": "minsal-revision-orientaciones-hormonizacion-2026-11-22",
-    "date": "2026-11-22",
-    "published": "2026-11-22",
-    "category": "actualidad",
-    "authority": "Ministerio de Salud",
-    "title": "MINSAL informa que continuará revisando orientaciones sobre hormonización cruzada",
-    "summary": "En un comunicado del 22 de noviembre, el Ministerio señaló que continuará revisando orientaciones técnicas y circulares relacionadas con hormonización cruzada, conforme al sentido de una indicación presentada por el Ejecutivo.",
-    "implications": "La comunicación describe un proceso de revisión ministerial; la publicación no equivale por sí misma a una nueva norma ni informa la entrada en vigencia de cambios clínicos.",
-    "medication": "",
-    "topics": [
-      "orientaciones técnicas",
-      "circulares",
-      "MINSAL"
-    ],
-    "status": "Verificado",
-    "source_type": "Comunicado ministerial",
-    "url": "https://www.minsal.cl/comunicado-de-prensa-22-de-noviembre-2026/"
-  },
-  {
-    "id": "minsal-602-trasplantes-2026-11-20",
-    "date": "2026-11-20",
-    "published": "2026-11-20",
-    "category": "actualidad",
-    "authority": "Ministerio de Salud",
-    "title": "MINSAL reporta 602 trasplantes en lo que va de 2026",
-    "summary": "El Ministerio informó 602 trasplantes realizados en el año hasta la fecha de publicación y señaló que corresponde al mayor registro desde 2000.",
-    "implications": "La cifra es un reporte institucional acumulado. La nota original entrega el contexto y el desglose asociado a la actividad de trasplantes.",
-    "medication": "",
-    "topics": [
-      "trasplantes",
-      "donación",
-      "actividad sanitaria"
-    ],
-    "status": "Verificado",
-    "source_type": "Estadística institucional",
-    "metric": {
-      "value": "602",
-      "unit": "trasplantes",
-      "qualification": "Acumulado informado por MINSAL"
-    },
-    "url": "https://www.minsal.cl/minsal-reporta-602-trasplantes-en-lo-que-va-del-ano-el-mayor-registro-desde-el-2000/"
-  },
-  {
-    "id": "cenabast-abastecimiento-115-hospitales-2026-11-09",
-    "date": "2026-11-09",
-    "published": "2026-11-09",
-    "category": "compras",
-    "authority": "Central de Abastecimiento del Sistema Nacional de Servicios de Salud · Cenabast",
-    "title": "Cenabast informa que 115 hospitales se han integrado a su sistema de abastecimiento",
-    "summary": "La Central reportó 115 hospitales conectados a la plataforma de interoperabilidad. La institución estimó que una mejor gestión de fármacos e insumos podría optimizar hasta CLP 35.000 millones en 24 meses.",
-    "implications": "El monto corresponde a una estimación institucional de optimización potencial y no a ahorros ejecutados o verificados.",
-    "medication": "Medicamentos e insumos",
-    "topics": [
-      "abastecimiento",
-      "hospitales",
-      "interoperabilidad"
-    ],
-    "status": "Verificado",
-    "source_type": "Anuncio institucional",
-    "metric": {
-      "value": "Hasta CLP 35.000 millones",
-      "unit": "estimación a 24 meses",
-      "qualification": "Proyección comunicada por Cenabast"
-    },
-    "url": "https://www.cenabast.cl/sistema-de-abastecimiento-unico-de-medicamentos-de-cenabast-permitira-optimizar-recursos-en-35-mil-millones/"
-  },
-  {
-    "id": "senado-bol-15047-11-tabla-2026-11-24",
-    "date": "2026-11-24",
-    "published": "2026-11-24",
-    "category": "legislacion",
-    "authority": "Comisión de Salud del Senado",
-    "title": "Comisión de Salud mantiene pendiente la reforma de la Ley Ricarte Soto",
-    "summary": "El registro de la sesión del 24 de noviembre consigna pendiente el proyecto que busca modificar la distribución del fondo de protección financiera de la Ley 20.850. La comisión acordó además remitir antecedentes municipales sobre atención primaria a la Comisión Mixta de Presupuestos.",
-    "implications": "El proyecto sigue en discusión; la sesión no modificó las condiciones vigentes del fondo.",
-    "medication": "Ley Ricarte Soto",
-    "topics": [
-      "Boletín 15.047-11",
-      "Ley 20.850",
-      "Comisión de Salud"
-    ],
-    "status": "Verificado",
-    "project_status": "Pendiente según acuerdo de sesión",
-    "source_type": "Sesión parlamentaria",
-    "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=sesiones_celebradas&ano=2026&comi_nombre=de+Salud&desde=0&fecha=24%2F11%2F2026&hasta=0&idcomision=195&idpunto=nada&idsesion=23231&inicio=09%3A30&legi=0&listado=2&lugar=&mo=comisiones&termino=&tipo=3"
-  },
-  {
-    "id": "isp-glp1-naiona-2026-11-18",
-    "date": "2026-11-18",
-    "published": "2026-11-18",
-    "category": "farmaceutico",
-    "authority": "Instituto de Salud Pública · ANAMED",
-    "title": "El ISP emite una nota de farmacovigilancia sobre agonistas GLP-1 y riesgo de NOIANA",
-    "summary": "El ISP informó que instruirá actualizar los folletos dirigidos a pacientes y profesionales para medicamentos con agonistas del receptor GLP-1, a raíz del riesgo de neuropatía óptica isquémica anterior no arterítica.",
-    "implications": "La autoridad comunicó una medida de actualización de información de seguridad. La nota oficial describe el alcance y la evidencia considerada.",
-    "medication": "Agonistas del receptor GLP-1",
-    "topics": [
-      "farmacovigilancia",
-      "seguridad de medicamentos",
-      "NOIANA"
-    ],
-    "status": "Verificado",
-    "source_type": "Nota de farmacovigilancia",
-    "url": "https://www.ispch.gob.cl/noticia/isp-publica-nota-de-farmacovigilancia-sobre-agonistas-del-receptor-de-glp-1-por-riesgo-de-neuropatia-optica-isquemica-anterior-no-arteritica/"
-  },
-  {
-    "id": "minsal-estrategia-cancer-cervicouterino-100-comunas-2026-11-17",
-    "date": "2026-11-17",
-    "published": "2026-11-17",
-    "category": "acceso",
-    "authority": "Ministerio de Salud",
-    "title": "MINSAL amplía a 100 comunas una estrategia de detección precoz del cáncer cervicouterino en APS",
-    "summary": "MINSAL anunció que las 100 comunas que tenían APS Universal se sumarán a la estrategia de pesquisa en consultorios y CESFAM. La ministra indicó que 128 comunas tendrán disponibilidad del examen de VPH en 2027; el plan incorpora una modalidad de autotest.",
-    "implications": "La nota describe una expansión progresiva de pesquisa y disponibilidad del examen. El anuncio no acredita por sí solo el inicio operativo en cada comuna.",
-    "medication": "",
-    "topics": [
-      "cáncer cervicouterino",
-      "atención primaria",
-      "detección precoz"
-    ],
-    "status": "Verificado",
-    "source_type": "Anuncio ministerial",
-    "metric": {
-      "value": "100",
-      "unit": "comunas",
-      "qualification": "Cobertura anunciada de la estrategia"
-    },
-    "url": "https://www.minsal.cl/ministerio-de-salud-amplia-a-100-comunas-la-estrategia-de-deteccion-precoz-del-cancer-cervicouterino-en-la-aps/"
-  },
-  {
-    "id": "isp-darzalex-sin-registro-2026-11-16",
-    "date": "2026-11-16",
-    "published": "2026-11-16",
-    "category": "farmaceutico",
-    "authority": "Instituto de Salud Pública · ANAMED",
-    "title": "El ISP alerta sobre un producto comercializado como Darzalex 400 mg / 20 mL sin registro sanitario",
-    "summary": "La alerta del ISP del 16 de noviembre se refiere a un producto ofrecido como Darzalex 400 mg / 20 mL y clasificado por la autoridad en la categoría de falsificados o sin registro sanitario.",
-    "implications": "El aviso de seguridad identifica el producto objeto de la alerta. Consulta la publicación del ISP para revisar los detalles y las recomendaciones oficiales.",
-    "medication": "Producto comercializado como Darzalex",
-    "topics": [
-      "alerta sanitaria",
-      "producto sin registro",
-      "daratumumab"
-    ],
-    "status": "Verificado",
-    "source_type": "Alerta sanitaria",
-    "url": "https://www.ispch.gob.cl/alerta/alerta-de-productos-farmaceuticos-sin-registro-falsificados-alerta-a-la-comunidad-sobre-el-producto-comercializado-como-darzalex-400-mg-20-ml/"
-  },
-  {
-    "id": "isp-ondansetron-retiro-2026-11-13",
-    "date": "2026-11-13",
-    "published": "2026-11-13",
-    "category": "farmaceutico",
-    "authority": "Instituto de Salud Pública · ANAMED",
-    "title": "El ISP publica la alerta de retiro N.º 36/26 para ondansetrón inyectable de Vitafarma",
-    "summary": "La alerta publicada el 13 de noviembre se refiere a una solución inyectable de ondansetrón 8 mg / 4 mL de Vitafarma S.A. Los detalles del retiro se encuentran en el documento del ISP.",
-    "implications": "El registro identifica el producto y remite a la alerta primaria para confirmar lotes, alcance y motivo del retiro.",
-    "medication": "Ondansetrón",
-    "topics": [
-      "retiro del mercado",
-      "alerta 36/26",
-      "Vitafarma"
-    ],
-    "status": "Verificado",
-    "source_type": "Alerta de retiro del mercado",
-    "url": "https://www.ispch.gob.cl/alerta/alerta-de-retiro-del-mercado-n36-26-del-producto-farmaceutico-ondansetron-solucion-inyectable-8mg-4-ml-de-vitafarma-s-a/"
-  },
-  {
-    "id": "isp-cefazolina-retiro-2026-11-10",
-    "date": "2026-11-10",
-    "published": "2026-11-10",
-    "category": "farmaceutico",
-    "authority": "Instituto de Salud Pública · ANAMED",
-    "title": "El ISP comunica el retiro voluntario de un lote de cefazolina inyectable de Difem",
-    "summary": "El ISP publicó la alerta N.º 34/26 para cefazolina polvo para solución inyectable 1 g. La nota informativa atribuye la medida a la notificación del titular por la presencia de un cuerpo extraño en una unidad del producto.",
-    "implications": "La alerta se refiere al producto y lote señalados en la fuente; el alcance debe consultarse en la ficha oficial y su nota asociada.",
-    "medication": "Cefazolina",
-    "topics": [
-      "retiro del mercado",
-      "alerta 34/26",
-      "Difem"
-    ],
-    "status": "Verificado",
-    "source_type": "Alerta de retiro del mercado",
-    "url": "https://www.ispch.gob.cl/alerta/alerta-de-retiro-del-mercado-n34-26-del-producto-farmaceutico-cefazolina-polvo-para-solucion-inyectable-1-g-de-difem-laboratorios-s-a/"
-  },
-  {
-    "id": "minsal-campana-vapeadores-adolescentes-2026-11-13",
-    "date": "2026-11-13",
-    "published": "2026-11-13",
-    "category": "actualidad",
-    "authority": "Ministerio de Salud",
-    "title": "MINSAL lanza una campaña preventiva ante el consumo adolescente de vapeadores",
-    "summary": "La campaña, presentada el 13 de noviembre y programada por un mes, apunta especialmente a adolescentes de 12 a 14 años y también a jóvenes de 18 a 20 años, madres, padres y cuidadores. MINSAL citó la EMTJ 2024: uno de cada tres estudiantes de 13 a 15 años había probado vapeadores con nicotina y 15% reportó consumo durante el último mes.",
-    "implications": "El anuncio instala la prevención del vapeo adolescente como prioridad de salud pública. Las cifras citadas corresponden a la EMTJ 2024; la publicación informa una campaña preventiva, no una nueva medida regulatoria.",
-    "medication": "",
-    "topics": [
-      "adolescentes",
-      "vapeo",
-      "prevención",
-      "EMTJ 2024"
-    ],
-    "status": "Verificado",
-    "source_type": "Campaña ministerial",
-    "url": "https://www.minsal.cl/pa-que-fumas-nueva-campana-ministerio-de-salud-alerta-el-dano-del-tabaco-y-vapeadores-en-adolescentes"
-  },
-  {
-    "id": "diprece-encavi-salud-bucal-2026-10-29",
-    "date": "2026-10-29",
-    "published": "2026-10-29",
-    "category": "datos",
-    "authority": "DIPRECE y Departamento de Epidemiología del MINSAL",
-    "title": "DIPRECE presenta resultados de salud bucal de la ENCAVI 2023-2024",
-    "summary": "Los resultados presentados el 20 de octubre muestran que el alto impacto de la salud bucal en la calidad de vida, medido por OHIP, bajó de 12,5% en 2015-2016 a 9,0% en 2023-2024. La encuesta también reportó que 13% de las personas de 15 años y más cumple simultáneamente las recomendaciones de cepillado con pasta dental dos veces al día y uso diario de hilo dental.",
-    "implications": "Los datos ofrecen una referencia nacional sobre salud bucal y desigualdades por edad, educación, ingresos y territorio. Corresponden a resultados de encuesta y no a cambios de cobertura o prestaciones.",
-    "medication": "",
-    "topics": [
-      "ENCAVI 2023-2024",
-      "salud bucal",
-      "desigualdades",
-      "OHIP"
-    ],
-    "status": "Verificado",
-    "source_type": "Resultados de encuesta nacional",
-    "url": "https://diprece.minsal.cl/webinar-salud-bucal-en-chile-encavi-2023-2024"
-  },
-  {
-    "id": "cenabast-ges-coquimbo-tolterodina-2026-10-19",
-    "date": "2026-10-19",
-    "published": "2026-10-19",
-    "category": "acceso",
-    "authority": "Cenabast y Hospital San Pablo de Coquimbo",
-    "title": "Cenabast y Hospital de Coquimbo preparan un piloto para retirar tolterodina GES en farmacias Salcobrand",
-    "summary": "El convenio contempla que 100 pacientes de urología y ginecología retiren su tratamiento GES habitual con tolterodina 2 mg en tres locales Salcobrand de Coquimbo. Al anunciarse, el proyecto seguía en una fase de integración tecnológica y operativa; la entrega comenzaría una vez implementado el modelo.",
-    "implications": "El piloto busca acercar un tratamiento GES y reducir traslados a la farmacia hospitalaria. La firma del convenio no acreditaba que el servicio ya estuviera disponible para las pacientes.",
-    "medication": "Tolterodina 2 mg",
-    "topics": [
-      "GES",
-      "acceso",
-      "dispensación",
-      "Coquimbo"
-    ],
-    "status": "Verificado",
-    "source_type": "Convenio para piloto",
-    "url": "https://www.cenabast.cl/cenabast-hospital-de-coquimbo-y-salcobrand-firman-convenio-para-acercar-medicamentos-ges-gratuitos-a-pacientes-de-la-comuna"
-  },
-  {
-    "id": "cenabast-ley-cenabast-ahumada-2026-10-07",
-    "date": "2026-10-07",
-    "published": "2026-10-07",
-    "category": "acceso",
-    "authority": "Cenabast y Ministerio de Salud",
-    "title": "421 sucursales de Farmacias Ahumada se incorporan a la Ley Cenabast",
-    "summary": "Cenabast informó la adhesión de 421 locales de Farmacias Ahumada, que elevó a 1.703 el total de farmacias adheridas. La primera etapa consideró 26 medicamentos y la institución comunicó un ahorro promedio de 53% frente a los mismos productos en farmacias no adheridas.",
-    "implications": "La ampliación extiende la red de venta de medicamentos con precios regulados y puede reducir el gasto de bolsillo. El ahorro promedio y el catálogo corresponden a cifras comunicadas por Cenabast; disponibilidad y ahorro varían por producto y local.",
-    "medication": "",
-    "topics": [
-      "Ley Cenabast",
-      "precios",
-      "farmacias",
-      "medicamentos"
-    ],
-    "status": "Verificado",
-    "source_type": "Ampliación de red de dispensación",
-    "url": "https://www.cenabast.cl/421-locales-de-farmacias-ahumada-se-adhieren-a-la-ley-cenabast-para-fortalecer-la-cobertura-de-remedios-mas-baratos"
-  },
-  {
-    "id": "cenabast-barros-luco-yapp-2026-09-24",
-    "date": "2026-09-24",
-    "published": "2026-09-24",
-    "category": "acceso",
-    "authority": "Cenabast, Hospital Barros Luco Trudeau y Yapp",
-    "title": "Cenabast y el Hospital Barros Luco inician retiro gratuito de tratamientos en farmacias",
-    "summary": "El piloto comenzó en septiembre y contempla más de 1.500 pacientes con cáncer de mama, hiperplasia benigna de próstata, EPOC y asma de seis comunas del sur de Santiago. Los pacientes reciben aviso para retirar sus medicamentos sin costo en una farmacia adherida a la Ley Cenabast.",
-    "implications": "El modelo prueba un canal de dispensación fuera de la farmacia hospitalaria, con supervisión clínica del hospital y trazabilidad. La cobertura descrita corresponde a la fase inicial del piloto, no a una política nacional.",
-    "medication": "",
-    "topics": [
-      "acceso",
-      "dispensación",
-      "Yapp",
-      "Hospital Barros Luco"
-    ],
-    "status": "Verificado",
-    "source_type": "Inicio de piloto de acceso",
-    "url": "https://www.cenabast.cl/cenabast-hospital-barros-luco-trudeau-y-yapp-inician-piloto-para-el-retiro-de-medicamentos-gratuitos-en-farmacias-privadas"
-  },
-  {
-    "id": "cenabast-barros-luco-despacho-domicilio-2026-08-13",
-    "date": "2026-08-13",
-    "published": "2026-08-13",
-    "category": "acceso",
-    "authority": "Cenabast y Hospital Barros Luco Trudeau",
-    "title": "Cenabast reporta un piloto de despacho domiciliario para pacientes del Hospital Barros Luco",
-    "summary": "En una nota del 13 de agosto, Cenabast informó que 90 pacientes con cáncer de mama y EPOC de Paine, Calera de Tango y Buin recibían sus tratamientos en el domicilio mediante un piloto junto al Hospital Barros Luco Trudeau y CorreosChile.",
-    "implications": "La modalidad reduce traslados para los pacientes incluidos en el piloto. El dato de 90 beneficiarios describe la situación comunicada en agosto y no acredita una expansión posterior del programa.",
-    "medication": "",
-    "topics": [
-      "acceso",
-      "despacho domiciliario",
-      "Cenabast",
-      "Hospital Barros Luco"
-    ],
-    "status": "Verificado",
-    "source_type": "Piloto de dispensación domiciliaria",
-    "url": "https://www.cenabast.cl/pacientes-del-hospital-barros-luco-reciben-medicamentos-en-sus-hogares-gracias-a-piloto-de-cenabast"
-  },
-  {
-    "id": "senado-lrs-2026-10-27",
-    "date": "2026-10-27",
-    "published": "2026-10-27",
-    "category": "legislacion",
-    "authority": "Comisión de Salud del Senado",
-    "title": "Comisión de Salud escucha al Ejecutivo sobre la reforma del Fondo de Alto Costo",
-    "summary": "La comisión recibió exposiciones de la ministra de Salud y del responsable de la coordinación de la Ley Ricarte Soto en el marco del estudio del boletín 15.047-11.",
-    "implications": "Hito del debate sobre sustentabilidad y distribución del fondo; no acredita aprobación de la reforma.",
-    "medication": "Ley Ricarte Soto",
-    "topics": [
-      "15047-11",
-      "alto costo",
-      "financiamiento"
-    ],
-    "status": "Verificado",
-    "source_type": "Fuente oficial",
-    "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=sesiones_celebradas&ano=2026&comi_nombre=de+Salud&desde=0&fecha=27%2F10%2F2026&hasta=0&idcomision=195&idpunto=nada&idsesion=23162&inicio=09%3A30&legi=0&listado=2&lugar=&mo=comisiones&termino=&tipo=3"
-  },
-  {
-    "id": "senado-lrs-2026-11-10",
-    "date": "2026-11-10",
-    "published": "2026-11-10",
-    "category": "legislacion",
-    "authority": "Comisión de Salud del Senado",
-    "title": "La reforma de la Ley Ricarte Soto permanece pendiente de tratamiento",
-    "summary": "El historial de materias de la Comisión de Salud identifica el boletín 15.047-11 como no tratado el 10 de noviembre.",
-    "implications": "La presencia en tabla no equivale a avance legislativo ni a una decisión sobre cobertura.",
-    "medication": "Ley Ricarte Soto",
-    "topics": [
-      "15047-11",
-      "alto costo",
-      "tramitación"
-    ],
-    "status": "Verificado",
-    "source_type": "Fuente oficial",
-    "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=sesiones_celebradas&ano=2026&comi_nombre=de+Salud&desde=0&fecha=10%2F11%2F2026&hasta=0&idcomision=195&idpunto=nada&idsesion=23193&inicio=09%3A30&legi=0&listado=2&lugar=&mo=comisiones&termino=&tipo=3"
-  },
-  {
-    "id": "senado-modernizacion-salud-2026-11-09",
-    "date": "2026-11-09",
-    "published": "2026-11-09",
-    "category": "legislacion",
-    "authority": "Comisión de Salud del Senado",
-    "title": "Mesa de modernización entrega informe final a la Comisión de Salud",
-    "summary": "El registro de materias de la comisión confirma la recepción del informe final de la mesa de modernización sanitaria.",
-    "implications": "Las propuestas deben distinguirse de proyectos ingresados, decisiones normativas y medidas implementadas.",
-    "medication": "",
-    "topics": [
-      "reforma sanitaria",
-      "modernización"
-    ],
-    "status": "Verificado",
-    "source_type": "Fuente oficial",
-    "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=sesiones_celebradas&ano=2026&comi_nombre=de+Salud&desde=0&fecha=09%2F11%2F2026&hasta=0&idcomision=195&idpunto=nada&idsesion=23185&inicio=14%3A00&legi=0&listado=2&lugar=&mo=comisiones&termino=&tipo=3"
-  },
-  {
-    "id": "senado-presupuesto-salud-2027-2026-10-19",
-    "date": "2026-10-19",
-    "published": "2026-10-19",
-    "category": "datos",
-    "authority": "Senado de Chile",
-    "title": "Subcomisión examina la Partida 16 del proyecto de Presupuestos 2027",
-    "summary": "La Tercera Subcomisión Mixta estudió la propuesta presupuestaria del Ministerio de Salud y recibió presentaciones de sus autoridades y servicios.",
-    "implications": "Es un hito de discusión del proyecto, no la ley aprobada ni una cifra definitiva de financiamiento.",
-    "medication": "",
-    "topics": [
-      "presupuesto 2027",
-      "partida 16",
-      "DIPRES"
-    ],
-    "status": "Verificado",
-    "source_type": "Fuente oficial",
-    "url": "https://www.senado.cl/actividad-legislativa/comisiones/618/23120"
-  },
-  {
-    "id": "supersalud-ges-casos-2026-10-14",
-    "date": "2026-10-14",
-    "published": "2026-10-14",
-    "category": "acceso",
-    "authority": "Superintendencia de Salud",
-    "title": "Autoridades presentan cifras acumuladas de utilización del GES",
-    "summary": "Los registros provisionales suman 62.554.296 casos entre julio de 2005 y junio de 2026, incluidos 17.177.933 activos al cierre del periodo.",
-    "implications": "Los casos no equivalen a personas únicas; permiten observar utilización y cobertura del régimen.",
-    "medication": "GES",
-    "topics": [
-      "garantías",
-      "Fonasa",
-      "Isapres",
-      "estadísticas"
-    ],
-    "status": "Verificado",
-    "source_type": "Fuente oficial",
-    "url": "https://www.superdesalud.gob.cl/noticias/2026/10/mas-de-62-millones-de-casos-ges-desde-2005-salud-presenta-cifras-actualizadas-y-llama-a-ejercer-las-garantias/"
-  },
-  {
-    "id": "supersalud-ges-caec-2026-05-13",
-    "date": "2026-05-13",
-    "published": "2026-05-13",
-    "category": "acceso",
-    "authority": "Superintendencia de Salud",
-    "title": "Superintendencia informa instrucciones sobre cobertura oncológica GES y CAEC",
-    "summary": "La autoridad comunicó instrucciones a las Isapres relativas a información y gestión de la cobertura de pacientes oncológicos.",
-    "implications": "La instrucción es relevante para la oportunidad de acceso; el alcance específico debe consultarse en el acto oficial.",
-    "medication": "",
-    "topics": [
-      "oncología",
-      "GES",
-      "CAEC",
-      "Isapres"
-    ],
-    "status": "Verificado",
-    "source_type": "Fuente oficial",
-    "url": "https://www.superdesalud.gob.cl/noticias/2026/05/superintendencia-de-salud-instruye-a-las-isapres-informar-y-gestionar-sin-demoras-la-cobertura-ges-y-caec-para-todos-los-pacientes-con-cancer/"
-  },
-  {
-    "id": "chilecompra-innovacion-salud-2026-11-17",
-    "date": "2026-11-17",
-    "published": "2026-11-18",
-    "category": "compras",
-    "authority": "ChileCompra",
-    "title": "ChileCompra presenta mecanismos de contratación innovadora al sector salud",
-    "summary": "En el congreso de innovación sanitaria del Maule se discutieron instrumentos de contratación para desafíos públicos y se desarrolló un taller con el Laboratorio de Gobierno.",
-    "implications": "Abre una vía de diseño de futuras compras de innovación; no constituye una licitación o adjudicación farmacéutica.",
-    "medication": "",
-    "topics": [
-      "compras públicas",
-      "innovación",
-      "Maule"
-    ],
-    "status": "Verificado",
-    "source_type": "Fuente oficial",
-    "url": "https://www.chilecompra.cl/2026/11/chilecompra-impulsa-la-compra-publica-de-innovacion-en-congreso-de-innovacion-en-salud-del-maule/"
-  },
-  {
-    "id": "chilecompra-webinar-salud-2026-09-03",
-    "date": "2026-09-03",
-    "published": "2026-09-03",
-    "category": "compras",
-    "authority": "ChileCompra",
-    "title": "ChileCompra difunde instrumentos de innovación en contrataciones sanitarias",
-    "summary": "La institución realizó una actividad con organizaciones del ecosistema de salud para explicar herramientas de contratación orientadas a la innovación.",
-    "implications": "Antecedente de desarrollo de capacidades; no acredita una compra ejecutada.",
-    "medication": "",
-    "topics": [
-      "compras públicas",
-      "innovación"
-    ],
-    "status": "Verificado",
-    "source_type": "Fuente oficial",
-    "url": "https://www.chilecompra.cl/2026/09/chilecompra-aborda-oportunidades-de-la-compra-publica-de-innovacion-en-webinar-sobre-transformacion-en-compras-en-salud/"
-  },
-  {
-    "id": "senado-presupuesto-2027-salud-2026-11-18",
-    "date": "2026-11-18",
-    "published": "2026-11-18",
-    "category": "datos",
-    "authority": "Senado de Chile",
-    "title": "Senado respalda partida de Salud con compromiso de reposición para Ley Ricarte Soto",
-    "summary": "Diario y Radio Universidad de Chile informó la aprobación de la partida sanitaria y el compromiso del Ejecutivo de reponer recursos del sistema de alto costo, en la discusión del Presupuesto 2027.",
-    "implications": "La continuidad financiera de tratamientos de alto costo sigue vinculada al texto presupuestario definitivo.",
-    "medication": "Ley Ricarte Soto",
-    "url": "https://radio.uchile.cl/2026/11/18/senado-aprueba-presupuesto-para-salud-con-compromiso-del-gobierno-de-reponer-recursos-a-ley-ricarte-soto/",
-    "source_type": "Prensa",
-    "topics": [
-      "Presupuesto 2027",
-      "Ley Ricarte Soto",
-      "Partida 16"
-    ],
-    "status": "Verificado"
-  },
-  {
-    "id": "castro-reposicion-lrs-2026-11-18",
-    "date": "2026-11-18",
-    "published": "2026-11-18",
-    "category": "datos",
-    "authority": "Juan Luis Castro · Comisión de Salud",
-    "title": "Presidente de Comisión de Salud destaca acuerdo de reposición de recursos para LRS",
-    "summary": "El senador comunicó públicamente un acuerdo para reponer $28 mil millones en el contexto de la discusión presupuestaria.",
-    "implications": "La declaración identifica una prioridad de negociación; el monto definitivo debe comprobarse en el texto aprobado.",
-    "medication": "Ley Ricarte Soto",
-    "url": "https://www.pschile.cl/senador-juan-luis-castro-destaca-acuerdo-con-el-gobierno-para-reponer-28-mil-millones-a-la-ley-ricarte-soto-era-inaceptable-rebajar-esos-recursos/",
-    "source_type": "Declaración pública",
-    "topics": [
-      "Presupuesto 2027",
-      "Ley Ricarte Soto",
-      "Partida 16"
-    ],
-    "status": "Verificado"
-  },
-  {
-    "id": "camara-presupuesto-2027-salud-2026-11-23",
-    "date": "2026-11-23",
-    "published": "2026-11-23",
-    "category": "datos",
-    "authority": "Cámara de Diputadas y Diputados",
-    "title": "Cámara respalda $28.207 millones para la Ley Ricarte Soto y Salud queda fuera de las discrepancias enviadas a Mixta",
-    "summary": "En tercer trámite, la Cámara aprobó la mayor parte de las enmiendas del Senado por 138 votos a favor y realizó votaciones separadas. Entre los cambios aprobados, informó $28.207 millones vía Fonasa para la Ley Ricarte Soto. Salud no figura entre las diez partidas con diferencias remitidas a Mixta.",
-    "implications": "El acuerdo sobre los recursos para LRS avanzó en tercer trámite. Los 138 votos corresponden al conjunto principal de enmiendas, no a una votación exclusiva de LRS. Resta el despacho del presupuesto general y su publicación.",
-    "medication": "Ley Ricarte Soto",
-    "topics": [
-      "Presupuesto 2027",
-      "Partida 16",
-      "Fonasa",
-      "Boletín 18.702-05",
-      "Cámara de Diputados"
-    ],
-    "status": "Verificado",
-    "source_type": "Comunicado parlamentario",
-    "url": "https://www.camara.cl/cms/2026/11/23/presupuesto-2027-camara-envia-a-mixta-diez-temas/",
-    "project_status": "Tercer trámite concluido · Presupuesto a Comisión Mixta",
-    "metric": {
-      "value": "28.207",
-      "unit": "millones CLP",
-      "qualification": "Recursos consignados vía Fonasa para LRS en modificaciones aprobadas; no es el presupuesto total de LRS"
-    }
-  },
-  {
-    "id": "camara-respuesta-epof-presupuesto-2026-11-18",
-    "date": "2026-11-18",
-    "published": "2026-11-18",
-    "category": "datos",
-    "authority": "Ministerio de Salud · Cámara de Diputados",
-    "title": "Respuesta ministerial sobre financiamiento de medicamentos para enfermedades poco frecuentes",
-    "summary": "En respuesta al oficio 27273 del diputado Andrés Celis, el Ministerio informó que el proyecto 2027 supera los $18,3 billones y contempla un aumento aproximado de 4,7% respecto de la base 2026 utilizada por la autoridad.",
-    "implications": "La respuesta permite contrastar las cifras de formulación presupuestaria y los antecedentes de enfermedades poco frecuentes con las modificaciones aprobadas durante la tramitación.",
-    "medication": "Enfermedades poco frecuentes",
-    "topics": [
-      "Presupuesto 2027",
-      "Ley Ricarte Soto",
-      "Oficio 27273",
-      "Partida 16"
-    ],
-    "status": "Verificado",
-    "source_type": "Respuesta a oficio de fiscalización",
-    "url": "https://www.camara.cl/verdoc.aspx?prmID=182484&prmTIPO=OFICIO_FISCALIZACION_RESPUESTA"
-  },
-  {
-    "id": "senado-despacho-presupuesto-2027-2026-11-19",
-    "date": "2026-11-19",
-    "published": "2026-11-19",
-    "category": "datos",
-    "authority": "Sala del Senado",
-    "title": "Senado despacha el Presupuesto 2027 con modificaciones, incluida la Partida 16 de Salud",
-    "summary": "La tramitación oficial del Senado registra el despacho del proyecto en segundo trámite constitucional el 19 de noviembre, con modificaciones. El registro incluye la Partida 16 entre las partidas despachadas.",
-    "implications": "Las modificaciones regresaron a la Cámara de origen para su pronunciamiento. El despacho del Senado no equivale a la publicación de la ley.",
-    "medication": "Presupuesto sanitario",
-    "topics": [
-      "Presupuesto 2027",
-      "Partida 16",
-      "Boletín 18.702-05"
-    ],
-    "status": "Verificado",
-    "source_type": "Tramitación legislativa oficial",
-    "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=ultimos_vistos&mo=tramitacion"
-  },
-  {
-    "id": "camara-citacion-salud-2026-11-24",
-    "date": "2026-11-24",
-    "published": "2026-11-24",
-    "category": "legislacion",
-    "authority": "Comisión de Salud de la Cámara",
-    "title": "Agenda de Cámara: Comisión de Salud citada el 24 de noviembre",
-    "summary": "La citación oficial incluye el debate del boletín 17.800-11 sobre etiquetado del jurel y la participación de autoridades sanitarias y otros actores. La convocatoria se distingue de los acuerdos posteriores de la comisión.",
-    "implications": "El asunto constituye agenda parlamentaria; el resultado debe establecerse a partir del registro de acuerdos.",
-    "medication": "",
-    "topics": [
-      "Comisión de Salud",
-      "Código Sanitario",
-      "Boletín 17.800-11"
-    ],
-    "status": "Verificado",
-    "source_type": "Citación parlamentaria",
-    "url": "https://www.camara.cl/legislacion/comisiones/citaciones.aspx?prmID=1707&prmIdTipo=2101"
-  },
-  {
-    "id": "isp-re-e5878-metotrexato-2026-11-24",
-    "date": "2026-11-24",
-    "published": "2026-11-24",
-    "category": "farmaceutico",
-    "authority": "Instituto de Salud Pública",
-    "title": "ISP instruye actualizar folletos de productos que contienen metotrexato",
-    "summary": "La Resolución Exenta E5878, de 24 de noviembre de 2026, instruye actualizar la información al profesional y al paciente de los medicamentos que contienen metotrexato, según el índice oficial de resoluciones del ISP.",
-    "implications": "Los titulares de registro sanitario deben revisar el acto administrativo y sus exigencias específicas. La publicación no acredita cambios de cobertura o financiamiento.",
-    "medication": "Metotrexato",
-    "topics": [
-      "Farmacovigilancia",
-      "Folletos",
-      "Registro sanitario",
-      "E5878",
-      "Oncología",
-      "Reumatología"
-    ],
-    "status": "Verificado",
-    "source_type": "Índice oficial de resoluciones",
-    "url": "https://www.ispch.cl/resoluciones/?%3Bpage=6&%3Bsort=asc&order=field_numero_value&pag=1&sort=asc"
-  },
-  {
-    "id": "isp-re-e5779-glp1-2026-11-19",
-    "date": "2026-11-19",
-    "published": "2026-11-19",
-    "category": "farmaceutico",
-    "authority": "Instituto de Salud Pública",
-    "title": "ISP dicta resolución sobre modificación de folletos de agonistas GLP-1",
-    "summary": "La Resolución Exenta E5779, de 19 de noviembre de 2026, dispone modificar los folletos de información al profesional y al paciente de los productos farmacéuticos que contienen agonistas del receptor GLP-1. Es un acto distinto de la nota de farmacovigilancia del 18 de noviembre.",
-    "implications": "Implica seguimiento de las obligaciones de actualización de información de seguridad por los titulares de registro; los detalles y plazos deben contrastarse con el texto íntegro.",
-    "medication": "Agonistas GLP-1",
-    "topics": [
-      "E5779",
-      "Farmacovigilancia",
-      "Folletos",
-      "Diabetes",
-      "Obesidad"
-    ],
-    "status": "Verificado",
-    "source_type": "Índice oficial de resoluciones",
-    "url": "https://www.ispch.cl/resoluciones/?pag=1&tipo=Medicamentos"
   },
   {
     "id": "minsal-infraestructura-malleco-2026-11-26",
@@ -1154,5 +248,1016 @@
     "status": "Verificado",
     "source_type": "Resolución oficial",
     "url": "https://www.superdesalud.gob.cl/normativa/resolucion-exenta-ip-n9551-emision-26-11-2026/"
+  },
+  {
+    "id": "congreso-despacho-final-presupuesto-salud-2027-2026-11-25",
+    "date": "2026-11-25",
+    "published": "2026-11-25",
+    "category": "datos",
+    "authority": "Congreso Nacional",
+    "title": "Congreso despacha Presupuesto 2027: se recuperan recursos para Ley Ricarte Soto y Hospital Digital",
+    "summary": "El Senado ratificó el informe de la Comisión Mixta el 25 de noviembre, completando la tramitación del boletín 18.702-05, según información de prensa. En Salud, durante la tramitación se repuso el aporte fiscal de $28.208 millones al Fondo de Alto Costo y se redujeron en $22.744 millones sus transferencias a Fonasa; el ajuste combinado informado es de $5.464 millones. El acuerdo de Mixta recupera $10.910 millones para Hospital Digital, incluidos $133 millones para el Telecomité Oncológico.",
+    "implications": "El proyecto queda listo para promulgación y publicación. La reversión del recorte fiscal inicial de Ley Ricarte Soto favorece la continuidad de tratamientos vigentes. La ampliación de coberturas GES o LRS, los acuerdos de riesgo compartido y el acceso a nuevas terapias requieren decisiones adicionales; los montos definitivos de la Partida 16 deberán contrastarse con la ley publicada.",
+    "medication": "Tratamientos de alto costo",
+    "topics": [
+      "Presupuesto 2027",
+      "Partida 16",
+      "Ley Ricarte Soto",
+      "Enfermedades raras",
+      "Enfermedades poco frecuentes",
+      "GES",
+      "Fonasa",
+      "Hospital Digital",
+      "Oncología",
+      "Cenabast",
+      "ISP",
+      "Acuerdos de riesgo compartido",
+      "Boletín 18.702-05"
+    ],
+    "status": "Verificado",
+    "source_type": "Prensa · despacho legislativo",
+    "project_status": "Despachado a ley · pendiente de promulgación y publicación",
+    "url": "https://www.elmostrador.cl/noticias/pais/2026/11/25/congreso-despacha-primer-presupuesto-de-kast-tras-acuerdo-para-reponer-recursos-a-programas-sociales/",
+    "metric": {
+      "value": "5.464",
+      "unit": "millones CLP",
+      "qualification": "Ajuste combinado informado para Ley Ricarte Soto respecto del proyecto inicial; no es el saldo total del fondo"
+    }
+  },
+  {
+    "id": "minsal-hospital-dia-collipulli-2026-11-25",
+    "date": "2026-11-25",
+    "published": "2026-11-25",
+    "category": "actualidad",
+    "authority": "Ministerio de Salud",
+    "title": "MINSAL inaugura Hospital de Día de Salud Mental para adultos en Collipulli",
+    "summary": "La ministra de Salud inauguró el dispositivo de atención ambulatoria intensiva para adultos con trastornos mentales graves. Según MINSAL, el recinto comenzó a operar durante 2026.",
+    "implications": "Fortalece la oferta especializada local y busca reducir desplazamientos para acceder a atención de mayor complejidad.",
+    "medication": "",
+    "topics": [
+      "Salud mental",
+      "Red asistencial",
+      "Collipulli",
+      "Acceso territorial"
+    ],
+    "status": "Verificado",
+    "source_type": "Comunicado oficial",
+    "url": "https://www.minsal.cl/ministra-de-salud-inaugura-hospital-de-dia-de-salud-mental-para-adultos-en-collipulli/"
+  },
+  {
+    "id": "camara-presupuesto-mixta-2026-11-25",
+    "date": "2026-11-25",
+    "published": "2026-11-25",
+    "category": "datos",
+    "authority": "Cámara de Diputadas y Diputados",
+    "title": "Cámara aprueba el acuerdo de la Comisión Mixta del Presupuesto 2027",
+    "summary": "Según información publicada por T13 el 25 de noviembre, la Cámara aprobó el informe de la Comisión Mixta por 113 votos a favor, 9 en contra y sin abstenciones, remitiéndolo al Senado. La Partida 16 no figuraba entre las discrepancias enviadas a Mixta el 23 de noviembre.",
+    "implications": "Se mantiene el acuerdo previo sobre Salud y los recursos para Ley Ricarte Soto. La aprobación de la Cámara no acredita por sí sola el despacho definitivo del Congreso, la promulgación ni nuevas coberturas.",
+    "medication": "Presupuesto sanitario",
+    "topics": [
+      "Presupuesto 2027",
+      "Partida 16",
+      "Ley Ricarte Soto",
+      "Boletín 18.702-05"
+    ],
+    "status": "Verificado",
+    "project_status": "Informe de Mixta aprobado por Cámara; pronunciamiento final del Senado no confirmado",
+    "source_type": "Prensa",
+    "url": "https://www.t13.cl/noticia/nacional/camara-diputados-aprueba-proyecto-presupuesto-2027-tras-acuerdo-comision-mixta-25-11-2026"
+  },
+  {
+    "id": "cenabast-lrs-audiencias-2026-11-26",
+    "date": "2026-11-24",
+    "published": "2026-11-26",
+    "category": "acceso",
+    "authority": "Comisión de Salud del Senado · Cenabast",
+    "title": "Cenabast plantea trazabilidad diaria y ajustes de compras en la reforma de la Ley Ricarte Soto",
+    "summary": "En la audiencia del 24 de noviembre, difundida el 26 por Diario Estrategia, Cenabast expuso la concentración de proveedores para seis medicamentos de alto costo, entre ellos Trikafta, y explicó la adopción de trazabilidad GS1, ajustes al precio máximo industrial y desafíos operativos del eventual traspaso de tratamientos al GES. La comisión acordó continuar las audiencias con participación de Cenabast.",
+    "implications": "La discusión afecta el diseño futuro de compras, inventarios y acuerdos de riesgo compartido. No se aprobó el traspaso de medicamentos específicos al GES ni se ampliaron coberturas en esta sesión.",
+    "medication": "Trikafta; terapias de alto costo",
+    "topics": [
+      "Ley Ricarte Soto",
+      "GES",
+      "Cenabast",
+      "Acuerdos de riesgo compartido",
+      "Trikafta",
+      "Boletín 15.047-11"
+    ],
+    "status": "Verificado",
+    "source_type": "Prensa · audiencia parlamentaria",
+    "url": "https://www.diarioestrategia.cl/texto-diario/mostrar/6109741/cenabast-comienza-ronda-audiencias-cambios-ley-ricarte-soto"
+  },
+  {
+    "id": "isp-terapias-avanzadas-ops-2026-11-24",
+    "date": "2026-11-24",
+    "published": "2026-11-24",
+    "category": "acceso",
+    "authority": "Instituto de Salud Pública de Chile · OPS",
+    "title": "ISP participa en encuentro regional sobre acceso sostenible a terapias avanzadas",
+    "summary": "El ISP informó su participación en el encuentro de São Paulo, realizado entre el 18 y el 20 de noviembre y organizado por la OPS con apoyo de la AECID. La instancia abordó barreras y recomendaciones para el acceso equitativo y sostenible a terapias avanzadas en América Latina y el Caribe.",
+    "implications": "La participación chilena constituye una señal de seguimiento para la evaluación, regulación y financiamiento de terapias innovadoras, incluidas las aplicables a enfermedades poco frecuentes. No representa por sí sola una autorización sanitaria, incorporación a GES o Ley Ricarte Soto ni un nuevo mecanismo de financiamiento.",
+    "medication": "Terapias avanzadas",
+    "topics": [
+      "Terapias avanzadas",
+      "Terapia génica",
+      "Enfermedades poco frecuentes",
+      "Acceso",
+      "Evaluación de tecnologías sanitarias",
+      "OPS",
+      "ISP"
+    ],
+    "status": "Verificado",
+    "source_type": "Fuente oficial",
+    "url": "https://www.ispch.cl/noticia/isp-participo-del-encuentro-regional-sobre-diagnostico-del-acceso-a-terapias-avanzadas-en-america-latina-y-el-caribe/"
+  },
+  {
+    "id": "minsal-educacion-prevencion-suicidio-2026-11-24",
+    "date": "2026-11-24",
+    "published": "2026-11-24",
+    "category": "actualidad",
+    "authority": "Ministerio de Salud · Ministerio de Educación",
+    "title": "Más de 20 instituciones de educación superior se suman a la estrategia nacional de prevención del suicidio",
+    "summary": "Salud y Educación anunciaron un convenio con instituciones de educación superior para fortalecer la detección temprana, el acompañamiento y la derivación a las redes asistenciales, en el marco de la estrategia nacional 2026–2035.",
+    "implications": "El acuerdo refuerza la coordinación territorial y la formación de equipos universitarios en salud mental. Es un hito de implementación intersectorial, no una nueva garantía de cobertura ni una asignación presupuestaria específica.",
+    "medication": "",
+    "topics": [
+      "Salud mental",
+      "Prevención del suicidio",
+      "Educación superior",
+      "Estrategia nacional 2026–2035",
+      "Red asistencial"
+    ],
+    "status": "Verificado",
+    "source_type": "Fuente oficial",
+    "url": "https://www.minsal.cl/salud-y-educacion-sellan-compromiso-con-casas-de-estudio-para-sumarse-activamente-a-la-estrategia-para-la-prevencion-del-suicidio/"
+  },
+  {
+    "id": "senado-fuero-colegios-salud-18906-13",
+    "date": "2026-11-24",
+    "published": "2026-11-24",
+    "category": "legislacion",
+    "authority": "Congreso Nacional",
+    "title": "Ingresa proyecto que propone fuero laboral para dirigentes de colegios profesionales de salud",
+    "summary": "El boletín 18.906-13, ingresado el 24 de noviembre, propone establecer fuero laboral para dirigentes de colegios profesionales del área de la salud.",
+    "implications": "Inicia la discusión legislativa sobre protección de dirigentes profesionales. No constituye una obligación vigente.",
+    "medication": "",
+    "topics": [
+      "Boletín 18.906-13",
+      "Colegios profesionales",
+      "Fuero laboral"
+    ],
+    "status": "Verificado",
+    "project_status": "Ingresado, en tramitación",
+    "source_type": "Tramitación legislativa oficial",
+    "url": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18906-13&prmID=19593"
+  },
+  {
+    "id": "minsal-linares-contrato-2026-11-24",
+    "date": "2026-11-24",
+    "published": "2026-11-24",
+    "category": "actualidad",
+    "authority": "Ministerio de Salud",
+    "title": "Contraloría toma razón del término anticipado del contrato del Hospital de Linares",
+    "summary": "MINSAL informó que la Contraloría Regional del Maule tomó razón del término unilateral y anticipado del contrato con Astaldi, tras la paralización de las obras del nuevo hospital desde julio de 2025.",
+    "implications": "El trámite permite avanzar hacia una nueva licitación de infraestructura. No acredita que el nuevo proceso haya sido publicado ni adjudicado.",
+    "medication": "",
+    "topics": [
+      "Infraestructura hospitalaria",
+      "Contraloría",
+      "Hospital de Linares",
+      "Licitaciones"
+    ],
+    "status": "Verificado",
+    "source_type": "Comunicado oficial",
+    "url": "https://www.minsal.cl/hospital-de-linares-contraloria-toma-razon-de-termino-anticipado-de-contrato-por-incumplimiento-y-despeja-el-camino-para-nueva-licitacion/"
+  },
+  {
+    "id": "mixta-presupuesto-2027-despacho-2026-11-24",
+    "date": "2026-11-24",
+    "published": "2026-11-24",
+    "category": "datos",
+    "authority": "Comisión Mixta del Congreso Nacional",
+    "title": "Comisión Mixta despacha acuerdo sobre las discrepancias del Presupuesto 2027",
+    "summary": "Emol y otros medios informaron el despacho del acuerdo de la Comisión Mixta el 24 de noviembre. La Partida 16 no estaba incluida en las diez materias remitidas a esa instancia por la Cámara el día anterior.",
+    "implications": "El acuerdo no constituye una nueva reasignación sanitaria. El seguimiento del financiamiento de alto costo debe considerar el texto final y sus glosas, además de la ejecución durante 2027.",
+    "medication": "Presupuesto sanitario",
+    "topics": [
+      "Presupuesto 2027",
+      "Partida 16",
+      "Ley Ricarte Soto",
+      "Comisión Mixta"
+    ],
+    "status": "Verificado",
+    "project_status": "Acuerdo de Mixta despachado, según prensa",
+    "source_type": "Prensa",
+    "url": "https://www.emol.com/noticias/Nacional/2026/11/24/1218087/comision-mixta-despacha-presupuesto-2027.html"
+  },
+  {
+    "id": "senado-bol-15047-11-tabla-2026-11-24",
+    "date": "2026-11-24",
+    "published": "2026-11-24",
+    "category": "legislacion",
+    "authority": "Comisión de Salud del Senado",
+    "title": "Comisión de Salud mantiene pendiente la reforma de la Ley Ricarte Soto",
+    "summary": "El registro de la sesión del 24 de noviembre consigna pendiente el proyecto que busca modificar la distribución del fondo de protección financiera de la Ley 20.850. La comisión acordó además remitir antecedentes municipales sobre atención primaria a la Comisión Mixta de Presupuestos.",
+    "implications": "El proyecto sigue en discusión; la sesión no modificó las condiciones vigentes del fondo.",
+    "medication": "Ley Ricarte Soto",
+    "topics": [
+      "Boletín 15.047-11",
+      "Ley 20.850",
+      "Comisión de Salud"
+    ],
+    "status": "Verificado",
+    "project_status": "Pendiente según acuerdo de sesión",
+    "source_type": "Sesión parlamentaria",
+    "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=sesiones_celebradas&ano=2026&comi_nombre=de+Salud&desde=0&fecha=24%2F11%2F2026&hasta=0&idcomision=195&idpunto=nada&idsesion=23231&inicio=09%3A30&legi=0&listado=2&lugar=&mo=comisiones&termino=&tipo=3"
+  },
+  {
+    "id": "camara-citacion-salud-2026-11-24",
+    "date": "2026-11-24",
+    "published": "2026-11-24",
+    "category": "legislacion",
+    "authority": "Comisión de Salud de la Cámara",
+    "title": "Agenda de Cámara: Comisión de Salud citada el 24 de noviembre",
+    "summary": "La citación oficial incluye el debate del boletín 17.800-11 sobre etiquetado del jurel y la participación de autoridades sanitarias y otros actores. La convocatoria se distingue de los acuerdos posteriores de la comisión.",
+    "implications": "El asunto constituye agenda parlamentaria; el resultado debe establecerse a partir del registro de acuerdos.",
+    "medication": "",
+    "topics": [
+      "Comisión de Salud",
+      "Código Sanitario",
+      "Boletín 17.800-11"
+    ],
+    "status": "Verificado",
+    "source_type": "Citación parlamentaria",
+    "url": "https://www.camara.cl/legislacion/comisiones/citaciones.aspx?prmID=1707&prmIdTipo=2101"
+  },
+  {
+    "id": "isp-re-e5878-metotrexato-2026-11-24",
+    "date": "2026-11-24",
+    "published": "2026-11-24",
+    "category": "farmaceutico",
+    "authority": "Instituto de Salud Pública",
+    "title": "ISP instruye actualizar folletos de productos que contienen metotrexato",
+    "summary": "La Resolución Exenta E5878, de 24 de noviembre de 2026, instruye actualizar la información al profesional y al paciente de los medicamentos que contienen metotrexato, según el índice oficial de resoluciones del ISP.",
+    "implications": "Los titulares de registro sanitario deben revisar el acto administrativo y sus exigencias específicas. La publicación no acredita cambios de cobertura o financiamiento.",
+    "medication": "Metotrexato",
+    "topics": [
+      "Farmacovigilancia",
+      "Folletos",
+      "Registro sanitario",
+      "E5878",
+      "Oncología",
+      "Reumatología"
+    ],
+    "status": "Verificado",
+    "source_type": "Índice oficial de resoluciones",
+    "url": "https://www.ispch.cl/resoluciones/?%3Bpage=6&%3Bsort=asc&order=field_numero_value&pag=1&sort=asc"
+  },
+  {
+    "id": "isp-ram-esavi-base-2026-11-23",
+    "date": "2026-11-23",
+    "published": "2026-11-23",
+    "category": "datos",
+    "authority": "Instituto de Salud Pública · ANAMED",
+    "title": "El ISP publica la base anonimizada de notificaciones RAM y ESAVI desde 2014",
+    "summary": "El instituto habilitó una base descargable y de actualización periódica sobre sospechas de reacciones adversas a medicamentos y eventos supuestamente atribuibles a vacunas. La ficha técnica informa registros desde 2014 y un periodo disponible hasta octubre de 2026.",
+    "implications": "El conjunto permite investigación secundaria en farmacovigilancia; su uso requiere considerar el carácter de notificación de sospecha y las notas metodológicas del ISP.",
+    "medication": "Farmacovigilancia",
+    "topics": [
+      "RAM",
+      "ESAVI",
+      "datos abiertos"
+    ],
+    "status": "Verificado",
+    "source_type": "Base de datos pública",
+    "url": "https://www.ispch.gob.cl/noticia/el-isp-disponibiliza-la-base-de-datos-de-reportes-de-sospechas-de-reacciones-adversas-a-medicamentos-ram-y-eventos-supuestamente-atribuibles-a-vacunacion-e-inmunizacion-esavi-registrados-desde-201/"
+  },
+  {
+    "id": "camara-presupuesto-2027-salud-2026-11-23",
+    "date": "2026-11-23",
+    "published": "2026-11-23",
+    "category": "datos",
+    "authority": "Cámara de Diputadas y Diputados",
+    "title": "Cámara respalda $28.207 millones para la Ley Ricarte Soto y Salud queda fuera de las discrepancias enviadas a Mixta",
+    "summary": "En tercer trámite, la Cámara aprobó la mayor parte de las enmiendas del Senado por 138 votos a favor y realizó votaciones separadas. Entre los cambios aprobados, informó $28.207 millones vía Fonasa para la Ley Ricarte Soto. Salud no figura entre las diez partidas con diferencias remitidas a Mixta.",
+    "implications": "El acuerdo sobre los recursos para LRS avanzó en tercer trámite. Los 138 votos corresponden al conjunto principal de enmiendas, no a una votación exclusiva de LRS. Resta el despacho del presupuesto general y su publicación.",
+    "medication": "Ley Ricarte Soto",
+    "topics": [
+      "Presupuesto 2027",
+      "Partida 16",
+      "Fonasa",
+      "Boletín 18.702-05",
+      "Cámara de Diputados"
+    ],
+    "status": "Verificado",
+    "source_type": "Comunicado parlamentario",
+    "url": "https://www.camara.cl/cms/2026/11/23/presupuesto-2027-camara-envia-a-mixta-diez-temas/",
+    "project_status": "Tercer trámite concluido · Presupuesto a Comisión Mixta",
+    "metric": {
+      "value": "28.207",
+      "unit": "millones CLP",
+      "qualification": "Recursos consignados vía Fonasa para LRS en modificaciones aprobadas; no es el presupuesto total de LRS"
+    }
+  },
+  {
+    "id": "minsal-revision-orientaciones-hormonizacion-2026-11-22",
+    "date": "2026-11-22",
+    "published": "2026-11-22",
+    "category": "actualidad",
+    "authority": "Ministerio de Salud",
+    "title": "MINSAL informa que continuará revisando orientaciones sobre hormonización cruzada",
+    "summary": "En un comunicado del 22 de noviembre, el Ministerio señaló que continuará revisando orientaciones técnicas y circulares relacionadas con hormonización cruzada, conforme al sentido de una indicación presentada por el Ejecutivo.",
+    "implications": "La comunicación describe un proceso de revisión ministerial; la publicación no equivale por sí misma a una nueva norma ni informa la entrada en vigencia de cambios clínicos.",
+    "medication": "",
+    "topics": [
+      "orientaciones técnicas",
+      "circulares",
+      "MINSAL"
+    ],
+    "status": "Verificado",
+    "source_type": "Comunicado ministerial",
+    "url": "https://www.minsal.cl/comunicado-de-prensa-22-de-noviembre-2026/"
+  },
+  {
+    "id": "supersalud-re-13656-2026-11-23",
+    "date": "2026-11-20",
+    "published": "2026-11-23",
+    "category": "legislacion",
+    "authority": "Superintendencia de Salud",
+    "title": "Superintendencia rechaza reposición de Nueva Masvida contra instrucción sobre licencias médicas",
+    "summary": "La Resolución Exenta IF/N.º 13656 rechaza el recurso contra la Circular IF/N.º 535, de 14 de septiembre de 2026, que prohíbe compensar obligaciones de las ISAPRES con empleadores públicos cuyos trabajadores hagan uso de licencia médica.",
+    "implications": "Se mantiene la instrucción impugnada en el ámbito de las licencias médicas del sector público. No modifica coberturas farmacéuticas.",
+    "medication": "",
+    "topics": [
+      "Licencias médicas",
+      "ISAPRE",
+      "Resolución IF 13656",
+      "Circular IF 535"
+    ],
+    "status": "Verificado",
+    "source_type": "Resolución oficial",
+    "url": "https://www.superdesalud.gob.cl/normativa/resolucion-exenta-if-n13656-emision-20-11-2026/"
+  },
+  {
+    "id": "minsal-602-trasplantes-2026-11-20",
+    "date": "2026-11-20",
+    "published": "2026-11-20",
+    "category": "actualidad",
+    "authority": "Ministerio de Salud",
+    "title": "MINSAL reporta 602 trasplantes en lo que va de 2026",
+    "summary": "El Ministerio informó 602 trasplantes realizados en el año hasta la fecha de publicación y señaló que corresponde al mayor registro desde 2000.",
+    "implications": "La cifra es un reporte institucional acumulado. La nota original entrega el contexto y el desglose asociado a la actividad de trasplantes.",
+    "medication": "",
+    "topics": [
+      "trasplantes",
+      "donación",
+      "actividad sanitaria"
+    ],
+    "status": "Verificado",
+    "source_type": "Estadística institucional",
+    "metric": {
+      "value": "602",
+      "unit": "trasplantes",
+      "qualification": "Acumulado informado por MINSAL"
+    },
+    "url": "https://www.minsal.cl/minsal-reporta-602-trasplantes-en-lo-que-va-del-ano-el-mayor-registro-desde-el-2000/"
+  },
+  {
+    "id": "cenabast-programa-hemofilia-621-1112-lr26",
+    "date": "2026-11-19",
+    "published": "2026-11-19",
+    "category": "compras",
+    "authority": "Cenabast",
+    "title": "Cenabast publica licitación para el Programa Hemofilia por $11.164 millones",
+    "summary": "El proceso 621-1112-LR26 solicita factor VIII recombinante de 500 y 1.000 UI. El índice público basado en Mercado Público informa un monto estimado de $11.164.133.750 CLP y cierre de ofertas el 21 de diciembre de 2026.",
+    "implications": "Proceso licitatorio, no adjudicación ni cobertura nueva. Las bases y el estado actualizado se consultan en Mercado Público por el código 621-1112-LR26.",
+    "medication": "Factor VIII recombinante",
+    "topics": [
+      "Hemofilia",
+      "Factor VIII",
+      "Cenabast",
+      "621-1112-LR26",
+      "Licitaciones"
+    ],
+    "status": "Verificado",
+    "source_type": "Índice de licitaciones con datos de Mercado Público",
+    "url": "https://calza.cl/licitacion/621-1112-LR26",
+    "metric": {
+      "value": "CLP 11.164.133.750",
+      "unit": "monto estimado",
+      "qualification": "Monto informado en índice de procesos"
+    }
+  },
+  {
+    "id": "senado-despacho-presupuesto-2027-2026-11-19",
+    "date": "2026-11-19",
+    "published": "2026-11-19",
+    "category": "datos",
+    "authority": "Sala del Senado",
+    "title": "Senado despacha el Presupuesto 2027 con modificaciones, incluida la Partida 16 de Salud",
+    "summary": "La tramitación oficial del Senado registra el despacho del proyecto en segundo trámite constitucional el 19 de noviembre, con modificaciones. El registro incluye la Partida 16 entre las partidas despachadas.",
+    "implications": "Las modificaciones regresaron a la Cámara de origen para su pronunciamiento. El despacho del Senado no equivale a la publicación de la ley.",
+    "medication": "Presupuesto sanitario",
+    "topics": [
+      "Presupuesto 2027",
+      "Partida 16",
+      "Boletín 18.702-05"
+    ],
+    "status": "Verificado",
+    "source_type": "Tramitación legislativa oficial",
+    "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=ultimos_vistos&mo=tramitacion"
+  },
+  {
+    "id": "isp-re-e5779-glp1-2026-11-19",
+    "date": "2026-11-19",
+    "published": "2026-11-19",
+    "category": "farmaceutico",
+    "authority": "Instituto de Salud Pública",
+    "title": "ISP dicta resolución sobre modificación de folletos de agonistas GLP-1",
+    "summary": "La Resolución Exenta E5779, de 19 de noviembre de 2026, dispone modificar los folletos de información al profesional y al paciente de los productos farmacéuticos que contienen agonistas del receptor GLP-1. Es un acto distinto de la nota de farmacovigilancia del 18 de noviembre.",
+    "implications": "Implica seguimiento de las obligaciones de actualización de información de seguridad por los titulares de registro; los detalles y plazos deben contrastarse con el texto íntegro.",
+    "medication": "Agonistas GLP-1",
+    "topics": [
+      "E5779",
+      "Farmacovigilancia",
+      "Folletos",
+      "Diabetes",
+      "Obesidad"
+    ],
+    "status": "Verificado",
+    "source_type": "Índice oficial de resoluciones",
+    "url": "https://www.ispch.cl/resoluciones/?pag=1&tipo=Medicamentos"
+  },
+  {
+    "id": "isp-glp1-naiona-2026-11-18",
+    "date": "2026-11-18",
+    "published": "2026-11-18",
+    "category": "farmaceutico",
+    "authority": "Instituto de Salud Pública · ANAMED",
+    "title": "El ISP emite una nota de farmacovigilancia sobre agonistas GLP-1 y riesgo de NOIANA",
+    "summary": "El ISP informó que instruirá actualizar los folletos dirigidos a pacientes y profesionales para medicamentos con agonistas del receptor GLP-1, a raíz del riesgo de neuropatía óptica isquémica anterior no arterítica.",
+    "implications": "La autoridad comunicó una medida de actualización de información de seguridad. La nota oficial describe el alcance y la evidencia considerada.",
+    "medication": "Agonistas del receptor GLP-1",
+    "topics": [
+      "farmacovigilancia",
+      "seguridad de medicamentos",
+      "NOIANA"
+    ],
+    "status": "Verificado",
+    "source_type": "Nota de farmacovigilancia",
+    "url": "https://www.ispch.gob.cl/noticia/isp-publica-nota-de-farmacovigilancia-sobre-agonistas-del-receptor-de-glp-1-por-riesgo-de-neuropatia-optica-isquemica-anterior-no-arteritica/"
+  },
+  {
+    "id": "senado-presupuesto-2027-salud-2026-11-18",
+    "date": "2026-11-18",
+    "published": "2026-11-18",
+    "category": "datos",
+    "authority": "Senado de Chile",
+    "title": "Senado respalda partida de Salud con compromiso de reposición para Ley Ricarte Soto",
+    "summary": "Diario y Radio Universidad de Chile informó la aprobación de la partida sanitaria y el compromiso del Ejecutivo de reponer recursos del sistema de alto costo, en la discusión del Presupuesto 2027.",
+    "implications": "La continuidad financiera de tratamientos de alto costo sigue vinculada al texto presupuestario definitivo.",
+    "medication": "Ley Ricarte Soto",
+    "url": "https://radio.uchile.cl/2026/11/18/senado-aprueba-presupuesto-para-salud-con-compromiso-del-gobierno-de-reponer-recursos-a-ley-ricarte-soto/",
+    "source_type": "Prensa",
+    "topics": [
+      "Presupuesto 2027",
+      "Ley Ricarte Soto",
+      "Partida 16"
+    ],
+    "status": "Verificado"
+  },
+  {
+    "id": "castro-reposicion-lrs-2026-11-18",
+    "date": "2026-11-18",
+    "published": "2026-11-18",
+    "category": "datos",
+    "authority": "Juan Luis Castro · Comisión de Salud",
+    "title": "Presidente de Comisión de Salud destaca acuerdo de reposición de recursos para LRS",
+    "summary": "El senador comunicó públicamente un acuerdo para reponer $28 mil millones en el contexto de la discusión presupuestaria.",
+    "implications": "La declaración identifica una prioridad de negociación; el monto definitivo debe comprobarse en el texto aprobado.",
+    "medication": "Ley Ricarte Soto",
+    "url": "https://www.pschile.cl/senador-juan-luis-castro-destaca-acuerdo-con-el-gobierno-para-reponer-28-mil-millones-a-la-ley-ricarte-soto-era-inaceptable-rebajar-esos-recursos/",
+    "source_type": "Declaración pública",
+    "topics": [
+      "Presupuesto 2027",
+      "Ley Ricarte Soto",
+      "Partida 16"
+    ],
+    "status": "Verificado"
+  },
+  {
+    "id": "camara-respuesta-epof-presupuesto-2026-11-18",
+    "date": "2026-11-18",
+    "published": "2026-11-18",
+    "category": "datos",
+    "authority": "Ministerio de Salud · Cámara de Diputados",
+    "title": "Respuesta ministerial sobre financiamiento de medicamentos para enfermedades poco frecuentes",
+    "summary": "En respuesta al oficio 27273 del diputado Andrés Celis, el Ministerio informó que el proyecto 2027 supera los $18,3 billones y contempla un aumento aproximado de 4,7% respecto de la base 2026 utilizada por la autoridad.",
+    "implications": "La respuesta permite contrastar las cifras de formulación presupuestaria y los antecedentes de enfermedades poco frecuentes con las modificaciones aprobadas durante la tramitación.",
+    "medication": "Enfermedades poco frecuentes",
+    "topics": [
+      "Presupuesto 2027",
+      "Ley Ricarte Soto",
+      "Oficio 27273",
+      "Partida 16"
+    ],
+    "status": "Verificado",
+    "source_type": "Respuesta a oficio de fiscalización",
+    "url": "https://www.camara.cl/verdoc.aspx?prmID=182484&prmTIPO=OFICIO_FISCALIZACION_RESPUESTA"
+  },
+  {
+    "id": "minsal-estrategia-cancer-cervicouterino-100-comunas-2026-11-17",
+    "date": "2026-11-17",
+    "published": "2026-11-17",
+    "category": "acceso",
+    "authority": "Ministerio de Salud",
+    "title": "MINSAL amplía a 100 comunas una estrategia de detección precoz del cáncer cervicouterino en APS",
+    "summary": "MINSAL anunció que las 100 comunas que tenían APS Universal se sumarán a la estrategia de pesquisa en consultorios y CESFAM. La ministra indicó que 128 comunas tendrán disponibilidad del examen de VPH en 2027; el plan incorpora una modalidad de autotest.",
+    "implications": "La nota describe una expansión progresiva de pesquisa y disponibilidad del examen. El anuncio no acredita por sí solo el inicio operativo en cada comuna.",
+    "medication": "",
+    "topics": [
+      "cáncer cervicouterino",
+      "atención primaria",
+      "detección precoz"
+    ],
+    "status": "Verificado",
+    "source_type": "Anuncio ministerial",
+    "metric": {
+      "value": "100",
+      "unit": "comunas",
+      "qualification": "Cobertura anunciada de la estrategia"
+    },
+    "url": "https://www.minsal.cl/ministerio-de-salud-amplia-a-100-comunas-la-estrategia-de-deteccion-precoz-del-cancer-cervicouterino-en-la-aps/"
+  },
+  {
+    "id": "chilecompra-innovacion-salud-2026-11-17",
+    "date": "2026-11-17",
+    "published": "2026-11-18",
+    "category": "compras",
+    "authority": "ChileCompra",
+    "title": "ChileCompra presenta mecanismos de contratación innovadora al sector salud",
+    "summary": "En el congreso de innovación sanitaria del Maule se discutieron instrumentos de contratación para desafíos públicos y se desarrolló un taller con el Laboratorio de Gobierno.",
+    "implications": "Abre una vía de diseño de futuras compras de innovación; no constituye una licitación o adjudicación farmacéutica.",
+    "medication": "",
+    "topics": [
+      "compras públicas",
+      "innovación",
+      "Maule"
+    ],
+    "status": "Verificado",
+    "source_type": "Fuente oficial",
+    "url": "https://www.chilecompra.cl/2026/11/chilecompra-impulsa-la-compra-publica-de-innovacion-en-congreso-de-innovacion-en-salud-del-maule/"
+  },
+  {
+    "id": "isp-darzalex-sin-registro-2026-11-16",
+    "date": "2026-11-16",
+    "published": "2026-11-16",
+    "category": "farmaceutico",
+    "authority": "Instituto de Salud Pública · ANAMED",
+    "title": "El ISP alerta sobre un producto comercializado como Darzalex 400 mg / 20 mL sin registro sanitario",
+    "summary": "La alerta del ISP del 16 de noviembre se refiere a un producto ofrecido como Darzalex 400 mg / 20 mL y clasificado por la autoridad en la categoría de falsificados o sin registro sanitario.",
+    "implications": "El aviso de seguridad identifica el producto objeto de la alerta. Consulta la publicación del ISP para revisar los detalles y las recomendaciones oficiales.",
+    "medication": "Producto comercializado como Darzalex",
+    "topics": [
+      "alerta sanitaria",
+      "producto sin registro",
+      "daratumumab"
+    ],
+    "status": "Verificado",
+    "source_type": "Alerta sanitaria",
+    "url": "https://www.ispch.gob.cl/alerta/alerta-de-productos-farmaceuticos-sin-registro-falsificados-alerta-a-la-comunidad-sobre-el-producto-comercializado-como-darzalex-400-mg-20-ml/"
+  },
+  {
+    "id": "isp-ondansetron-retiro-2026-11-13",
+    "date": "2026-11-13",
+    "published": "2026-11-13",
+    "category": "farmaceutico",
+    "authority": "Instituto de Salud Pública · ANAMED",
+    "title": "El ISP publica la alerta de retiro N.º 36/26 para ondansetrón inyectable de Vitafarma",
+    "summary": "La alerta publicada el 13 de noviembre se refiere a una solución inyectable de ondansetrón 8 mg / 4 mL de Vitafarma S.A. Los detalles del retiro se encuentran en el documento del ISP.",
+    "implications": "El registro identifica el producto y remite a la alerta primaria para confirmar lotes, alcance y motivo del retiro.",
+    "medication": "Ondansetrón",
+    "topics": [
+      "retiro del mercado",
+      "alerta 36/26",
+      "Vitafarma"
+    ],
+    "status": "Verificado",
+    "source_type": "Alerta de retiro del mercado",
+    "url": "https://www.ispch.gob.cl/alerta/alerta-de-retiro-del-mercado-n36-26-del-producto-farmaceutico-ondansetron-solucion-inyectable-8mg-4-ml-de-vitafarma-s-a/"
+  },
+  {
+    "id": "minsal-campana-vapeadores-adolescentes-2026-11-13",
+    "date": "2026-11-13",
+    "published": "2026-11-13",
+    "category": "actualidad",
+    "authority": "Ministerio de Salud",
+    "title": "MINSAL lanza una campaña preventiva ante el consumo adolescente de vapeadores",
+    "summary": "La campaña, presentada el 13 de noviembre y programada por un mes, apunta especialmente a adolescentes de 12 a 14 años y también a jóvenes de 18 a 20 años, madres, padres y cuidadores. MINSAL citó la EMTJ 2024: uno de cada tres estudiantes de 13 a 15 años había probado vapeadores con nicotina y 15% reportó consumo durante el último mes.",
+    "implications": "El anuncio instala la prevención del vapeo adolescente como prioridad de salud pública. Las cifras citadas corresponden a la EMTJ 2024; la publicación informa una campaña preventiva, no una nueva medida regulatoria.",
+    "medication": "",
+    "topics": [
+      "adolescentes",
+      "vapeo",
+      "prevención",
+      "EMTJ 2024"
+    ],
+    "status": "Verificado",
+    "source_type": "Campaña ministerial",
+    "url": "https://www.minsal.cl/pa-que-fumas-nueva-campana-ministerio-de-salud-alerta-el-dano-del-tabaco-y-vapeadores-en-adolescentes"
+  },
+  {
+    "id": "isp-cefazolina-retiro-2026-11-10",
+    "date": "2026-11-10",
+    "published": "2026-11-10",
+    "category": "farmaceutico",
+    "authority": "Instituto de Salud Pública · ANAMED",
+    "title": "El ISP comunica el retiro voluntario de un lote de cefazolina inyectable de Difem",
+    "summary": "El ISP publicó la alerta N.º 34/26 para cefazolina polvo para solución inyectable 1 g. La nota informativa atribuye la medida a la notificación del titular por la presencia de un cuerpo extraño en una unidad del producto.",
+    "implications": "La alerta se refiere al producto y lote señalados en la fuente; el alcance debe consultarse en la ficha oficial y su nota asociada.",
+    "medication": "Cefazolina",
+    "topics": [
+      "retiro del mercado",
+      "alerta 34/26",
+      "Difem"
+    ],
+    "status": "Verificado",
+    "source_type": "Alerta de retiro del mercado",
+    "url": "https://www.ispch.gob.cl/alerta/alerta-de-retiro-del-mercado-n34-26-del-producto-farmaceutico-cefazolina-polvo-para-solucion-inyectable-1-g-de-difem-laboratorios-s-a/"
+  },
+  {
+    "id": "senado-lrs-2026-11-10",
+    "date": "2026-11-10",
+    "published": "2026-11-10",
+    "category": "legislacion",
+    "authority": "Comisión de Salud del Senado",
+    "title": "La reforma de la Ley Ricarte Soto permanece pendiente de tratamiento",
+    "summary": "El historial de materias de la Comisión de Salud identifica el boletín 15.047-11 como no tratado el 10 de noviembre.",
+    "implications": "La presencia en tabla no equivale a avance legislativo ni a una decisión sobre cobertura.",
+    "medication": "Ley Ricarte Soto",
+    "topics": [
+      "15047-11",
+      "alto costo",
+      "tramitación"
+    ],
+    "status": "Verificado",
+    "source_type": "Fuente oficial",
+    "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=sesiones_celebradas&ano=2026&comi_nombre=de+Salud&desde=0&fecha=10%2F11%2F2026&hasta=0&idcomision=195&idpunto=nada&idsesion=23193&inicio=09%3A30&legi=0&listado=2&lugar=&mo=comisiones&termino=&tipo=3"
+  },
+  {
+    "category": "legislacion",
+    "status": "Verificado",
+    "id": "do-decreto-81-acreditacion-2026-11-24",
+    "date": "2026-11-09",
+    "published": "2026-11-24",
+    "authority": "Ministerio de Salud · Subsecretaría de Salud Pública",
+    "title": "Decreto Exento N.º 81 aprueba nuevo estándar de acreditación hospitalaria",
+    "summary": "El Diario Oficial publicó el decreto que aprueba la segunda versión del estándar de acreditación de prestadores institucionales de atención cerrada y su pauta de cotejo. El manual comprende 18 páginas y la pauta 143.",
+    "implications": "El manual y su pauta entrarán en vigor el 24 de noviembre de 2028, a los 24 meses de su publicación. En esa fecha se derogará el estándar del Decreto Exento N.º 18/2009. Hospitales y clínicas de atención cerrada disponen de ese período para preparar su adecuación.",
+    "medication": "",
+    "topics": [
+      "Acreditación",
+      "Calidad asistencial",
+      "Decreto 81/2026",
+      "CVE 2902520"
+    ],
+    "source_type": "Diario Oficial",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/24/44607/01/2902520.pdf"
+  },
+  {
+    "category": "legislacion",
+    "status": "Verificado",
+    "id": "do-decreto-80-osorno-2026-11-24",
+    "date": "2026-11-09",
+    "published": "2026-11-24",
+    "authority": "Ministerio de Salud · Subsecretaría de Salud Pública",
+    "title": "Decreto Exento N.º 80 rectifica subrogación del Servicio de Salud Osorno",
+    "summary": "Corrige el tercer orden de subrogación de la dirección del Servicio de Salud Osorno: corresponde al director del Hospital Río Negro y no al del Hospital Río Bueno.",
+    "implications": "Rectificación administrativa de alcance local; no modifica el financiamiento ni las prestaciones sanitarias.",
+    "medication": "",
+    "topics": [
+      "Servicio de Salud Osorno",
+      "Decreto 80/2026",
+      "CVE 2902519"
+    ],
+    "source_type": "Diario Oficial",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/24/44607/01/2902519.pdf"
+  },
+  {
+    "id": "cenabast-abastecimiento-115-hospitales-2026-11-09",
+    "date": "2026-11-09",
+    "published": "2026-11-09",
+    "category": "compras",
+    "authority": "Central de Abastecimiento del Sistema Nacional de Servicios de Salud · Cenabast",
+    "title": "Cenabast informa que 115 hospitales se han integrado a su sistema de abastecimiento",
+    "summary": "La Central reportó 115 hospitales conectados a la plataforma de interoperabilidad. La institución estimó que una mejor gestión de fármacos e insumos podría optimizar hasta CLP 35.000 millones en 24 meses.",
+    "implications": "El monto corresponde a una estimación institucional de optimización potencial y no a ahorros ejecutados o verificados.",
+    "medication": "Medicamentos e insumos",
+    "topics": [
+      "abastecimiento",
+      "hospitales",
+      "interoperabilidad"
+    ],
+    "status": "Verificado",
+    "source_type": "Anuncio institucional",
+    "metric": {
+      "value": "Hasta CLP 35.000 millones",
+      "unit": "estimación a 24 meses",
+      "qualification": "Proyección comunicada por Cenabast"
+    },
+    "url": "https://www.cenabast.cl/sistema-de-abastecimiento-unico-de-medicamentos-de-cenabast-permitira-optimizar-recursos-en-35-mil-millones/"
+  },
+  {
+    "id": "senado-modernizacion-salud-2026-11-09",
+    "date": "2026-11-09",
+    "published": "2026-11-09",
+    "category": "legislacion",
+    "authority": "Comisión de Salud del Senado",
+    "title": "Mesa de modernización entrega informe final a la Comisión de Salud",
+    "summary": "El registro de materias de la comisión confirma la recepción del informe final de la mesa de modernización sanitaria.",
+    "implications": "Las propuestas deben distinguirse de proyectos ingresados, decisiones normativas y medidas implementadas.",
+    "medication": "",
+    "topics": [
+      "reforma sanitaria",
+      "modernización"
+    ],
+    "status": "Verificado",
+    "source_type": "Fuente oficial",
+    "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=sesiones_celebradas&ano=2026&comi_nombre=de+Salud&desde=0&fecha=09%2F11%2F2026&hasta=0&idcomision=195&idpunto=nada&idsesion=23185&inicio=14%3A00&legi=0&listado=2&lugar=&mo=comisiones&termino=&tipo=3"
+  },
+  {
+    "category": "legislacion",
+    "status": "Verificado",
+    "id": "supersalud-circular-541-2026-11-05",
+    "date": "2026-11-05",
+    "published": "2026-11-05",
+    "authority": "Superintendencia de Salud",
+    "title": "Circular IF/N.º 541 aclara cálculo del deducible CAEC",
+    "summary": "La Superintendencia precisa la determinación de la base de cálculo del deducible de la Cobertura Adicional para Enfermedades Catastróficas.",
+    "implications": "Relevante para el financiamiento de atenciones catastróficas bajo CAEC; no equivale a una ampliación del GES o de la Ley Ricarte Soto.",
+    "medication": "",
+    "topics": [
+      "CAEC",
+      "Circular IF 541",
+      "Financiamiento"
+    ],
+    "source_type": "Circular oficial",
+    "url": "https://www.superdesalud.gob.cl/normativa/circular-if-n541-emision-5-11-2026/"
+  },
+  {
+    "category": "legislacion",
+    "status": "Verificado",
+    "id": "supersalud-circular-539-2026-11-05",
+    "date": "2026-10-30",
+    "published": "2026-11-05",
+    "authority": "Superintendencia de Salud",
+    "title": "Circular IF/N.º 539 precisa plazo de notificación en urgencias GES y Ricarte Soto",
+    "summary": "Aclara desde cuándo se computa el plazo de información de pacientes en urgencia por riesgo de muerte o secuela grave en el marco GES y de la Ley 20.850.",
+    "implications": "Precisión operativa para la notificación de urgencias; no incorpora nuevas patologías o medicamentos.",
+    "medication": "GES y Ley Ricarte Soto",
+    "topics": [
+      "Circular IF 539",
+      "GES",
+      "Ley 20.850",
+      "Urgencias"
+    ],
+    "source_type": "Circular oficial",
+    "url": "https://www.superdesalud.gob.cl/normativa/circular-if-n539-emision-30-10-2026/"
+  },
+  {
+    "id": "diprece-encavi-salud-bucal-2026-10-29",
+    "date": "2026-10-29",
+    "published": "2026-10-29",
+    "category": "datos",
+    "authority": "DIPRECE y Departamento de Epidemiología del MINSAL",
+    "title": "DIPRECE presenta resultados de salud bucal de la ENCAVI 2023-2024",
+    "summary": "Los resultados presentados el 20 de octubre muestran que el alto impacto de la salud bucal en la calidad de vida, medido por OHIP, bajó de 12,5% en 2015-2016 a 9,0% en 2023-2024. La encuesta también reportó que 13% de las personas de 15 años y más cumple simultáneamente las recomendaciones de cepillado con pasta dental dos veces al día y uso diario de hilo dental.",
+    "implications": "Los datos ofrecen una referencia nacional sobre salud bucal y desigualdades por edad, educación, ingresos y territorio. Corresponden a resultados de encuesta y no a cambios de cobertura o prestaciones.",
+    "medication": "",
+    "topics": [
+      "ENCAVI 2023-2024",
+      "salud bucal",
+      "desigualdades",
+      "OHIP"
+    ],
+    "status": "Verificado",
+    "source_type": "Resultados de encuesta nacional",
+    "url": "https://diprece.minsal.cl/webinar-salud-bucal-en-chile-encavi-2023-2024"
+  },
+  {
+    "id": "senado-lrs-2026-10-27",
+    "date": "2026-10-27",
+    "published": "2026-10-27",
+    "category": "legislacion",
+    "authority": "Comisión de Salud del Senado",
+    "title": "Comisión de Salud escucha al Ejecutivo sobre la reforma del Fondo de Alto Costo",
+    "summary": "La comisión recibió exposiciones de la ministra de Salud y del responsable de la coordinación de la Ley Ricarte Soto en el marco del estudio del boletín 15.047-11.",
+    "implications": "Hito del debate sobre sustentabilidad y distribución del fondo; no acredita aprobación de la reforma.",
+    "medication": "Ley Ricarte Soto",
+    "topics": [
+      "15047-11",
+      "alto costo",
+      "financiamiento"
+    ],
+    "status": "Verificado",
+    "source_type": "Fuente oficial",
+    "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=sesiones_celebradas&ano=2026&comi_nombre=de+Salud&desde=0&fecha=27%2F10%2F2026&hasta=0&idcomision=195&idpunto=nada&idsesion=23162&inicio=09%3A30&legi=0&listado=2&lugar=&mo=comisiones&termino=&tipo=3"
+  },
+  {
+    "category": "legislacion",
+    "status": "Verificado",
+    "id": "minsal-consulta-condiciones-comerciales-2026-10-26",
+    "date": "2026-10-26",
+    "published": "2026-10-26",
+    "authority": "Ministerio de Salud",
+    "title": "MINSAL consulta actualización del formulario de condiciones comerciales de medicamentos 2026",
+    "summary": "La consulta publicada el 26 de octubre propone actualizar el formulario aprobado por Resolución Exenta 957/2024. El periodo indicado es de 30 días corridos desde la publicación.",
+    "implications": "El calendario publicado sitúa el término previsto del periodo el 25 de noviembre. La propuesta no equivale a una norma definitiva; corresponde verificar el cierre y la eventual resolución posterior.",
+    "medication": "Medicamentos en general",
+    "topics": [
+      "Condiciones comerciales",
+      "Consulta pública",
+      "Resolución 957/2024",
+      "Medicamentos"
+    ],
+    "source_type": "Consulta pública oficial",
+    "url": "https://www.minsal.cl/consultas-publicas-vigentes/"
+  },
+  {
+    "category": "legislacion",
+    "status": "Verificado",
+    "id": "do-decreto-67-lrs-2026-11-05",
+    "date": "2026-10-22",
+    "published": "2026-11-05",
+    "authority": "Ministerio de Salud · Subsecretaría de Salud Pública",
+    "title": "Decreto Exento N.º 67 aprueba cinco establecimientos para la red Ricarte Soto",
+    "summary": "Aprueba prestadores para esclerosis múltiple, enfermedad de Crohn, lupus eritematoso sistémico, artritis psoriásica y artritis reumatoide refractaria. El Hospital Herminda Martín de Chillán queda aprobado solo para tratamiento de lupus; los demás registros incluyen confirmación, tratamiento y seguimiento.",
+    "implications": "Modifica la red autorizada de atención, no la nómina de tratamientos cubiertos. Fonasa debe publicar el listado de prestadores aprobados y con convenio suscrito.",
+    "medication": "Ley Ricarte Soto",
+    "topics": [
+      "Ley 20.850",
+      "Red de prestadores",
+      "Decreto 67/2026",
+      "CVE 2893876"
+    ],
+    "source_type": "Diario Oficial",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/05/44591/01/2893876.pdf"
+  },
+  {
+    "id": "cenabast-ges-coquimbo-tolterodina-2026-10-19",
+    "date": "2026-10-19",
+    "published": "2026-10-19",
+    "category": "acceso",
+    "authority": "Cenabast y Hospital San Pablo de Coquimbo",
+    "title": "Cenabast y Hospital de Coquimbo preparan un piloto para retirar tolterodina GES en farmacias Salcobrand",
+    "summary": "El convenio contempla que 100 pacientes de urología y ginecología retiren su tratamiento GES habitual con tolterodina 2 mg en tres locales Salcobrand de Coquimbo. Al anunciarse, el proyecto seguía en una fase de integración tecnológica y operativa; la entrega comenzaría una vez implementado el modelo.",
+    "implications": "El piloto busca acercar un tratamiento GES y reducir traslados a la farmacia hospitalaria. La firma del convenio no acreditaba que el servicio ya estuviera disponible para las pacientes.",
+    "medication": "Tolterodina 2 mg",
+    "topics": [
+      "GES",
+      "acceso",
+      "dispensación",
+      "Coquimbo"
+    ],
+    "status": "Verificado",
+    "source_type": "Convenio para piloto",
+    "url": "https://www.cenabast.cl/cenabast-hospital-de-coquimbo-y-salcobrand-firman-convenio-para-acercar-medicamentos-ges-gratuitos-a-pacientes-de-la-comuna"
+  },
+  {
+    "id": "senado-presupuesto-salud-2027-2026-10-19",
+    "date": "2026-10-19",
+    "published": "2026-10-19",
+    "category": "datos",
+    "authority": "Senado de Chile",
+    "title": "Subcomisión examina la Partida 16 del proyecto de Presupuestos 2027",
+    "summary": "La Tercera Subcomisión Mixta estudió la propuesta presupuestaria del Ministerio de Salud y recibió presentaciones de sus autoridades y servicios.",
+    "implications": "Es un hito de discusión del proyecto, no la ley aprobada ni una cifra definitiva de financiamiento.",
+    "medication": "",
+    "topics": [
+      "presupuesto 2027",
+      "partida 16",
+      "DIPRES"
+    ],
+    "status": "Verificado",
+    "source_type": "Fuente oficial",
+    "url": "https://www.senado.cl/actividad-legislativa/comisiones/618/23120"
+  },
+  {
+    "id": "supersalud-ges-casos-2026-10-14",
+    "date": "2026-10-14",
+    "published": "2026-10-14",
+    "category": "acceso",
+    "authority": "Superintendencia de Salud",
+    "title": "Autoridades presentan cifras acumuladas de utilización del GES",
+    "summary": "Los registros provisionales suman 62.554.296 casos entre julio de 2005 y junio de 2026, incluidos 17.177.933 activos al cierre del periodo.",
+    "implications": "Los casos no equivalen a personas únicas; permiten observar utilización y cobertura del régimen.",
+    "medication": "GES",
+    "topics": [
+      "garantías",
+      "Fonasa",
+      "Isapres",
+      "estadísticas"
+    ],
+    "status": "Verificado",
+    "source_type": "Fuente oficial",
+    "url": "https://www.superdesalud.gob.cl/noticias/2026/10/mas-de-62-millones-de-casos-ges-desde-2005-salud-presenta-cifras-actualizadas-y-llama-a-ejercer-las-garantias/"
+  },
+  {
+    "id": "cenabast-ley-cenabast-ahumada-2026-10-07",
+    "date": "2026-10-07",
+    "published": "2026-10-07",
+    "category": "acceso",
+    "authority": "Cenabast y Ministerio de Salud",
+    "title": "421 sucursales de Farmacias Ahumada se incorporan a la Ley Cenabast",
+    "summary": "Cenabast informó la adhesión de 421 locales de Farmacias Ahumada, que elevó a 1.703 el total de farmacias adheridas. La primera etapa consideró 26 medicamentos y la institución comunicó un ahorro promedio de 53% frente a los mismos productos en farmacias no adheridas.",
+    "implications": "La ampliación extiende la red de venta de medicamentos con precios regulados y puede reducir el gasto de bolsillo. El ahorro promedio y el catálogo corresponden a cifras comunicadas por Cenabast; disponibilidad y ahorro varían por producto y local.",
+    "medication": "",
+    "topics": [
+      "Ley Cenabast",
+      "precios",
+      "farmacias",
+      "medicamentos"
+    ],
+    "status": "Verificado",
+    "source_type": "Ampliación de red de dispensación",
+    "url": "https://www.cenabast.cl/421-locales-de-farmacias-ahumada-se-adhieren-a-la-ley-cenabast-para-fortalecer-la-cobertura-de-remedios-mas-baratos"
+  },
+  {
+    "id": "cenabast-barros-luco-yapp-2026-09-24",
+    "date": "2026-09-24",
+    "published": "2026-09-24",
+    "category": "acceso",
+    "authority": "Cenabast, Hospital Barros Luco Trudeau y Yapp",
+    "title": "Cenabast y el Hospital Barros Luco inician retiro gratuito de tratamientos en farmacias",
+    "summary": "El piloto comenzó en septiembre y contempla más de 1.500 pacientes con cáncer de mama, hiperplasia benigna de próstata, EPOC y asma de seis comunas del sur de Santiago. Los pacientes reciben aviso para retirar sus medicamentos sin costo en una farmacia adherida a la Ley Cenabast.",
+    "implications": "El modelo prueba un canal de dispensación fuera de la farmacia hospitalaria, con supervisión clínica del hospital y trazabilidad. La cobertura descrita corresponde a la fase inicial del piloto, no a una política nacional.",
+    "medication": "",
+    "topics": [
+      "acceso",
+      "dispensación",
+      "Yapp",
+      "Hospital Barros Luco"
+    ],
+    "status": "Verificado",
+    "source_type": "Inicio de piloto de acceso",
+    "url": "https://www.cenabast.cl/cenabast-hospital-barros-luco-trudeau-y-yapp-inician-piloto-para-el-retiro-de-medicamentos-gratuitos-en-farmacias-privadas"
+  },
+  {
+    "id": "chilecompra-webinar-salud-2026-09-03",
+    "date": "2026-09-03",
+    "published": "2026-09-03",
+    "category": "compras",
+    "authority": "ChileCompra",
+    "title": "ChileCompra difunde instrumentos de innovación en contrataciones sanitarias",
+    "summary": "La institución realizó una actividad con organizaciones del ecosistema de salud para explicar herramientas de contratación orientadas a la innovación.",
+    "implications": "Antecedente de desarrollo de capacidades; no acredita una compra ejecutada.",
+    "medication": "",
+    "topics": [
+      "compras públicas",
+      "innovación"
+    ],
+    "status": "Verificado",
+    "source_type": "Fuente oficial",
+    "url": "https://www.chilecompra.cl/2026/09/chilecompra-aborda-oportunidades-de-la-compra-publica-de-innovacion-en-webinar-sobre-transformacion-en-compras-en-salud/"
+  },
+  {
+    "id": "cenabast-barros-luco-despacho-domicilio-2026-08-13",
+    "date": "2026-08-13",
+    "published": "2026-08-13",
+    "category": "acceso",
+    "authority": "Cenabast y Hospital Barros Luco Trudeau",
+    "title": "Cenabast reporta un piloto de despacho domiciliario para pacientes del Hospital Barros Luco",
+    "summary": "En una nota del 13 de agosto, Cenabast informó que 90 pacientes con cáncer de mama y EPOC de Paine, Calera de Tango y Buin recibían sus tratamientos en el domicilio mediante un piloto junto al Hospital Barros Luco Trudeau y CorreosChile.",
+    "implications": "La modalidad reduce traslados para los pacientes incluidos en el piloto. El dato de 90 beneficiarios describe la situación comunicada en agosto y no acredita una expansión posterior del programa.",
+    "medication": "",
+    "topics": [
+      "acceso",
+      "despacho domiciliario",
+      "Cenabast",
+      "Hospital Barros Luco"
+    ],
+    "status": "Verificado",
+    "source_type": "Piloto de dispensación domiciliaria",
+    "url": "https://www.cenabast.cl/pacientes-del-hospital-barros-luco-reciben-medicamentos-en-sus-hogares-gracias-a-piloto-de-cenabast"
+  },
+  {
+    "id": "supersalud-ges-caec-2026-05-13",
+    "date": "2026-05-13",
+    "published": "2026-05-13",
+    "category": "acceso",
+    "authority": "Superintendencia de Salud",
+    "title": "Superintendencia informa instrucciones sobre cobertura oncológica GES y CAEC",
+    "summary": "La autoridad comunicó instrucciones a las Isapres relativas a información y gestión de la cobertura de pacientes oncológicos.",
+    "implications": "La instrucción es relevante para la oportunidad de acceso; el alcance específico debe consultarse en el acto oficial.",
+    "medication": "",
+    "topics": [
+      "oncología",
+      "GES",
+      "CAEC",
+      "Isapres"
+    ],
+    "status": "Verificado",
+    "source_type": "Fuente oficial",
+    "url": "https://www.superdesalud.gob.cl/noticias/2026/05/superintendencia-de-salud-instruye-a-las-isapres-informar-y-gestionar-sin-demoras-la-cobertura-ges-y-caec-para-todos-los-pacientes-con-cancer/"
   }
 ]
