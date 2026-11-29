@@ -1,5 +1,9 @@
 # HealthScope Chile
 
+> Independent health policy and pharmaceutical intelligence observatory for Chile. Public-source regulatory monitoring, GES and Ley Ricarte Soto coverage, medicines, procurement, budgets and clinical research.
+
+[![Live platform](https://img.shields.io/badge/Live_platform-Explore-174B5B?style=flat-square)](https://selguetagodoy.github.io/healthscope/) [![Stars](https://img.shields.io/github/stars/selguetagodoy/healthscope?style=flat-square&logo=github)](https://github.com/selguetagodoy/healthscope/stargazers) [![Research portfolio](https://img.shields.io/badge/Research-Portfolio-17354A?style=flat-square)](https://github.com/selguetagodoy)
+
 Observatorio independiente de inteligencia sanitaria y farmacéutica. HealthScope organiza información pública sobre decisiones sanitarias, medicamentos, compras, cobertura y datos de Chile, con enlaces a las fuentes originales.
 
 **Versión:** 1.1 · **Idioma:** español de Chile · **Arquitectura:** HTML, CSS, JavaScript y JSON estáticos.
@@ -83,3 +87,14 @@ Búsqueda transversal por registro, páginas independientes, detalle íntegro de
 La proyección pública de patentes excluye títulos exclusivamente cosméticos mediante una regla textual conservadora y etiqueta usos mixtos. La selección IPC sigue siendo un universo documental, no una certificación de patentes de medicamentos.
 
 HealthScope Chile es un proyecto independiente creado y construido por Sebastián Elgueta Godoy.
+
+## Community and collaboration / Comunidad y colaboración
+
+This is an independent public-source research project. Researchers, policy analysts and developers are welcome to suggest sources, report incorrect data, improve documentation and propose reproducible connectors.
+
+- [Report an issue or propose a source](https://github.com/selguetagodoy/healthscope/issues/new).
+- Include the source URL, date, affected record or module, and steps to reproduce when relevant. Do not include personal, patient or confidential client information.
+- For code contributions, open a focused pull request explaining the change and its validation. Preserve source provenance, data limitations and the existing editorial distinction between verified and pending records.
+- If this project is useful, consider starring the repository and [following the research portfolio](https://github.com/selguetagodoy).
+
+**Español:** Se reciben propuestas de nuevas fuentes públicas, correcciones de datos y mejoras de documentación o código mediante Issues y Pull Requests. No se deben compartir datos personales ni información confidencial.
