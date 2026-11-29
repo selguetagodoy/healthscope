@@ -1,5 +1,35 @@
 [
   {
+    "authority": "Ministerio de Salud",
+    "captured_at": "2026-11-29T19:11:37-03:00",
+    "category": "actualidad",
+    "date": "2026-11-29",
+    "id": "minsal-noticias-9ed86f32ca9412b342",
+    "medication": "",
+    "published": "2026-11-29",
+    "source_id": "minsal-noticias",
+    "source_type": "Fuente oficial",
+    "status": "Pendiente de revisión",
+    "summary": "Así lo dio a conocer la subsecretaria de Salud Pública, Dra. Alejandra Pizarro. La instancia coordinará la respuesta de especialistas del Minsal, la Seremi y el Servicio de Salud. El ministerio espera reforzar los equipos de salud mental en 2027. Además, llamaron a usar la línea gratuita *4141 en casos de crisis. El Ministerio de […] La entrada Ministerio de Salud crea por primera vez una mesa técnica regional para prevenir suicidios en Magallanes se publicó primero en Ministerio de Salud de Chile .",
+    "title": "Ministerio de Salud crea por primera vez una mesa técnica regional para prevenir suicidios en Magallanes",
+    "url": "https://www.minsal.cl/ministerio-de-salud-crea-por-primera-vez-una-mesa-tecnica-regional-para-prevenir-suicidios-en-magallanes"
+  },
+  {
+    "authority": "Portal Red Salud",
+    "captured_at": "2026-11-29T19:11:37-03:00",
+    "category": "prensa",
+    "date": "2026-11-28",
+    "id": "media-portal-red-salud-d3595e95606ec493bf",
+    "medication": "",
+    "published": "2026-11-28",
+    "source_id": "media-portal-red-salud",
+    "source_type": "Prensa",
+    "status": "Pendiente de revisión",
+    "summary": "",
+    "title": "Reportaje | Fibrosis pulmonar: Chile es el tercer país del mundo con mayor mortalidad y expertos proponen diez medidas para mejorar el diagnóstico y tratamiento",
+    "url": "https://portalredsalud.cl/2026/11/28/reportaje-fibrosis-pulmonar-chile-es-el-tercer-pais-del-mundo-con-mayor-mortalidad-y-expertos-proponen-diez-medidas-para-mejorar-el-diagnostico-y-tratamiento"
+  },
+  {
     "authority": "Portal Red Salud",
     "captured_at": "2026-11-28T19:10:16-03:00",
     "category": "prensa",
@@ -13,6 +43,36 @@
     "summary": "",
     "title": "Columna de opinión | La salud visual infantil: mucho más que ver bien, una parte fundamental del desarrollo",
     "url": "https://portalredsalud.cl/2026/11/28/columna-de-opinion-la-salud-visual-infantil-mucho-mas-que-ver-bien-una-parte-fundamental-del-desarrollo"
+  },
+  {
+    "authority": "Portal Red Salud",
+    "captured_at": "2026-11-29T19:11:37-03:00",
+    "category": "prensa",
+    "date": "2026-11-28",
+    "id": "media-portal-red-salud-84d04e82193c8c7159",
+    "medication": "",
+    "published": "2026-11-28",
+    "source_id": "media-portal-red-salud",
+    "source_type": "Prensa",
+    "status": "Pendiente de revisión",
+    "summary": "",
+    "title": "Reportaje | Desafíos en Cáncer inicia una nueva etapa para transformar el futuro de la oncología en Chile",
+    "url": "https://portalredsalud.cl/2026/11/28/reportaje-desafios-en-cancer-inicia-una-nueva-etapa-para-transformar-el-futuro-de-la-oncologia-en-chile"
+  },
+  {
+    "authority": "Portal Red Salud",
+    "captured_at": "2026-11-29T19:11:37-03:00",
+    "category": "prensa",
+    "date": "2026-11-28",
+    "id": "media-portal-red-salud-831c4aae0a6e839147",
+    "medication": "",
+    "published": "2026-11-28",
+    "source_id": "media-portal-red-salud",
+    "source_type": "Prensa",
+    "status": "Pendiente de revisión",
+    "summary": "",
+    "title": "Reportaje | Chile registra una tasa de 14,8 casos de cáncer gástrico por cada 100 mil habitantes y se sitúa entre los países con mayor incidencia de América Latina",
+    "url": "https://portalredsalud.cl/2026/11/28/reportaje-chile-registra-una-tasa-de-148-casos-de-cancer-gastrico-por-cada-100-mil-habitantes-y-se-situa-entre-los-paises-con-mayor-incidencia-de-america-latina"
   },
   {
     "authority": "Portal Red Salud",
@@ -118,6 +178,21 @@
     "summary": "",
     "title": "Columna de opinión | ¿Ortodoncia invisible por internet? Un especialista advierte qué puede pasar si nadie controla tu tratamiento",
     "url": "https://portalredsalud.cl/2026/11/28/columna-de-opinion-ortodoncia-invisible-por-internet-un-especialista-advierte-que-puede-pasar-si-nadie-controla-tu-tratamiento"
+  },
+  {
+    "authority": "Portal Red Salud",
+    "captured_at": "2026-11-29T19:11:37-03:00",
+    "category": "prensa",
+    "date": "2026-11-28",
+    "id": "media-portal-red-salud-0489905881f8f8ad7c",
+    "medication": "",
+    "published": "2026-11-28",
+    "source_id": "media-portal-red-salud",
+    "source_type": "Prensa",
+    "status": "Pendiente de revisión",
+    "summary": "",
+    "title": "Columna de opinión | Urgencia y equidad: el desafío del cáncer de pulmón",
+    "url": "https://portalredsalud.cl/2026/11/28/columna-de-opinion-urgencia-y-equidad-el-desafio-del-cancer-de-pulmon"
   },
   {
     "authority": "Diario El Día",
