@@ -1,5 +1,44 @@
 [
   {
+    "id": "uchile-vih-sifilis-jornada-2026-12-01",
+    "date": "2026-12-01",
+    "published": "2026-12-01",
+    "category": "actualidad",
+    "authority": "Universidad de Chile · Hospital Clínico",
+    "title": "Día Mundial del Sida: jornada gratuita incorpora detección rápida de VIH y sífilis",
+    "summary": "La Universidad de Chile programó para el 1 de diciembre, desde las 09:00, una jornada abierta de detección rápida de VIH y sífilis en su Casa Central. Los equipos del Hospital Clínico ofrecen orientación y consejería.",
+    "implications": "La actividad promueve el acceso al diagnóstico oportuno; no implica cambios en las coberturas GES.",
+    "topics": [
+      "VIH",
+      "Sífilis",
+      "Prevención",
+      "Diagnóstico"
+    ],
+    "source_type": "Fuente oficial",
+    "url": "https://uchile.cl/agenda/247698/campana-gratuita-de-deteccion-rapida-de-vih-y-sifilis",
+    "status": "Verificado",
+    "medication": ""
+  },
+  {
+    "id": "senado-salud-ricarte-soto-agenda-2026-12-01",
+    "date": "2026-12-01",
+    "published": "2026-12-01",
+    "category": "legislacion",
+    "authority": "Senado · Comisión de Salud",
+    "title": "Comisión de Salud agenda discusión de la reforma de la Ley Ricarte Soto",
+    "summary": "La citación para el 1 de diciembre incluye el boletín 15.047-11, que busca optimizar la sustentabilidad del Fondo de Diagnósticos y Tratamientos de Alto Costo. La agenda contempla la participación de representantes de Fundación Me Muevo y la Cámara de la Innovación Farmacéutica.",
+    "implications": "Es un hito de tramitación, no una aprobación ni una ampliación confirmada de cobertura. Los acuerdos de la sesión requieren confirmación documental.",
+    "topics": [
+      "Ley Ricarte Soto",
+      "Medicamentos de alto costo",
+      "Congreso"
+    ],
+    "source_type": "Actividad legislativa",
+    "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=1&trk=article-ssr-frontend-pulse_little-text-block",
+    "status": "Verificado",
+    "medication": ""
+  },
+  {
     "status": "Verificado",
     "medication": "",
     "published": "2026-11-27",
