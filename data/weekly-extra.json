@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-29T19:12:06-03:00",
+  "checked_at": "2026-11-30T21:05:01-03:00",
   "diario": [
     {
       "id": "ec56bb47362c973a233995",
@@ -22,13 +22,13 @@
       "url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php",
       "status": "ok",
       "dates_checked": [
+        "2026-11-30",
         "2026-11-29",
         "2026-11-28",
         "2026-11-27",
         "2026-11-26",
         "2026-11-25",
-        "2026-11-24",
-        "2026-11-23"
+        "2026-11-24"
       ],
       "errors": [],
       "items_seen": 1
@@ -37,9 +37,11 @@
       "id": "Senado de Chile",
       "name": "Senado de Chile",
       "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=ultimos_vistos&mo=tramitacion",
-      "status": "ok",
+      "status": "error",
       "items_seen": 0,
-      "errors": []
+      "errors": [
+        "HTTP Error 403: Forbidden"
+      ]
     },
     {
       "id": "Cámara de Diputadas y Diputados",
@@ -68,7 +70,7 @@
       "status": "error",
       "items_seen": 0,
       "errors": [
-        "not enough values to unpack (expected 3, got 2)"
+        "HTTP Error 503: Service Unavailable"
       ]
     }
   ]

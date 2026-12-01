@@ -1,9 +1,9 @@
 {
-  "window_start": "2026-11-23",
-  "window_end": "2026-11-29",
-  "generated_at": "2026-11-29T19:12:06-03:00",
-  "last_monitor_at": "2026-11-29T22:11:37Z",
-  "extra_checked_at": "2026-11-29T19:12:06-03:00",
+  "window_start": "2026-11-24",
+  "window_end": "2026-11-30",
+  "generated_at": "2026-11-30T21:05:01-03:00",
+  "last_monitor_at": "2026-12-01T00:03:42Z",
+  "extra_checked_at": "2026-11-30T21:05:01-03:00",
   "legislative_tracker": {
     "updated": "2026-11-27",
     "projects": [
@@ -502,54 +502,6 @@
       "summary": "MINSAL informó que la Contraloría Regional del Maule tomó razón del término unilateral y anticipado del contrato con Astaldi, tras la paralización de las obras del nuevo hospital desde julio de 2025.",
       "implications": "El trámite permite avanzar hacia una nueva licitación de infraestructura. No acredita que el nuevo proceso haya sido publicado ni adjudicado.",
       "new_since_previous": false
-    },
-    {
-      "id": "camara-presupuesto-2027-salud-2026-11-23",
-      "published": "2026-11-23",
-      "title": "Cámara respalda $28.207 millones para la Ley Ricarte Soto y Salud queda fuera de las discrepancias enviadas a Mixta",
-      "authority": "Cámara de Diputadas y Diputados",
-      "source_type": "Comunicado parlamentario",
-      "url": "https://www.camara.cl/cms/2026/11/23/presupuesto-2027-camara-envia-a-mixta-diez-temas/",
-      "topic": "Presupuesto y financiamiento",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 12,
-      "status": "Verificado",
-      "summary": "En tercer trámite, la Cámara aprobó la mayor parte de las enmiendas del Senado por 138 votos a favor y realizó votaciones separadas. Entre los cambios aprobados, informó $28.207 millones vía Fonasa para la Ley Ricarte Soto. Salud no figura entre las diez partidas con diferencias remitidas a Mixta.",
-      "implications": "El acuerdo sobre los recursos para LRS avanzó en tercer trámite. Los 138 votos corresponden al conjunto principal de enmiendas, no a una votación exclusiva de LRS. Resta el despacho del presupuesto general y su publicación.",
-      "new_since_previous": false
-    },
-    {
-      "id": "isp-ram-esavi-base-2026-11-23",
-      "published": "2026-11-23",
-      "title": "El ISP publica la base anonimizada de notificaciones RAM y ESAVI desde 2014",
-      "authority": "Instituto de Salud Pública · ANAMED",
-      "source_type": "Base de datos pública",
-      "url": "https://www.ispch.gob.cl/noticia/el-isp-disponibiliza-la-base-de-datos-de-reportes-de-sospechas-de-reacciones-adversas-a-medicamentos-ram-y-eventos-supuestamente-atribuibles-a-vacunacion-e-inmunizacion-esavi-registrados-desde-201/",
-      "topic": "Medicamentos y seguridad",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 7,
-      "status": "Verificado",
-      "summary": "El instituto habilitó una base descargable y de actualización periódica sobre sospechas de reacciones adversas a medicamentos y eventos supuestamente atribuibles a vacunas. La ficha técnica informa registros desde 2014 y un periodo disponible hasta octubre de 2026.",
-      "implications": "El conjunto permite investigación secundaria en farmacovigilancia; su uso requiere considerar el carácter de notificación de sospecha y las notas metodológicas del ISP.",
-      "new_since_previous": false
-    },
-    {
-      "id": "supersalud-re-13656-2026-11-23",
-      "published": "2026-11-23",
-      "title": "Superintendencia rechaza reposición de Nueva Masvida contra instrucción sobre licencias médicas",
-      "authority": "Superintendencia de Salud",
-      "source_type": "Resolución oficial",
-      "url": "https://www.superdesalud.gob.cl/normativa/resolucion-exenta-if-n13656-emision-20-11-2026/",
-      "topic": "Regulación y Congreso",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 2,
-      "status": "Verificado",
-      "summary": "La Resolución Exenta IF/N.º 13656 rechaza el recurso contra la Circular IF/N.º 535, de 14 de septiembre de 2026, que prohíbe compensar obligaciones de las ISAPRES con empleadores públicos cuyos trabajadores hagan uso de licencia médica.",
-      "implications": "Se mantiene la instrucción impugnada en el ámbito de las licencias médicas del sector público. No modifica coberturas farmacéuticas.",
-      "new_since_previous": false
     }
   ],
   "candidates": [
@@ -615,7 +567,7 @@
       "status": "Pendiente de revisión",
       "summary": "",
       "implications": "",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "media-portal-red-salud-c633c98866cabcdd86",
@@ -757,21 +709,21 @@
       "name": "Cooperativa",
       "url": "https://www.cooperativa.cl/noticias/site/tax/port/all/rss____1.xml",
       "status": "ok",
-      "items_seen": 0,
+      "items_seen": 1,
       "errors": []
     },
     {
       "name": "Diario El Día",
       "url": "https://www.diarioeldia.cl/rss/salud/",
       "status": "ok",
-      "items_seen": 3,
+      "items_seen": 2,
       "errors": []
     },
     {
       "name": "CIPER",
       "url": "https://www.ciperchile.cl/feed/",
       "status": "ok",
-      "items_seen": 0,
+      "items_seen": 1,
       "errors": []
     },
     {
@@ -824,13 +776,13 @@
       "url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php",
       "status": "ok",
       "dates_checked": [
+        "2026-11-30",
         "2026-11-29",
         "2026-11-28",
         "2026-11-27",
         "2026-11-26",
         "2026-11-25",
-        "2026-11-24",
-        "2026-11-23"
+        "2026-11-24"
       ],
       "errors": [],
       "items_seen": 1
@@ -839,9 +791,11 @@
       "id": "Senado de Chile",
       "name": "Senado de Chile",
       "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=ultimos_vistos&mo=tramitacion",
-      "status": "ok",
+      "status": "error",
       "items_seen": 0,
-      "errors": []
+      "errors": [
+        "HTTP Error 403: Forbidden"
+      ]
     },
     {
       "id": "Cámara de Diputadas y Diputados",
@@ -870,7 +824,7 @@
       "status": "error",
       "items_seen": 0,
       "errors": [
-        "not enough values to unpack (expected 3, got 2)"
+        "HTTP Error 503: Service Unavailable"
       ]
     }
   ],
@@ -901,9 +855,6 @@
     "camara-citacion-salud-2026-11-24",
     "minsal-educacion-prevencion-suicidio-2026-11-24",
     "minsal-linares-contrato-2026-11-24",
-    "camara-presupuesto-2027-salud-2026-11-23",
-    "isp-ram-esavi-base-2026-11-23",
-    "supersalud-re-13656-2026-11-23",
     "media-portal-red-salud-5d720e29055e6f963b",
     "media-portal-red-salud-d4bd294d65500b9928",
     "media-portal-red-salud-36ab6ff0e822493e4f",
