@@ -1,5 +1,81 @@
 [
   {
+    "id": "superdesalud-circular-534-vigencia-20261201",
+    "category": "acceso",
+    "authority": "Superintendencia de Salud",
+    "title": "Entra en vigencia Circular IF N° 534: Isapres deben emitir bonos si falla la identificación biométrica",
+    "summary": "Desde el 1 de diciembre, si fallan la huella y el mecanismo auxiliar de identificación, se debe garantizar la emisión del bono electrónico mediante la cédula de identidad. No se puede exigir justificación médica ni condicionar el acceso a la atención.",
+    "implications": "Refuerza el acceso a prestaciones y exige adecuar los procesos de identificación de aseguradoras y prestadores.",
+    "topics": [
+      "Isapres",
+      "Biometría",
+      "Bonos electrónicos",
+      "Circular IF 534"
+    ],
+    "source_type": "Fuente oficial",
+    "url": "https://www.superdesalud.gob.cl/noticias/2026/12/superintendencia-de-salud-desde-hoy-si-el-lector-de-huella-no-reconoce-a-una-persona-la-isapre-debera-garantizar-igual-la-emision-del-bono/",
+    "date": "2026-12-01",
+    "published": "2026-12-01",
+    "status": "Verificado",
+    "medication": ""
+  },
+  {
+    "id": "minsal-balance-vih-20261201",
+    "category": "actualidad",
+    "authority": "Ministerio de Salud · TVN",
+    "title": "Minsal reporta 68.188 personas en tratamiento antirretroviral y anuncia campaña extendida para 2027",
+    "summary": "Según TVN, el balance presentado por el Minsal el 1 de diciembre registra 68.188 personas en tratamiento, máximo de los últimos cinco años. La autoridad anunció que ampliará la campaña preventiva al primer semestre de 2027, con acciones regionales.",
+    "implications": "El anuncio apunta a fortalecer prevención y continuidad terapéutica; no establece una nueva cobertura GES.",
+    "topics": [
+      "VIH",
+      "Tratamiento antirretroviral",
+      "Prevención"
+    ],
+    "source_type": "Prensa",
+    "url": "https://www.tvn.cl/noticias/chile-registra-cifra-record-de-personas-en-tratamiento-contra-el-vih",
+    "date": "2026-12-01",
+    "published": "2026-12-01",
+    "status": "Verificado",
+    "medication": ""
+  },
+  {
+    "id": "isapres-banmedica-vidatres-gremio-20261201",
+    "category": "actualidad",
+    "authority": "Asociación de Isapres · Emol",
+    "title": "Banmédica y Vida Tres se reincorporan a la Asociación de Isapres",
+    "summary": "Emol informó que ambas aseguradoras retornan al gremio tras casi tres años fuera de la asociación.",
+    "implications": "El cambio modifica la representación gremial de la industria; no supone una modificación de los contratos de salud.",
+    "topics": [
+      "Isapres",
+      "Representación gremial"
+    ],
+    "source_type": "Prensa",
+    "url": "https://www.emol.com/noticias/Economia/2026/12/01/1218735/banmedica-y-vida-tres.html",
+    "date": "2026-12-01",
+    "published": "2026-12-01",
+    "status": "Verificado",
+    "medication": ""
+  },
+  {
+    "id": "isapres-suscripciones-20261201",
+    "category": "datos",
+    "authority": "Superintendencia de Salud · Diario Financiero",
+    "title": "Isapres registran saldo acumulado positivo de contratos a septiembre de 2026",
+    "summary": "Según Diario Financiero, las cifras de enero a septiembre muestran 171.840 suscripciones y 170.756 términos de contrato, un saldo positivo de 1.084. Los datos corresponden a septiembre, no al cierre anual.",
+    "implications": "El indicador muestra un cambio en la evolución neta de contratos; no equivale a un aumento del mismo tamaño en beneficiarios.",
+    "topics": [
+      "Isapres",
+      "Contratos",
+      "Estadísticas"
+    ],
+    "source_type": "Prensa",
+    "url": "https://www.df.cl/empresas/salud/isapres-consolidan-recuperacion-y-acumulan-mas-suscripciones-que",
+    "date": "2026-12-01",
+    "published": "2026-12-01",
+    "status": "Verificado",
+    "medication": ""
+  },
+  {
     "id": "hospital-salvador-apertura-2026-11-30",
     "date": "2026-11-30",
     "published": "2026-11-30",
@@ -64,7 +140,7 @@
     "category": "legislacion",
     "authority": "Senado · Comisión de Salud",
     "title": "Comisión de Salud agenda discusión de la reforma de la Ley Ricarte Soto",
-    "summary": "La citación para el 1 de diciembre incluye el boletín 15.047-11, que busca optimizar la sustentabilidad del Fondo de Diagnósticos y Tratamientos de Alto Costo. La agenda contempla la participación de representantes de Fundación Me Muevo y la Cámara de la Innovación Farmacéutica.",
+    "summary": "La citación del 1 de diciembre contempla los boletines 15.047-11 y 17.567-11, refundidos, para revisar la sustentabilidad del Fondo de Diagnósticos y Tratamientos de Alto Costo. Se invitó a Fundación Me Muevo y a la Cámara de la Innovación Farmacéutica.",
     "implications": "Es un hito de tramitación, no una aprobación ni una ampliación confirmada de cobertura. Los acuerdos de la sesión requieren confirmación documental.",
     "topics": [
       "Ley Ricarte Soto",
@@ -72,7 +148,7 @@
       "Congreso"
     ],
     "source_type": "Actividad legislativa",
-    "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=1&trk=article-ssr-frontend-pulse_little-text-block",
+    "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=1",
     "status": "Verificado",
     "medication": ""
   },
