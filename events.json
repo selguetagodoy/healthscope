@@ -1,5 +1,43 @@
 [
   {
+    "id": "hospital-salvador-apertura-2026-11-30",
+    "date": "2026-11-30",
+    "published": "2026-11-30",
+    "category": "actualidad",
+    "authority": "Subsecretaría de Redes Asistenciales · BioBioChile",
+    "title": "Hospital del Salvador posterga su apertura hasta el segundo trimestre de 2027",
+    "summary": "El subsecretario de Redes Asistenciales, Julio Montt, informó que la puesta en marcha del nuevo hospital se estima para el segundo trimestre de 2027. El Instituto Nacional de Geriatría iniciaría sus atenciones antes, durante diciembre de 2026.",
+    "implications": "El nuevo calendario condiciona la disponibilidad de capacidad hospitalaria en la red. La apertura sigue siendo una proyección, no una fecha definitiva.",
+    "topics": [
+      "Infraestructura hospitalaria",
+      "Redes asistenciales",
+      "Hospital del Salvador"
+    ],
+    "source_type": "Prensa",
+    "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/11/30/marcha-blanca-compleja-hospital-del-salvador-posterga-su-estreno-para-el-segundo-trimestre-de-2027.shtml",
+    "status": "Verificado",
+    "medication": ""
+  },
+  {
+    "id": "seremi-arica-vih-prevencion-2026-12-01",
+    "date": "2026-12-01",
+    "published": "2026-12-01",
+    "category": "actualidad",
+    "authority": "Seremi de Salud de Arica y Parinacota · Frontera Norte",
+    "title": "Arica refuerza prevención del VIH y presenta antecedentes epidemiológicos regionales",
+    "summary": "La Seremi de Salud realizó una actividad de prevención en Plaza Colón, según Frontera Norte. La autoridad informó 519 notificaciones regionales de VIH/SIDA entre 2021 y 2025, de acuerdo con cifras provisorias de EPIVIGILA.",
+    "implications": "Los datos requieren validación definitiva y no equivalen a una estimación de prevalencia. La actividad refuerza la prevención y el diagnóstico oportuno.",
+    "topics": [
+      "VIH",
+      "Vigilancia epidemiológica",
+      "Arica y Parinacota"
+    ],
+    "source_type": "Prensa",
+    "url": "https://www.fronteranorte.cl/2026/12/01/seremi-de-salud-realiza-feria-de-prevencion-del-vih-en-plaza-colon-y-destaca-baja-de-casos-en-2025/",
+    "status": "Verificado",
+    "medication": ""
+  },
+  {
     "id": "uchile-vih-sifilis-jornada-2026-12-01",
     "date": "2026-12-01",
     "published": "2026-12-01",
