@@ -1,7 +1,7 @@
 {
   "window_start": "2026-11-26",
   "window_end": "2026-12-02",
-  "generated_at": "2026-12-02T09:30:09-03:00",
+  "generated_at": "2026-12-02T14:59:00-03:00",
   "last_monitor_at": "2026-12-02T12:29:21Z",
   "extra_checked_at": "2026-12-02T09:30:09-03:00",
   "legislative_tracker": {
@@ -57,10 +57,10 @@
       {
         "title": "Reforma del Fondo de Diagnósticos y Tratamientos de Alto Costo",
         "bulletin": "15.047-11",
-        "status": "En discusión · Comisión de Salud del Senado",
-        "summary": "El 1 de diciembre la Comisión de Salud recibió a Fundación Me Muevo y CIF. Según prensa especializada, se debatieron reglas de financiamiento del fondo, continuidad de coberturas ante eventuales traslados al GES y farmacovigilancia de biosimilares.",
-        "next": "Seguir indicaciones del Ejecutivo y decisiones formales. No se verificó ampliación de cobertura ni traspaso de medicamentos específicos.",
-        "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=sesiones_celebradas&ano=2026&comi_nombre=de+Salud&desde=0&fecha=24%2F11%2F2026&hasta=0&idcomision=195&idpunto=nada&idsesion=23231&inicio=09%3A30&legi=0&listado=2&lugar=&mo=comisiones&termino=&tipo=3",
+        "status": "Pendiente en Comisión de Salud · suma urgencia renovada el 01/12",
+        "summary": "Acta oficial del 1 de diciembre: exposiciones de Fundación Me Muevo y CIF, discusión pendiente, reiteración de oficio S 80/2026 sobre guías GES. Mensaje 509-374 renueva suma urgencia.",
+        "next": "Nueva sesión de Salud y seguimiento de indicaciones; sin ampliación de coberturas ni traspaso específico confirmado.",
+        "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=15047-11",
         "timeline": [
           {
             "date": "2026-11-24",
@@ -74,8 +74,13 @@
           },
           {
             "date": "2026-12-01",
-            "title": "Audiencia de pacientes e industria: financiamiento y continuidad de tratamientos (prensa especializada)",
-            "url": "https://veredictum.cl/ley-ricarte-soto-financiamiento-evaluacion-y-biosimilares/"
+            "title": "Acta oficial: discusión pendiente y reiteración de oficio sobre guías GES",
+            "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=195&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de%20Salud&idsesion=23263&idpunto=nada&fecha=01/12/2026&inicio=09:30&termino=&lugar=&listado=2"
+          },
+          {
+            "date": "2026-12-01",
+            "title": "Mensaje 509-374 renueva suma urgencia",
+            "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=15047-11"
           }
         ]
       },
@@ -87,25 +92,88 @@
         "next": "Discusión en Comisión de Salud; seguimiento de indicaciones y votaciones.",
         "url": "https://camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18784-11&prmID=19452",
         "timeline": []
+      },
+      {
+        "title": "Garantías de pago de prestaciones electivas o programadas",
+        "bulletin": "18.930-11",
+        "status": "Primer trámite constitucional · Senado",
+        "summary": "Moción ingresada el 1 de diciembre para regular la exigencia de pagarés y otros títulos de crédito por prestaciones sanitarias programadas.",
+        "next": "Seguimiento de la discusión legislativa.",
+        "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=18930-11",
+        "timeline": [
+          {
+            "date": "2026-12-01",
+            "title": "Ingreso de la iniciativa",
+            "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=18930-11"
+          }
+        ]
       }
     ]
   },
   "schedule": "Cada 3 horas en jornada hábil; fin de semana, corte diario. Horario aproximado según UTC y estación.",
   "verified": [
     {
+      "id": "senado-agenda-personal-salud-20261202",
+      "published": "2026-12-02",
+      "title": "Agenda del 2 de diciembre: movilidad de médicos en zonas extremas y contrato por horas",
+      "authority": "Senado",
+      "source_type": "Actividad legislativa",
+      "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=2",
+      "topic": "Regulación y Congreso",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 10,
+      "status": "Verificado",
+      "summary": "La citación oficial agenda de 12:30 a 14:00 el estudio particular del boletín 11.929-13 sobre contrato por horas, con el Colegio de Enfermeras invitado. De 15:00 a 16:00 se contempla votar la indicación del Ejecutivo al boletín 18.548-11 sobre movilidad territorial de médicos en período asistencial obligatorio.",
+      "implications": "Ambas materias inciden en organización laboral y disponibilidad de personal sanitario. Son citaciones, no resultados de votación.",
+      "new_since_previous": true
+    },
+    {
       "id": "senado-salud-ricarte-soto-audiencia-20261201",
       "published": "2026-12-01",
-      "title": "Reforma Ricarte Soto: pacientes e industria plantean cambios al financiamiento y garantías de continuidad",
+      "title": "Senado mantiene pendiente reforma Ricarte Soto y reitera oficio sobre actualización de guías GES",
       "authority": "Senado · Comisión de Salud",
-      "source_type": "Prensa",
-      "url": "https://veredictum.cl/ley-ricarte-soto-financiamiento-evaluacion-y-biosimilares/",
+      "source_type": "Fuente oficial",
+      "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=195&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de%20Salud&idsesion=23263&idpunto=nada&fecha=01/12/2026&inicio=09:30&termino=&lugar=&listado=2",
       "topic": "Regulación y Congreso",
       "vote_result": "",
       "vote_totals": "",
       "score": 20,
       "status": "Verificado",
-      "summary": "El 1 de diciembre expusieron Fundación Me Muevo y CIF. Según Veredictum, la fundación planteó una regla de crecimiento vinculada al gasto efectivo y garantías ante eventuales traslados al GES; CIF propuso vincular el crecimiento al PIB y reportó una ejecución de $267.000 millones, cifra presentada por el gremio. La comisión acordó reiterar la solicitud de información sobre guías clínicas GES.",
-      "implications": "Se mantiene abierto el debate sobre sostenibilidad, evaluación de tecnologías y biosimilares. No se verificó una decisión de incorporar nuevos tratamientos ni traspasos específicos al GES.",
+      "summary": "El acta oficial del 1 de diciembre confirma las exposiciones de Fundación Me Muevo y CIF y que el proyecto quedó pendiente para otra sesión. La comisión acordó reiterar el oficio S 80/2026 sobre actualización de guías GES, oficiar al Minsal por la unidad de diálisis de Chile Chico e invitar a la CNEP a exponer sobre licencias médicas (boletín 17.678-11).",
+      "implications": "La discusión de sostenibilidad continúa sin aprobación de nuevas coberturas ni traspasos específicos al GES. Según prensa especializada, la CIF planteó vincular el crecimiento del fondo al PIB; sus cifras de ejecución corresponden a lo expuesto por el gremio.",
+      "new_since_previous": true
+    },
+    {
+      "id": "senado-18930-11-pagares-20261201",
+      "published": "2026-12-01",
+      "title": "Ingresa moción para regular pagarés exigidos como garantía de prestaciones de salud programadas",
+      "authority": "Senado",
+      "source_type": "Fuente oficial",
+      "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=18930-11",
+      "topic": "Regulación y Congreso",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 10,
+      "status": "Verificado",
+      "summary": "El boletín 18.930-11, ingresado el 1 de diciembre, busca regular la exigencia de pagarés y otros títulos de crédito como garantía de pago de prestaciones electivas o programadas. La ficha oficial lo sitúa en primer trámite constitucional en el Senado.",
+      "implications": "Podría modificar las condiciones de acceso y garantías financieras exigidas por prestadores. No es una norma vigente.",
+      "new_since_previous": true
+    },
+    {
+      "id": "senado-lrs-suma-urgencia-20261201",
+      "published": "2026-12-01",
+      "title": "Ejecutivo renueva suma urgencia a la reforma de la Ley Ricarte Soto",
+      "authority": "Senado · Ejecutivo",
+      "source_type": "Fuente oficial",
+      "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=15047-11",
+      "topic": "Regulación y Congreso",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 10,
+      "status": "Verificado",
+      "summary": "La ficha de tramitación registra el mensaje 509-374 del 1 de diciembre: retira y hace presente la urgencia suma para el boletín matriz 15.047-11, refundido con 17.567-11. El proyecto continúa en segundo trámite constitucional y en primer informe de Salud.",
+      "implications": "El cambio de urgencia no equivale a indicaciones nuevas, aprobación de la reforma ni incorporación de tratamientos.",
       "new_since_previous": true
     },
     {
@@ -315,6 +383,22 @@
       "summary": "La Seremi de Salud realizó una actividad de prevención en Plaza Colón, según Frontera Norte. La autoridad informó 519 notificaciones regionales de VIH/SIDA entre 2021 y 2025, de acuerdo con cifras provisorias de EPIVIGILA.",
       "implications": "Los datos requieren validación definitiva y no equivalen a una estimación de prevalencia. La actividad refuerza la prevención y el diagnóstico oportuno.",
       "new_since_previous": false
+    },
+    {
+      "id": "do-antofagasta-res-2948-20261130",
+      "published": "2026-11-30",
+      "title": "Diario Oficial: Servicio de Salud Antofagasta actualiza delegaciones de facultades institucionales",
+      "authority": "Ministerio de Salud · Servicio de Salud Antofagasta",
+      "source_type": "Diario Oficial",
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/30/44612/01/2908507.pdf",
+      "topic": "Regulación y Congreso",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 10,
+      "status": "Verificado",
+      "summary": "La edición ordinaria 44.612 del 30 de noviembre publica el extracto de la resolución exenta 2.948/2026 (CVE 2908507), que refunde y actualiza delegaciones de facultades institucionales.",
+      "implications": "Hito administrativo de gobernanza de la red regional. El sumario no acredita cambios en cobertura o financiamiento nacional.",
+      "new_since_previous": true
     },
     {
       "id": "isp-anticoagulantes-farmacovigilancia-20261130",
@@ -918,6 +1002,10 @@
     "media-portal-red-salud-d4bd294d65500b9928",
     "media-portal-red-salud-ad00ca5ba60523a487",
     "minsal-noticias-9ed86f32ca9412b342",
-    "media-portal-red-salud-c633c98866cabcdd86"
+    "media-portal-red-salud-c633c98866cabcdd86",
+    "senado-agenda-personal-salud-20261202",
+    "senado-18930-11-pagares-20261201",
+    "senado-lrs-suma-urgencia-20261201",
+    "do-antofagasta-res-2948-20261130"
   ]
 }
