@@ -1,5 +1,24 @@
 [
   {
+    "id": "isp-retiro-38-26-20261201",
+    "category": "farmaceutico",
+    "authority": "ISP · ANAMED",
+    "title": "ISP publica alerta de retiro N.º 38/26: Amlipros 10/40",
+    "summary": "El ISP publicó el 1 de diciembre la alerta de retiro N.º 38/26 sobre Amlipros 10/40 comprimidos recubiertos de Ascend Laboratories SpA. Consultar el documento oficial para los lotes afectados.",
+    "implications": "Revisar inventario y lotes afectados conforme a la alerta; no extrapolar el retiro a todas las presentaciones.",
+    "medication": "Amlipros",
+    "topics": [
+      "ISP",
+      "Retiro del mercado",
+      "Seguridad de medicamentos"
+    ],
+    "url": "https://www.ispch.cl/alerta/alerta-de-retiro-del-mercado-n38-26-del-producto-farmaceutico-amlipros-10-40-comprimidos-recubiertos-de-ascend-laboratories-spa/",
+    "date": "2026-12-01",
+    "published": "2026-12-01",
+    "status": "Verificado",
+    "source_type": "Fuente oficial"
+  },
+  {
     "id": "cenabast-dapsona-f30144-20261201",
     "category": "farmaceutico",
     "authority": "Cenabast · ISP",
