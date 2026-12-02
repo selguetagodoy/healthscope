@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T06:00:17-03:00",
+  "checked_at": "2026-12-02T09:30:09-03:00",
   "diario": [],
   "legislative": [],
   "sources": [
@@ -33,7 +33,7 @@
     {
       "id": "Cámara de Diputadas y Diputados",
       "name": "Cámara de Diputadas y Diputados",
-      "url": "https://camara.cl/legislacion/comisiones/resultados.aspx?prmID=4894",
+      "url": "https://www.camara.cl/legislacion/comisiones/resultados.aspx?prmID=767",
       "status": "error",
       "items_seen": 0,
       "errors": [
@@ -54,11 +54,13 @@
       "id": "camara-xml-votos",
       "name": "Cámara · Votaciones oficiales XML",
       "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarVotacionesXAnno?prmAnno=2026",
-      "status": "error",
+      "status": "ok",
       "items_seen": 0,
-      "errors": [
-        "not enough values to unpack (expected 3, got 2)"
-      ]
+      "annual_records": 1892,
+      "latest_date": "2026-12-01",
+      "week_records": 13,
+      "budget_context_records": 0,
+      "errors": []
     }
   ]
 }
