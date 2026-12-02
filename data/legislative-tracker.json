@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-12-02",
   "projects": [
     {
       "title": "Presupuesto 2027 · Salud",
@@ -52,8 +52,8 @@
       "title": "Reforma del Fondo de Diagnósticos y Tratamientos de Alto Costo",
       "bulletin": "15.047-11",
       "status": "En discusión · Comisión de Salud del Senado",
-      "summary": "El 24 de noviembre la Comisión de Salud recibió a Cenabast, la Sociedad Chilena de Gastroenterología y FAME Chile. La discusión incluyó trazabilidad, compras y sostenibilidad del fondo; el proyecto sigue pendiente.",
-      "next": "Continuar audiencias y discusión del proyecto. No existe decisión de traspaso de medicamentos específicos a GES.",
+      "summary": "El 1 de diciembre la Comisión de Salud recibió a Fundación Me Muevo y CIF. Según prensa especializada, se debatieron reglas de financiamiento del fondo, continuidad de coberturas ante eventuales traslados al GES y farmacovigilancia de biosimilares.",
+      "next": "Seguir indicaciones del Ejecutivo y decisiones formales. No se verificó ampliación de cobertura ni traspaso de medicamentos específicos.",
       "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=sesiones_celebradas&ano=2026&comi_nombre=de+Salud&desde=0&fecha=24%2F11%2F2026&hasta=0&idcomision=195&idpunto=nada&idsesion=23231&inicio=09%3A30&legi=0&listado=2&lugar=&mo=comisiones&termino=&tipo=3",
       "timeline": [
         {
@@ -65,6 +65,11 @@
           "date": "2026-11-26",
           "title": "Se difunden antecedentes de Cenabast sobre trazabilidad y acuerdos de riesgo compartido",
           "url": "https://www.diarioestrategia.cl/texto-diario/mostrar/6109741/cenabast-comienza-ronda-audiencias-cambios-ley-ricarte-soto"
+        },
+        {
+          "date": "2026-12-01",
+          "title": "Audiencia de pacientes e industria: financiamiento y continuidad de tratamientos (prensa especializada)",
+          "url": "https://veredictum.cl/ley-ricarte-soto-financiamiento-evaluacion-y-biosimilares/"
         }
       ]
     },
