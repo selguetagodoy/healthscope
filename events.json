@@ -1,7 +1,7 @@
 [
   {
     "id": "cenabast-dapsona-f30144-20261201",
-    "category": "acceso",
+    "category": "farmaceutico",
     "authority": "Cenabast · ISP",
     "title": "Cenabast obtiene el único registro sanitario vigente de dapsona 100 mg",
     "summary": "Cenabast anunció la titularidad del registro F-30144/26 para dapsona 100 mg, fabricada por Macleods Pharmaceuticals. El abastecimiento dependía de importaciones excepcionales; los procesos de adquisición para la red pública se prevén desde 2027.",
@@ -40,7 +40,7 @@
   },
   {
     "id": "isp-retiro-39-26-20261201",
-    "category": "actualidad",
+    "category": "farmaceutico",
     "authority": "ISP · ANAMED",
     "title": "ISP publica alerta de retiro del mercado N.º 39/26: cefazolina inyectable 1 g",
     "summary": "El ISP publicó el 1 de diciembre la alerta N.º 39/26 relativa a cefazolina polvo para solución inyectable de 1 g de Difem Laboratorios S.A. Consultar el documento oficial para identificar los lotes y el alcance del retiro.",
@@ -59,7 +59,7 @@
   },
   {
     "id": "isp-retiro-37-26-20261201",
-    "category": "actualidad",
+    "category": "farmaceutico",
     "authority": "ISP · ANAMED",
     "title": "ISP publica alerta de retiro del mercado N.º 37/26: cloruro de sodio inyectable 0,9%",
     "summary": "El ISP publicó el 1 de diciembre una alerta sobre cloruro de sodio solución inyectable 0,9% de Laboratorio Sanderson SpA. Los lotes y el alcance deben consultarse en el documento oficial.",
