@@ -51,10 +51,10 @@
     {
       "title": "Reforma del Fondo de Diagnósticos y Tratamientos de Alto Costo",
       "bulletin": "15.047-11",
-      "status": "En discusión · Comisión de Salud del Senado",
-      "summary": "El 1 de diciembre la Comisión de Salud recibió a Fundación Me Muevo y CIF. Según prensa especializada, se debatieron reglas de financiamiento del fondo, continuidad de coberturas ante eventuales traslados al GES y farmacovigilancia de biosimilares.",
-      "next": "Seguir indicaciones del Ejecutivo y decisiones formales. No se verificó ampliación de cobertura ni traspaso de medicamentos específicos.",
-      "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=sesiones_celebradas&ano=2026&comi_nombre=de+Salud&desde=0&fecha=24%2F11%2F2026&hasta=0&idcomision=195&idpunto=nada&idsesion=23231&inicio=09%3A30&legi=0&listado=2&lugar=&mo=comisiones&termino=&tipo=3",
+      "status": "Pendiente en Comisión de Salud · suma urgencia renovada el 01/12",
+      "summary": "Acta oficial del 1 de diciembre: exposiciones de Fundación Me Muevo y CIF, discusión pendiente, reiteración de oficio S 80/2026 sobre guías GES. Mensaje 509-374 renueva suma urgencia.",
+      "next": "Nueva sesión de Salud y seguimiento de indicaciones; sin ampliación de coberturas ni traspaso específico confirmado.",
+      "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=15047-11",
       "timeline": [
         {
           "date": "2026-11-24",
@@ -68,8 +68,13 @@
         },
         {
           "date": "2026-12-01",
-          "title": "Audiencia de pacientes e industria: financiamiento y continuidad de tratamientos (prensa especializada)",
-          "url": "https://veredictum.cl/ley-ricarte-soto-financiamiento-evaluacion-y-biosimilares/"
+          "title": "Acta oficial: discusión pendiente y reiteración de oficio sobre guías GES",
+          "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=comisiones&ac=sesiones_celebradas&idcomision=195&tipo=3&legi=0&ano=2026&desde=0&hasta=0&comi_nombre=de%20Salud&idsesion=23263&idpunto=nada&fecha=01/12/2026&inicio=09:30&termino=&lugar=&listado=2"
+        },
+        {
+          "date": "2026-12-01",
+          "title": "Mensaje 509-374 renueva suma urgencia",
+          "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=15047-11"
         }
       ]
     },
@@ -81,6 +86,21 @@
       "next": "Discusión en Comisión de Salud; seguimiento de indicaciones y votaciones.",
       "url": "https://camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18784-11&prmID=19452",
       "timeline": []
+    },
+    {
+      "title": "Garantías de pago de prestaciones electivas o programadas",
+      "bulletin": "18.930-11",
+      "status": "Primer trámite constitucional · Senado",
+      "summary": "Moción ingresada el 1 de diciembre para regular la exigencia de pagarés y otros títulos de crédito por prestaciones sanitarias programadas.",
+      "next": "Seguimiento de la discusión legislativa.",
+      "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=18930-11",
+      "timeline": [
+        {
+          "date": "2026-12-01",
+          "title": "Ingreso de la iniciativa",
+          "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=18930-11"
+        }
+      ]
     }
   ]
 }
