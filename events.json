@@ -1,5 +1,65 @@
 [
   {
+    "id": "senado-salud-ricarte-soto-audiencia-20261201",
+    "category": "legislacion",
+    "authority": "Senado · Comisión de Salud",
+    "title": "Reforma Ricarte Soto: pacientes e industria plantean cambios al financiamiento y garantías de continuidad",
+    "summary": "El 1 de diciembre expusieron Fundación Me Muevo y CIF. Según Veredictum, la fundación planteó una regla de crecimiento vinculada al gasto efectivo y garantías ante eventuales traslados al GES; CIF propuso vincular el crecimiento al PIB y reportó una ejecución de $267.000 millones, cifra presentada por el gremio. La comisión acordó reiterar la solicitud de información sobre guías clínicas GES.",
+    "implications": "Se mantiene abierto el debate sobre sostenibilidad, evaluación de tecnologías y biosimilares. No se verificó una decisión de incorporar nuevos tratamientos ni traspasos específicos al GES.",
+    "medication": "",
+    "topics": [
+      "Ley Ricarte Soto",
+      "GES",
+      "Alto costo",
+      "Financiamiento",
+      "Biosimilares"
+    ],
+    "url": "https://veredictum.cl/ley-ricarte-soto-financiamiento-evaluacion-y-biosimilares/",
+    "date": "2026-12-01",
+    "published": "2026-12-01",
+    "status": "Verificado",
+    "source_type": "Prensa"
+  },
+  {
+    "id": "camara-salud-jurel-resultados-20261201",
+    "category": "legislacion",
+    "authority": "Cámara · Comisión de Salud",
+    "title": "Comisión de Salud aprueba en general proyecto de etiquetado del jurel y fija plazo de indicaciones",
+    "summary": "El 1 de diciembre la comisión aprobó en general el boletín 17.800-11 y fijó el plazo de indicaciones para el 11 de diciembre al mediodía. El diputado autor presentó el boletín 18.041-18; los proyectos sobre ambulancias (18.497-11 y 18.854-11) y celiaquía (18.839-11) quedaron pendientes.",
+    "implications": "El proyecto de rotulación avanza a discusión particular; las otras iniciativas no registraron aprobación en la sesión.",
+    "medication": "",
+    "topics": [
+      "Código Sanitario",
+      "Rotulación",
+      "Celiaquía",
+      "Ambulancias"
+    ],
+    "url": "https://www.camara.cl/legislacion/comisiones/resultados.aspx?prmID=767",
+    "date": "2026-12-01",
+    "published": "2026-12-01",
+    "status": "Verificado",
+    "source_type": "Fuente oficial"
+  },
+  {
+    "id": "camara-reajuste-sector-publico-20261201",
+    "category": "legislacion",
+    "authority": "Cámara · Comisión de Hacienda",
+    "title": "Hacienda inicia discusión del reajuste del sector público de 4,6% en dos etapas",
+    "summary": "El Ejecutivo ingresó el boletín 18.940 el 1 de diciembre. Propone reajustes de 2,3% en diciembre de 2026 y 2,3% en septiembre de 2027, además de beneficios y disposiciones sectoriales de salud e incentivo al retiro.",
+    "implications": "Relevante para remuneraciones y planificación del gasto de la red pública. Sigue en tramitación; no constituye una ley aprobada.",
+    "medication": "",
+    "topics": [
+      "Financiamiento",
+      "Personal de salud",
+      "Reajuste sector público"
+    ],
+    "url": "https://www.camara.cl/cms/2026/12/01/hacienda-inicio-el-analisis-del-reajuste-del-sector-publico/",
+    "date": "2026-12-01",
+    "published": "2026-12-01",
+    "status": "Verificado",
+    "source_type": "Fuente oficial"
+  },
+  {
     "id": "isp-retiro-38-26-20261201",
     "category": "farmaceutico",
     "authority": "ISP · ANAMED",
@@ -172,25 +232,6 @@
     "medication": ""
   },
   {
-    "id": "hospital-salvador-apertura-2026-11-30",
-    "date": "2026-11-30",
-    "published": "2026-11-30",
-    "category": "actualidad",
-    "authority": "Subsecretaría de Redes Asistenciales · BioBioChile",
-    "title": "Hospital del Salvador posterga su apertura hasta el segundo trimestre de 2027",
-    "summary": "El subsecretario de Redes Asistenciales, Julio Montt, informó que la puesta en marcha del nuevo hospital se estima para el segundo trimestre de 2027. El Instituto Nacional de Geriatría iniciaría sus atenciones antes, durante diciembre de 2026.",
-    "implications": "El nuevo calendario condiciona la disponibilidad de capacidad hospitalaria en la red. La apertura sigue siendo una proyección, no una fecha definitiva.",
-    "topics": [
-      "Infraestructura hospitalaria",
-      "Redes asistenciales",
-      "Hospital del Salvador"
-    ],
-    "source_type": "Prensa",
-    "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/11/30/marcha-blanca-compleja-hospital-del-salvador-posterga-su-estreno-para-el-segundo-trimestre-de-2027.shtml",
-    "status": "Verificado",
-    "medication": ""
-  },
-  {
     "id": "seremi-arica-vih-prevencion-2026-12-01",
     "date": "2026-12-01",
     "published": "2026-12-01",
@@ -230,23 +271,61 @@
     "medication": ""
   },
   {
-    "id": "senado-salud-ricarte-soto-agenda-2026-12-01",
-    "date": "2026-12-01",
-    "published": "2026-12-01",
-    "category": "legislacion",
-    "authority": "Senado · Comisión de Salud",
-    "title": "Comisión de Salud agenda discusión de la reforma de la Ley Ricarte Soto",
-    "summary": "La citación del 1 de diciembre contempla los boletines 15.047-11 y 17.567-11, refundidos, para revisar la sustentabilidad del Fondo de Diagnósticos y Tratamientos de Alto Costo. Se invitó a Fundación Me Muevo y a la Cámara de la Innovación Farmacéutica.",
-    "implications": "Es un hito de tramitación, no una aprobación ni una ampliación confirmada de cobertura. Los acuerdos de la sesión requieren confirmación documental.",
+    "id": "isp-anticoagulantes-farmacovigilancia-20261130",
+    "category": "farmaceutico",
+    "authority": "ISP · ANAMED",
+    "title": "ISP publica nota de farmacovigilancia sobre anticoagulantes orales",
+    "summary": "El listado oficial de alertas del 30 de noviembre incorpora una nota sobre riesgo de sangrado uterino anormal y ruptura esplénica atraumática asociado a anticoagulantes orales.",
+    "implications": "Consultar el documento oficial para el alcance y recomendaciones; se trata de una comunicación de seguridad, no de un retiro general.",
+    "medication": "Anticoagulantes orales",
     "topics": [
-      "Ley Ricarte Soto",
-      "Medicamentos de alto costo",
-      "Congreso"
+      "Farmacovigilancia",
+      "Anticoagulantes",
+      "Seguridad"
     ],
-    "source_type": "Actividad legislativa",
-    "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=1",
+    "url": "https://www.ispch.cl/alerta/nota-informativa-de-farmacovigilancia-anticoagulantes-orales-y-riesgo-de-sangrado-uterino-anormal-y-ruptura-esplenica-atraumatica/",
+    "date": "2026-11-30",
+    "published": "2026-11-30",
+    "status": "Verificado",
+    "source_type": "Fuente oficial"
+  },
+  {
+    "id": "hospital-salvador-apertura-2026-11-30",
+    "date": "2026-11-30",
+    "published": "2026-11-30",
+    "category": "actualidad",
+    "authority": "Subsecretaría de Redes Asistenciales · BioBioChile",
+    "title": "Hospital del Salvador posterga su apertura hasta el segundo trimestre de 2027",
+    "summary": "El subsecretario de Redes Asistenciales, Julio Montt, informó que la puesta en marcha del nuevo hospital se estima para el segundo trimestre de 2027. El Instituto Nacional de Geriatría iniciaría sus atenciones antes, durante diciembre de 2026.",
+    "implications": "El nuevo calendario condiciona la disponibilidad de capacidad hospitalaria en la red. La apertura sigue siendo una proyección, no una fecha definitiva.",
+    "topics": [
+      "Infraestructura hospitalaria",
+      "Redes asistenciales",
+      "Hospital del Salvador"
+    ],
+    "source_type": "Prensa",
+    "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/11/30/marcha-blanca-compleja-hospital-del-salvador-posterga-su-estreno-para-el-segundo-trimestre-de-2027.shtml",
     "status": "Verificado",
     "medication": ""
+  },
+  {
+    "id": "isp-e5978-oxaliplatino-20261127",
+    "category": "farmaceutico",
+    "authority": "ISP · ANAMED",
+    "title": "Resolución E5978: ISP modifica folletos de medicamentos con oxaliplatino",
+    "summary": "El registro oficial del ISP identifica la resolución E5978, de fecha 27 de noviembre, sobre modificación de información para profesionales y pacientes de productos que contienen oxaliplatino. La fecha corresponde al acto informado por el registro.",
+    "implications": "Relevante para titulares de registros y farmacovigilancia oncológica. Consultar la resolución para las instrucciones específicas.",
+    "medication": "Oxaliplatino",
+    "topics": [
+      "Resolución ISP",
+      "Oncología",
+      "Información de medicamentos"
+    ],
+    "url": "https://ispch.cl/wp-content/uploads/resoluciones/37330_RES.EXTA.%20OXALIPLATINO.pdf",
+    "date": "2026-11-27",
+    "published": "2026-11-27",
+    "status": "Verificado",
+    "source_type": "Fuente oficial"
   },
   {
     "status": "Verificado",
