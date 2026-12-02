@@ -16,7 +16,7 @@ DATA=ROOT/"data"
 TZ=ZoneInfo("America/Santiago")
 DO="https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php"
 SENATE="https://tramitacion.senado.cl/appsenado/index.php?ac=ultimos_vistos&mo=tramitacion"
-CHAMBER="https://camara.cl/legislacion/comisiones/resultados.aspx?prmID=4894"
+CHAMBER="https://www.camara.cl/legislacion/comisiones/resultados.aspx?prmID=767"
 CHAMBER_PRESS="https://www.camara.cl/cms/prensa/"
 CHAMBER_AGENDA="https://camara.cl/legislacion/comisiones/citaciones.aspx?prmID=767&prmIdTipo=2101"
 def read(name,default):
@@ -113,7 +113,7 @@ def legislative_rows(doc,authority,source_type,base,today):
     return result
 
 CHAMBER_VOTES="https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarVotacionesXAnno"
-def vote_rows(raw,today):
+def vote_rows(raw,today,with_diagnostics=False):
     """Read only vote aggregates; never publish individual identifiers or votes."""
     import xml.etree.ElementTree as ET
     root=ET.fromstring(raw)
@@ -150,15 +150,17 @@ def vote_rows(raw,today):
         r["summary"]=" · ".join(filter(None,[outcome,r["vote_totals"]]))
         result.append(r)
     if not scanned:raise ValueError("Empty annual vote collection")
+    if with_diagnostics:
+        return result,scanned,{"latest_date":max(dates,default=""),"week_records":week_count,"budget_context_records":budget_context}
     return result,scanned
 def collect_chamber_votes(today):
-    result=[];scanned=0
+    result=[];scanned=0;diagnostics=[]
     for year in sorted({today.year,(today-timedelta(days=6)).year}):
         url=CHAMBER_VOTES+"?prmAnno="+str(year)
         with urlopen(Request(url,headers={"User-Agent":"HealthScopeChile/1.2 public legislative monitor","Accept":"text/xml,application/xml"}),timeout=35) as response:
             raw=response.read(30_000_001)
         if len(raw)>30_000_000:raise ValueError("Annual XML exceeds limit")
-        rows,n,diag=vote_rows(raw,today);result.extend(rows);scanned+=n;diagnostics.append(diag)
+        rows,n,diag=vote_rows(raw,today,with_diagnostics=True);result.extend(rows);scanned+=n;diagnostics.append(diag)
     return result,scanned,{"latest_date":max((x["latest_date"] for x in diagnostics),default=""),"week_records":sum(x["week_records"] for x in diagnostics),"budget_context_records":sum(x["budget_context_records"] for x in diagnostics)}
 
 def extra(now):
