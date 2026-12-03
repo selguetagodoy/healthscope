@@ -153,6 +153,15 @@ def main():
         if section=="weekly":
             page=render(page,brief,full=True).replace('href="./semana/">Abrir briefing completo →','href="./">Volver al resumen →')
         page=prune(page,{section},{specialized.get(section,"app"),"pharma-search"})
+        # Promote the existing visible module title, preserving its id and aria references.
+        def ensure_module_heading(match):
+            main=match.group(0)
+            if re.search(r"<h1\b",main,re.I):
+                return main
+            if re.search(r"<h2\b",main,re.I):
+                return re.sub(r"<h2\b([^>]*)>(.*?)</h2>",r"<h1\1>\2</h1>",main,count=1,flags=re.S|re.I)
+            return main.replace(">","><h1>"+esc(title)+"</h1>",1)
+        page=re.sub(r'<main id="contenido"[^>]*>.*?</main>',ensure_module_heading,page,count=1,flags=re.S)
         page=editorial_context(page,route)
         if route=="buscar":
             page=page.replace("</head>", '<meta name="robots" content="noindex,follow"></head>', 1)
