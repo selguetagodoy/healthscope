@@ -64,6 +64,43 @@ def build_bilingual_guides(folder):
         home.write_text(content,encoding="utf-8")
     return result
 
+DATASET_CATALOG = json.loads("{\"repo\":\"healthscope\",\"path\":\"scripts/build_site.py\",\"name\":\"HealthScope Chile\",\"method\":\"METHODOLOGY.md\",\"datasets\":[[\"registro-isp\",\"Muestra de registros sanitarios de medicamentos de Chile\",\"Muestra parcial de consultas al registro sanitario del ISP. No es el registro completo ni garantiza la disponibilidad o cobertura de los medicamentos.\",\"isp-registry.json\",\"medicamentos/\",[\"medicamentos\",\"ISP\",\"registro sanitario\"]],[\"compras-farmaceuticas\",\"Compras públicas farmacéuticas en Chile\",\"Órdenes de compra de la categoría UNSPSC 51 y recuentos de periodos procesados, según el alcance documentado del conjunto. No acredita entrega ni disponibilidad efectiva.\",\"procurement.json\",\"compras-farmaceuticas/\",[\"ChileCompra\",\"compras públicas\",\"medicamentos\"]],[\"ensayos-clinicos\",\"Estudios clínicos registrados con localización en Chile\",\"Estudios observacionales e intervencionales registrados en ClinicalTrials.gov con al menos una localización en Chile. No equivale a autorizaciones del ISP.\",\"clinical-trials.json\",\"ensayos-clinicos/\",[\"ensayos clínicos\",\"ClinicalTrials.gov\"]],[\"enfermedades-poco-frecuentes\",\"Listado documental de enfermedades poco frecuentes de Chile\",\"Compilación del listado nacional de enfermedades poco frecuentes publicado por DIPRECE, con referencias documentales y nomenclatura. No constituye diagnóstico ni prueba de cobertura.\",\"epof.json\",\"enfermedades-raras/\",[\"enfermedades poco frecuentes\",\"EPOF\",\"ORPHA\"]],[\"presupuesto-salud\",\"Serie histórica del presupuesto de salud de Chile\",\"Partida 16, ley inicial en pesos nominales y porcentajes de ejecución publicados por BCN; la ejecución se refiere al presupuesto vigente y los periodos parciales deben distinguirse.\",\"budget-history.json\",\"presupuesto/\",[\"presupuesto\",\"DIPRES\",\"salud\"]]]}")
+def build_dataset_catalog(folder):
+    cfg=DATASET_CATALOG
+    esc_text=esc
+    base=BASE+"datasets/"
+    person={"@type":"Person","@id":"https://selguetagodoy.github.io/#person","name":"Sebastián Elgueta Godoy","url":"https://selguetagodoy.github.io/"}
+    entries=[]
+    urls=[]
+    def publish(route,title,desc,body,graph):
+        url=BASE+route
+        payload=json.dumps(graph,ensure_ascii=True).replace("<","\\u003c")
+        doc='<!doctype html><html lang="es-CL"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc_text(title)+' | '+esc_text(cfg["name"])+'</title><meta name="description" content="'+esc_text(desc)+'"><link rel="canonical" href="'+url+'"><link rel="stylesheet" href="'+BASE+'assets/styles.css"><script type="application/ld+json">'+payload+'</script></head><body><main class="wrap shell" style="max-width:900px;margin:2rem auto;padding:1.5rem"><nav><a href="'+BASE+'">'+esc_text(cfg["name"])+'</a> · <a href="'+base+'">Catálogo de datos</a></nav>'+body+'</main></body></html>'
+        target=folder/route/"index.html"
+        target.parent.mkdir(parents=True,exist_ok=True)
+        target.write_text(doc,encoding="utf-8")
+        urls.append(url)
+    for slug,title,description,filename,section,keywords in cfg["datasets"]:
+        file=folder/"data"/filename
+        if not file.is_file():
+            raise ValueError("Dataset distribution missing: "+str(file))
+        url=base+slug+"/"
+        distribution=BASE+"data/"+filename
+        # Metadata describes the published compilation, not ownership of upstream data.
+        dataset={"@type":"Dataset","@id":url+"#dataset","name":title,"description":description,"url":url,"inLanguage":"es-CL","keywords":keywords,"spatialCoverage":{"@type":"Place","name":"Chile"},"creator":person,"includedInDataCatalog":{"@id":base+"#catalog"},"distribution":{"@type":"DataDownload","contentUrl":distribution,"encodingFormat":"application/json","contentSize":str(file.stat().st_size)+" bytes"}}
+        entries.append({"@id":dataset["@id"],"name":title,"url":url})
+        graph={"@context":"https://schema.org","@graph":[dataset,{"@type":"DataCatalog","@id":base+"#catalog","name":"Catálogo de datos de "+cfg["name"],"url":base}]}
+        body='<h1>'+esc_text(title)+'</h1><p>'+esc_text(description)+'</p><h2>Acceso y formato</h2><p><a href="'+distribution+'">Consultar archivo JSON</a> · '+str(file.stat().st_size)+' bytes.</p><p><a href="'+BASE+section+'">Explorar el módulo y sus fuentes</a> · <a href="'+BASE+cfg["method"]+'">Metodología</a></p><h2>Autoría y reutilización</h2><p>Compilación: <a href="https://selguetagodoy.github.io/">Sebastián Elgueta Godoy</a>. Citar esta ficha, la fecha de consulta y las fuentes originales identificadas en los datos. Verificar los términos de reutilización de cada fuente; no se declara una licencia común para los materiales de terceros.</p>'
+        publish("datasets/"+slug+"/",title,description,body,graph)
+    catalog={"@context":"https://schema.org","@type":"DataCatalog","@id":base+"#catalog","name":"Catálogo de datos de "+cfg["name"],"url":base,"creator":person,"dataset":entries}
+    body='<h1>Catálogo de datos de '+esc_text(cfg["name"])+'</h1><p>Conjuntos documentales y estadísticos de acceso público, con fichas de alcance, distribución y procedencia.</p><ul>'+''.join('<li><a href="'+x["url"]+'">'+esc_text(x["name"])+'</a></li>' for x in entries)+'</ul><p><a href="'+BASE+cfg["method"]+'">Metodología y límites</a></p>'
+    publish("datasets/","Catálogo de datos de "+cfg["name"],"Conjuntos de datos sobre regulación y políticas públicas en Chile.",body,catalog)
+    home=folder/"index.html"
+    content=home.read_text(encoding="utf-8")
+    if 'id="dataset-catalog-link"' not in content:
+        home.write_text(content.replace("</main>",'<section id="dataset-catalog-link"><p><a href="'+base+'">Catálogo de datos y archivos descargables</a></p></section></main>',1),encoding="utf-8")
+    return urls
+
 def main():
     if DEST.exists(): shutil.rmtree(DEST)
     DEST.mkdir(parents=True)
@@ -183,8 +220,9 @@ def main():
         page=page.replace('href="#contenido"','href="'+esc(url)+'#contenido"',1)
         write_page(path,page); sitemap.append(url)
     guide = "# HealthScope Chile\n\n> Observatorio independiente de inteligencia sanitaria y farmacéutica en Chile, creado por Sebastián Elgueta Godoy. Organiza información pública sobre regulación sanitaria, acceso, cobertura GES y Ley Ricarte Soto, medicamentos, compras públicas, financiamiento, estudios clínicos y enfermedades poco frecuentes.\n\nIdioma: español de Chile. No es una autoridad sanitaria ni proporciona asesoramiento médico. No constituye un registro exhaustivo ni garantiza cobertura o elegibilidad clínica.\n\n## Secciones públicas\n\n" + "\n".join("- ["+title+"]("+BASE+route+"/)" for route,(_,title) in MODULES.items() if route!="buscar") + "\n\n## Metodología y fuentes\n\n- [Portada](https://selguetagodoy.github.io/healthscope/)\n- [Metodología editorial](https://selguetagodoy.github.io/healthscope/METHODOLOGY.md)\n- [Fuentes](https://selguetagodoy.github.io/healthscope/SOURCES.md)\n- [Diccionario de datos](https://selguetagodoy.github.io/healthscope/DATA_DICTIONARY.md)\n- [Sitemap](https://selguetagodoy.github.io/healthscope/sitemap.xml)\n- [Repositorio](https://github.com/selguetagodoy/healthscope)\n- [Autor](https://selguetagodoy.github.io/)\n- [TechScope Chile](https://selguetagodoy.github.io/techscope-chile/)\n\nAl citar, conservar la fecha del hecho, la autoridad, el estado editorial y el enlace original. Distinguir hechos verificados, agenda, estimaciones y capturas pendientes. El monitoreo puede presentar demoras o vacíos de cobertura.\n"
-    sitemap.extend(build_bilingual_guides(DEST))
+    sitemap.extend(build_bilingual_guides(DEST)+build_dataset_catalog(DEST))
     guide += "\n## Guías bilingües\n- [Español]("+BASE+"guia/)\n- [English guide]("+BASE+"en/)\n"
+    guide += "\n## Datos descargables\n- [Catálogo de datos]("+BASE+"datasets/)\n"
     (DEST/"llms.txt").write_text(guide,encoding="utf-8")
     (DEST/"sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+esc(u)+'</loc></url>' for u in sitemap)+'</urlset>',encoding="utf-8")
     # Validate generated canonical pages and structured data before deployment.
