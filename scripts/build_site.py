@@ -84,6 +84,7 @@ def main():
         digest=hashlib.sha256((ROOT/path).read_bytes()).hexdigest()[:12]
         return path+"?v="+digest
     template=re.sub(r"(assets/[a-zA-Z0-9_-]+\.(?:js|css))(?=\x22)",version_asset,template)
+    template=template.replace("</head>", '<link rel="describedby" type="text/plain" href="'+BASE+'llms.txt"></head>', 1)
     from render_weekly import render
     # Retain only the visible top-level sections and the scripts they use.
     specialized={"weekly":"weekly","global-results":"search","registro-isp":"isp-registry","epof":"epof","cobertura":"coverage","stakeholders":"intelligence","prensa":"intelligence","bulk-procurement":"bulk","bulk-budget":"bulk","bulk-trials":"bulk","bulk-patents":"bulk"}
@@ -112,7 +113,11 @@ def main():
         if section=="weekly":
             page=render(page,brief,full=True).replace('href="./semana/">Abrir briefing completo →','href="./">Volver al resumen →')
         page=prune(page,{section},{specialized.get(section,"app"),"pharma-search"})
-        write_page(route,page); sitemap.append(BASE+route+"/")
+        if route=="buscar":
+            page=page.replace("</head>", '<meta name="robots" content="noindex,follow"></head>', 1)
+        else:
+            sitemap.append(BASE+route+"/")
+        write_page(route,page)
     events=json.loads((ROOT/"events.json").read_text(encoding="utf-8"))
     for e in events:
         eid=e.get("id","")
@@ -127,6 +132,8 @@ def main():
         page=re.sub(r'<script[^>]*src="[^"]*(?:app|coverage|intelligence|epof|isp-registry|bulk|weekly|search)\.js(?:\?v=[a-f0-9]+)?"[^>]*></script>','',page)
         page=page.replace('href="#contenido"','href="'+esc(url)+'#contenido"',1)
         write_page(path,page); sitemap.append(url)
+    guide = "# HealthScope Chile\n\n> Observatorio independiente de inteligencia sanitaria y farmacéutica en Chile, creado por Sebastián Elgueta Godoy. Organiza información pública sobre regulación sanitaria, acceso, cobertura GES y Ley Ricarte Soto, medicamentos, compras públicas, financiamiento, estudios clínicos y enfermedades poco frecuentes.\n\nIdioma: español de Chile. No es una autoridad sanitaria ni proporciona asesoramiento médico. No constituye un registro exhaustivo ni garantiza cobertura o elegibilidad clínica.\n\n## Secciones públicas\n\n" + "\n".join("- ["+title+"]("+BASE+route+"/)" for route,(_,title) in MODULES.items() if route!="buscar") + "\n\n## Metodología y fuentes\n\n- [Portada](https://selguetagodoy.github.io/healthscope/)\n- [Metodología editorial](https://selguetagodoy.github.io/healthscope/METHODOLOGY.md)\n- [Fuentes](https://selguetagodoy.github.io/healthscope/SOURCES.md)\n- [Diccionario de datos](https://selguetagodoy.github.io/healthscope/DATA_DICTIONARY.md)\n- [Sitemap](https://selguetagodoy.github.io/healthscope/sitemap.xml)\n- [Repositorio](https://github.com/selguetagodoy/healthscope)\n- [Autor](https://selguetagodoy.github.io/)\n- [TechScope Chile](https://selguetagodoy.github.io/techscope-chile/)\n\nAl citar, conservar la fecha del hecho, la autoridad, el estado editorial y el enlace original. Distinguir hechos verificados, agenda, estimaciones y capturas pendientes. El monitoreo puede presentar demoras o vacíos de cobertura.\n"
+    (DEST/"llms.txt").write_text(guide,encoding="utf-8")
     (DEST/"sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+esc(u)+'</loc></url>' for u in sitemap)+'</urlset>',encoding="utf-8")
     print(f"Publicación preparada: {len(MODULES)} módulos, {len(sitemap)-len(MODULES)-1} fichas.")
 if __name__=="__main__": main()
