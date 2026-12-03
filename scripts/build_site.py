@@ -221,6 +221,11 @@ def main():
         write_page(path,page); sitemap.append(url)
     guide = "# HealthScope Chile\n\n> Observatorio independiente de inteligencia sanitaria y farmacéutica en Chile, creado por Sebastián Elgueta Godoy. Organiza información pública sobre regulación sanitaria, acceso, cobertura GES y Ley Ricarte Soto, medicamentos, compras públicas, financiamiento, estudios clínicos y enfermedades poco frecuentes.\n\nIdioma: español de Chile. No es una autoridad sanitaria ni proporciona asesoramiento médico. No constituye un registro exhaustivo ni garantiza cobertura o elegibilidad clínica.\n\n## Secciones públicas\n\n" + "\n".join("- ["+title+"]("+BASE+route+"/)" for route,(_,title) in MODULES.items() if route!="buscar") + "\n\n## Metodología y fuentes\n\n- [Portada](https://selguetagodoy.github.io/healthscope/)\n- [Metodología editorial](https://selguetagodoy.github.io/healthscope/METHODOLOGY.md)\n- [Fuentes](https://selguetagodoy.github.io/healthscope/SOURCES.md)\n- [Diccionario de datos](https://selguetagodoy.github.io/healthscope/DATA_DICTIONARY.md)\n- [Sitemap](https://selguetagodoy.github.io/healthscope/sitemap.xml)\n- [Repositorio](https://github.com/selguetagodoy/healthscope)\n- [Autor](https://selguetagodoy.github.io/)\n- [TechScope Chile](https://selguetagodoy.github.io/techscope-chile/)\n\nAl citar, conservar la fecha del hecho, la autoridad, el estado editorial y el enlace original. Distinguir hechos verificados, agenda, estimaciones y capturas pendientes. El monitoreo puede presentar demoras o vacíos de cobertura.\n"
     sitemap.extend(build_bilingual_guides(DEST)+build_dataset_catalog(DEST))
+    from api_export import build_api
+    build_api(DEST)
+    sitemap.append(BASE+"developers/")
+    home = DEST/"index.html"
+    home.write_text(home.read_text(encoding="utf-8").replace("</main>", '<p><a href="'+BASE+'developers/">API pública y guía para desarrolladores</a></p></main>', 1), encoding="utf-8")
     guide += "\n## Guías bilingües\n- [Español]("+BASE+"guia/)\n- [English guide]("+BASE+"en/)\n"
     guide += "\n## Datos descargables\n- [Catálogo de datos]("+BASE+"datasets/)\n"
     (DEST/"llms.txt").write_text(guide,encoding="utf-8")
