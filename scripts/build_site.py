@@ -24,6 +24,11 @@ def meta(page, title, url):
     page = re.sub(r'(<link rel="canonical" href=")[^"]+(")', lambda m:m[1]+esc(url)+m[2], page, count=1)
     page = re.sub(r'(<meta property="og:url" content=")[^"]+(")', lambda m:m[1]+esc(url)+m[2], page, count=1)
     page = re.sub(r'(<meta property="og:title" content=")[^"]+(")', lambda m:m[1]+esc(title+" | HealthScope Chile")+m[2], page, count=1)
+    description = title + " — información pública sobre salud, regulación y acceso en Chile. HealthScope Chile."
+    page = re.sub(r'(<meta name="description" content=")[^"]*(")', lambda m:m[1]+esc(description)+m[2], page, count=1)
+    page = re.sub(r'(<meta property="og:description" content=")[^"]*(")', lambda m:m[1]+esc(description)+m[2], page, count=1)
+    graph = {"@context":"https://schema.org","@type":"WebPage","@id":url+"#webpage","url":url,"name":title,"description":description,"inLanguage":"es-CL","isPartOf":{"@id":BASE+"#website"},"creator":{"@id":"https://selguetagodoy.github.io/#person"}}
+    page=page.replace("</head>", '<script type="application/ld+json">'+json.dumps(graph,ensure_ascii=True).replace("<","\\u003c")+'</script></head>',1)
     return page
 def main():
     if DEST.exists(): shutil.rmtree(DEST)
@@ -84,6 +89,7 @@ def main():
         digest=hashlib.sha256((ROOT/path).read_bytes()).hexdigest()[:12]
         return path+"?v="+digest
     template=re.sub(r"(assets/[a-zA-Z0-9_-]+\.(?:js|css))(?=\x22)",version_asset,template)
+    template=template.replace('"@type":"WebSite","name":"HealthScope Chile"', '"@type":"WebSite","@id":"https://selguetagodoy.github.io/healthscope/#website","name":"HealthScope Chile"',1)
     template=template.replace("</head>", '<link rel="describedby" type="text/plain" href="'+BASE+'llms.txt"></head>', 1)
     from render_weekly import render
     # Retain only the visible top-level sections and the scripts they use.
@@ -135,5 +141,19 @@ def main():
     guide = "# HealthScope Chile\n\n> Observatorio independiente de inteligencia sanitaria y farmacéutica en Chile, creado por Sebastián Elgueta Godoy. Organiza información pública sobre regulación sanitaria, acceso, cobertura GES y Ley Ricarte Soto, medicamentos, compras públicas, financiamiento, estudios clínicos y enfermedades poco frecuentes.\n\nIdioma: español de Chile. No es una autoridad sanitaria ni proporciona asesoramiento médico. No constituye un registro exhaustivo ni garantiza cobertura o elegibilidad clínica.\n\n## Secciones públicas\n\n" + "\n".join("- ["+title+"]("+BASE+route+"/)" for route,(_,title) in MODULES.items() if route!="buscar") + "\n\n## Metodología y fuentes\n\n- [Portada](https://selguetagodoy.github.io/healthscope/)\n- [Metodología editorial](https://selguetagodoy.github.io/healthscope/METHODOLOGY.md)\n- [Fuentes](https://selguetagodoy.github.io/healthscope/SOURCES.md)\n- [Diccionario de datos](https://selguetagodoy.github.io/healthscope/DATA_DICTIONARY.md)\n- [Sitemap](https://selguetagodoy.github.io/healthscope/sitemap.xml)\n- [Repositorio](https://github.com/selguetagodoy/healthscope)\n- [Autor](https://selguetagodoy.github.io/)\n- [TechScope Chile](https://selguetagodoy.github.io/techscope-chile/)\n\nAl citar, conservar la fecha del hecho, la autoridad, el estado editorial y el enlace original. Distinguir hechos verificados, agenda, estimaciones y capturas pendientes. El monitoreo puede presentar demoras o vacíos de cobertura.\n"
     (DEST/"llms.txt").write_text(guide,encoding="utf-8")
     (DEST/"sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+esc(u)+'</loc></url>' for u in sitemap)+'</urlset>',encoding="utf-8")
+    # Validate generated canonical pages and structured data before deployment.
+    from xml.etree import ElementTree as ET
+    assert len(sitemap)==len(set(sitemap)), "Duplicate sitemap URLs"
+    assert ET.parse(DEST/"sitemap.xml").getroot().tag.endswith("urlset")
+    assert (DEST/"llms.txt").stat().st_size>0
+    for url in sitemap:
+        route=url[len(BASE):]
+        target=DEST/route/"index.html"
+        document=target.read_text(encoding="utf-8")
+        assert '<link rel="canonical" href="'+url+'"' in document, "Canonical mismatch: "+url
+        assert 'content="noindex,follow"' not in document, "Noindex page in sitemap: "+url
+        for block in re.findall(r'<script type="application/ld\+json">\s*(.*?)\s*</script>',document,re.S):
+            json.loads(block)
+    print("SEO discovery validation: "+str(len(sitemap))+" canonical pages; JSON-LD and llms.txt checked.")
     print(f"Publicación preparada: {len(MODULES)} módulos, {len(sitemap)-len(MODULES)-1} fichas.")
 if __name__=="__main__": main()
