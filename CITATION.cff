@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this observatory, please cite the project and the specific dated records or source documents used."
+title: "HealthScope Chile"
+type: software
+authors:
+  - family-names: "Elgueta Godoy"
+    given-names: "Sebastián"
+    website: "https://selguetagodoy.github.io/"
+abstract: "Independent observatory of healthcare regulation and pharmaceutical policy in Chile; public documentary monitoring and sectoral data."
+repository-code: "https://github.com/selguetagodoy/healthscope"
+url: "https://selguetagodoy.github.io/healthscope/"
+keywords:
+  - "regulatory intelligence"
+  - "health policy"
+  - "Chile"
+  - "pharmaceutical policy"
+  - "public procurement"
