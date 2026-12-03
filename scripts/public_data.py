@@ -54,3 +54,17 @@ def indexes(dest):
     for year in sorted({r["year"] for r in pat["rows"]}):
         rows=[r for r in pat["rows"] if r["year"]==year]
         write(data/"patents-year"/(str(year)+".json"),{"count":len(rows),"rows":rows})
+
+    # Explicit gzip copies for large browser downloads; preserve canonical JSON.
+    import gzip
+    candidates=[data/(name+".json") for name in ("procurement","clinical-trials","patents")]
+    candidates += list(idx.glob("*.json"))
+    for source in candidates:
+        raw=source.read_bytes()
+        if len(raw)<100_000:
+            continue
+        packed=gzip.compress(raw,compresslevel=6,mtime=0)
+        assert gzip.decompress(packed)==raw
+        target=source.with_suffix(".json.gz")
+        target.write_bytes(packed)
+        print(f"Download optimization {source.relative_to(dest)}: {len(raw)} -> {len(packed)} bytes")
