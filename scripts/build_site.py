@@ -39,6 +39,31 @@ def meta(page, title, url):
     graph = {"@context":"https://schema.org","@type":"WebPage","@id":url+"#webpage","url":url,"name":title,"description":description,"inLanguage":"es-CL","isPartOf":{"@id":BASE+"#website"},"creator":{"@id":"https://selguetagodoy.github.io/#person"}}
     page=page.replace("</head>", '<script type="application/ld+json">'+json.dumps(graph,ensure_ascii=True).replace("<","\\u003c")+'</script></head>',1)
     return page
+BILINGUAL_GUIDE = json.loads("{\"repo\":\"healthscope\",\"path\":\"scripts/build_site.py\",\"brand\":\"HealthScope Chile\",\"css\":\"assets/styles.css\",\"es\":[\"Guía de inteligencia regulatoria sanitaria en Chile\",\"HealthScope Chile es un observatorio independiente creado por Sebastián Elgueta Godoy. Organiza información pública sobre regulación sanitaria, medicamentos, compras públicas, financiamiento y acceso a tratamientos en Chile.\",\"Cómo utilizar el observatorio\",\"Consultar el radar y los módulos sectoriales, abrir las fichas y verificar institución, fecha, estado editorial y fuente original. Distinguir autorización sanitaria, cobertura financiera, licitación, adjudicación y disponibilidad real. La plataforma no es autoridad sanitaria ni proporciona asesoramiento médico; la cobertura puede ser incompleta.\",\"Áreas de seguimiento\",\"Autor y metodología\"],\"en\":[\"Chile healthcare regulatory intelligence: a guide\",\"HealthScope Chile is an independent observatory created by Sebastián Elgueta Godoy. It organizes public information on healthcare regulation, medicines, public procurement, financing and treatment access in Chile.\",\"How to use the observatory\",\"Use the radar and thematic modules, open individual records and check the institution, date, editorial status and original source. Distinguish regulatory authorization, financial coverage, tenders, awards and actual availability. This platform is not a health authority or a medical advice service; coverage may be incomplete.\",\"Monitoring areas\",\"Author and methodology\"],\"links\":[[\"medicamentos/\",\"Registro sanitario de medicamentos\",\"Medicines and marketing authorization\"],[\"cobertura/\",\"GES y Ley Ricarte Soto\",\"GES and Ricarte Soto high-cost treatment coverage\"],[\"compras-farmaceuticas/\",\"Compras públicas de medicamentos\",\"Public pharmaceutical procurement\"],[\"enfermedades-raras/\",\"Enfermedades poco frecuentes\",\"Rare diseases\"],[\"presupuesto/\",\"Presupuesto sanitario\",\"Healthcare budget\"],[\"ensayos-clinicos/\",\"Ensayos clínicos\",\"Clinical trials\"],[\"normativa/\",\"Regulación sanitaria\",\"Healthcare regulation\"],[\"radar/\",\"Radar documental\",\"Documentary radar\"]],\"method\":\"METHODOLOGY.md\"}")
+def build_bilingual_guides(folder):
+    cfg = BILINGUAL_GUIDE
+    result = []
+    for language, route, label_index in (("es-CL","guia/",1),("en","en/",2)):
+        en = language == "en"
+        title, intro, usage_title, usage, areas, credit = cfg["en" if en else "es"]
+        url = BASE + route
+        def e(value):
+            return esc(value)
+        links = "".join('<li><a href="'+e(BASE+item[0])+'">'+e(item[label_index])+'</a></li>' for item in cfg["links"])
+        alternate = '<link rel="alternate" hreflang="es-CL" href="'+BASE+'guia/"><link rel="alternate" hreflang="en" href="'+BASE+'en/"><link rel="alternate" hreflang="x-default" href="'+BASE+'guia/">'
+        graph = {"@context":"https://schema.org","@type":"WebPage","@id":url+"#webpage","url":url,"name":title,"description":intro,"inLanguage":language,"creator":{"@type":"Person","@id":"https://selguetagodoy.github.io/#person","name":"Sebastián Elgueta Godoy","url":"https://selguetagodoy.github.io/"},"isPartOf":{"@type":"WebSite","@id":BASE+"#website","name":cfg["brand"],"url":BASE}}
+        document = '<!doctype html><html lang="'+language+'"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+e(title)+' | '+e(cfg["brand"])+'</title><meta name="description" content="'+e(intro)+'"><meta name="robots" content="index,follow"><link rel="canonical" href="'+url+'">'+alternate+'<link rel="describedby" href="'+BASE+'llms.txt"><link rel="stylesheet" href="'+BASE+cfg["css"]+'"><script type="application/ld+json">'+json.dumps(graph,ensure_ascii=True).replace("<","\\u003c")+'</script></head><body><main class="wrap shell" style="max-width:900px;margin:2rem auto;padding:1.5rem"><nav aria-label="Language"><a href="'+BASE+'">'+e(cfg["brand"])+'</a> · <a href="'+BASE+'guia/" lang="es">Español</a> · <a href="'+BASE+'en/" lang="en">English</a></nav><h1>'+e(title)+'</h1><p>'+e(intro)+'</p><h2>'+e(usage_title)+'</h2><p>'+e(usage)+'</p><h2>'+e(areas)+'</h2><ul>'+links+'</ul><h2>'+e(credit)+'</h2><p><a href="https://selguetagodoy.github.io/">Sebastián Elgueta Godoy</a> · <a href="'+BASE+cfg["method"]+'">'+("Methodology (Spanish)" if en else "Metodología")+'</a> · <a href="'+BASE+'llms.txt">llms.txt</a></p><p>'+("The linked monitoring modules are currently in Spanish." if en else "Los módulos de seguimiento están disponibles en español.")+'</p></main></body></html>'
+        target=folder/route/"index.html"
+        target.parent.mkdir(parents=True,exist_ok=True)
+        target.write_text(document,encoding="utf-8")
+        result.append(url)
+    home=folder/"index.html"
+    content=home.read_text(encoding="utf-8")
+    if 'id="bilingual-guide-nav"' not in content:
+        content=content.replace("</main>",'<section id="bilingual-guide-nav"><p><a href="'+BASE+'guia/">Guía del observatorio</a> · <a href="'+BASE+'en/" lang="en">English guide</a></p></section></main>',1)
+        home.write_text(content,encoding="utf-8")
+    return result
+
 def main():
     if DEST.exists(): shutil.rmtree(DEST)
     DEST.mkdir(parents=True)
@@ -149,6 +174,8 @@ def main():
         page=page.replace('href="#contenido"','href="'+esc(url)+'#contenido"',1)
         write_page(path,page); sitemap.append(url)
     guide = "# HealthScope Chile\n\n> Observatorio independiente de inteligencia sanitaria y farmacéutica en Chile, creado por Sebastián Elgueta Godoy. Organiza información pública sobre regulación sanitaria, acceso, cobertura GES y Ley Ricarte Soto, medicamentos, compras públicas, financiamiento, estudios clínicos y enfermedades poco frecuentes.\n\nIdioma: español de Chile. No es una autoridad sanitaria ni proporciona asesoramiento médico. No constituye un registro exhaustivo ni garantiza cobertura o elegibilidad clínica.\n\n## Secciones públicas\n\n" + "\n".join("- ["+title+"]("+BASE+route+"/)" for route,(_,title) in MODULES.items() if route!="buscar") + "\n\n## Metodología y fuentes\n\n- [Portada](https://selguetagodoy.github.io/healthscope/)\n- [Metodología editorial](https://selguetagodoy.github.io/healthscope/METHODOLOGY.md)\n- [Fuentes](https://selguetagodoy.github.io/healthscope/SOURCES.md)\n- [Diccionario de datos](https://selguetagodoy.github.io/healthscope/DATA_DICTIONARY.md)\n- [Sitemap](https://selguetagodoy.github.io/healthscope/sitemap.xml)\n- [Repositorio](https://github.com/selguetagodoy/healthscope)\n- [Autor](https://selguetagodoy.github.io/)\n- [TechScope Chile](https://selguetagodoy.github.io/techscope-chile/)\n\nAl citar, conservar la fecha del hecho, la autoridad, el estado editorial y el enlace original. Distinguir hechos verificados, agenda, estimaciones y capturas pendientes. El monitoreo puede presentar demoras o vacíos de cobertura.\n"
+    sitemap.extend(build_bilingual_guides(DEST))
+    guide += "\n## Guías bilingües\n- [Español]("+BASE+"guia/)\n- [English guide]("+BASE+"en/)\n"
     (DEST/"llms.txt").write_text(guide,encoding="utf-8")
     (DEST/"sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+esc(u)+'</loc></url>' for u in sitemap)+'</urlset>',encoding="utf-8")
     # Validate generated canonical pages and structured data before deployment.
