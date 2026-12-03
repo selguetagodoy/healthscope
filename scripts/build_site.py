@@ -228,6 +228,7 @@ def main():
     home.write_text(home.read_text(encoding="utf-8").replace("</main>", '<p><a href="'+BASE+'developers/">API pública y guía para desarrolladores</a></p></main>', 1), encoding="utf-8")
     guide += "\n## Guías bilingües\n- [Español]("+BASE+"guia/)\n- [English guide]("+BASE+"en/)\n"
     guide += "\n## Datos descargables\n- [Catálogo de datos]("+BASE+"datasets/)\n"
+    guide += "\n## API pública y acceso automatizado\n- [Manifiesto versionado]("+BASE+"api/v1/manifest.json)\n- [Guía para desarrolladores y OpenAPI]("+BASE+"developers/)\n- [Código del servidor MCP de consulta documental](https://github.com/selguetagodoy/techscope-chile/tree/main/regulatory_mcp) (ejecución local; sin endpoint público)\n"
     (DEST/"llms.txt").write_text(guide,encoding="utf-8")
     (DEST/"sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+esc(u)+'</loc></url>' for u in sitemap)+'</urlset>',encoding="utf-8")
     # Validate generated canonical pages and structured data before deployment.
