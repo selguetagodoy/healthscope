@@ -39,6 +39,28 @@
     "status": "Verificado"
   },
   {
+    "id": "minsal-paig-revision-20261203",
+    "category": "actualidad",
+    "authority": "MINSAL · declaraciones a medios",
+    "title": "Minsal anuncia revisión técnica del PAIG y circulares relacionadas",
+    "summary": "El 3 de diciembre la ministra de Salud sostuvo una reunión con representantes de partidos para discutir posibles ajustes al Programa de Acompañamiento a la Identidad de Género y sus orientaciones técnicas, según La Tercera y Cooperativa.",
+    "implications": "Proceso de revisión anunciado; no se acredita nueva circular ni modificación normativa publicada.",
+    "topics": [
+      "Política sanitaria",
+      "Orientaciones técnicas",
+      "MINSAL"
+    ],
+    "medication": "",
+    "url": "https://www.latercera.com/nacional/noticia/chomali-convoca-a-mesa-tecnica-por-hormonizacion-en-adolescentes-revisaran-programa-paig-y-circulares-del-minsal/",
+    "additional_sources": [
+      "https://www.cooperativa.cl/noticias/pais/salud/ante-presiones-oficialistas-minsal-revisara-normas-sobre-tratamientos/2026-12-03/100605.html"
+    ],
+    "date": "2026-12-03",
+    "published": "2026-12-03",
+    "status": "Verificado",
+    "source_type": "Prensa atribuida"
+  },
+  {
     "id": "sochinep-primer-congreso-fibrosis-quistica-20261202",
     "category": "actualidad",
     "authority": "Sociedad Chilena de Neumología Pediátrica (SOCHINEP)",
@@ -137,6 +159,46 @@
     "medication": "",
     "published": "2026-12-02",
     "status": "Verificado"
+  },
+  {
+    "id": "fonasa-pad-obesidad-20261202",
+    "category": "acceso",
+    "authority": "Fonasa · declaraciones a La Tercera",
+    "title": "Fonasa evalúa ajustes a cobertura PAD de obesidad y alternativas farmacológicas",
+    "summary": "El 2 de diciembre La Tercera informó que Fonasa prepara mayores exigencias para prestadores y analiza alternativas a las cirugías. Un estudio de EFKT Consultores propone cobertura PAD de semaglutida para obesidad clase I. Los procedimientos de abdomen flácido de enero a agosto de 2026 superaron en 39% los de todo 2025; ambas cirugías concentraron 37% del gasto PAD del período.",
+    "implications": "Posible cambio futuro de acceso y financiamiento farmacológico. La propuesta es externa y las declaraciones de Fonasa no constituyen incorporación efectiva de semaglutida ni resolución vigente.",
+    "topics": [
+      "Fonasa",
+      "PAD",
+      "Obesidad",
+      "Semaglutida",
+      "Acceso"
+    ],
+    "medication": "Semaglutida",
+    "url": "https://www.latercera.com/nacional/noticia/en-ocho-meses-las-cirugias-bariatricas-superaron-en-un-39-las-de-todo-2025-el-boom-que-fonasa-busca-contener/",
+    "date": "2026-12-02",
+    "published": "2026-12-02",
+    "status": "Verificado",
+    "source_type": "Prensa atribuida"
+  },
+  {
+    "id": "minsal-glosa6-20261202",
+    "category": "datos",
+    "authority": "MINSAL · cifras reportadas por La Tercera",
+    "title": "Balance sanitario a septiembre: disminuyen retrasos GES y crece espera quirúrgica",
+    "summary": "Según el informe de Glosa 6 reportado el 2 de diciembre, las garantías GES retrasadas pasaron de 80.022 a 65.447 entre septiembre de 2025 y septiembre de 2026 (-18,2%). La espera quirúrgica aumentó 16,3% y su mediana pasó de 264 a 301 días.",
+    "implications": "Resultados de gestión dispares; cifras atribuidas a prensa que accedió al informe, pendiente contrastar archivo primario. No implica nuevas coberturas GES.",
+    "topics": [
+      "GES",
+      "Listas de espera",
+      "Gestión sanitaria"
+    ],
+    "medication": "",
+    "url": "https://www.latercera.com/nacional/noticia/luces-y-sombras-del-ultimo-balance-del-minsal-en-listas-de-espera-aumenta-la-productividad-y-crecen-las-cirugias-atrasadas/",
+    "date": "2026-12-02",
+    "published": "2026-12-02",
+    "status": "Verificado",
+    "source_type": "Prensa atribuida"
   },
   {
     "id": "senado-18930-11-pagares-20261201",
