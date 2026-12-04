@@ -19,6 +19,26 @@
     "source_type": "Diario Oficial"
   },
   {
+    "id": "udd-biomedical-summit-20261203",
+    "category": "actualidad",
+    "authority": "Universidad del Desarrollo",
+    "title": "Chile Biomedical Innovation Summit aborda innovación, IA y financiamiento sanitario",
+    "summary": "La programación oficial de las facultades de Ingeniería y Medicina Clínica Alemana UDD fija la jornada el 3 de diciembre, con ejes sobre inteligencia artificial, dispositivos médicos y financiamiento de innovación.",
+    "implications": "Encuentro académico-sectorial; la agenda no acredita acuerdos regulatorios ni cambios de cobertura.",
+    "topics": [
+      "Salud digital",
+      "Dispositivos médicos",
+      "Innovación",
+      "Financiamiento"
+    ],
+    "url": "https://ingenieria.udd.cl/chile-biomedical-innovation-summit-2026/",
+    "date": "2026-12-03",
+    "source_type": "Agenda institucional",
+    "medication": "",
+    "published": "2026-12-03",
+    "status": "Verificado"
+  },
+  {
     "id": "sochinep-primer-congreso-fibrosis-quistica-20261202",
     "category": "actualidad",
     "authority": "Sociedad Chilena de Neumología Pediátrica (SOCHINEP)",
@@ -93,6 +113,30 @@
     "published": "2026-12-02",
     "status": "Verificado",
     "source_type": "Fuente oficial"
+  },
+  {
+    "id": "senado-iva-medicamentos-20261202",
+    "category": "legislacion",
+    "authority": "Senado · Sala",
+    "title": "Senado aprueba en general compensación por IVA de pañales y medicamentos",
+    "summary": "El 2 de diciembre la Sala aprobó en general el boletín 18.255-31 por 18 votos a favor y uno en contra. Según La Tercera, el plazo de indicaciones vence el 17 de diciembre. La iniciativa contempla hogares del 80% más vulnerable y una bonificación equivalente al IVA bajo límites y condiciones.",
+    "implications": "No es ley vigente. La lista de medicamentos beneficiados deberá determinarse por reglamento; no se acredita cobertura de productos específicos.",
+    "topics": [
+      "Medicamentos",
+      "Acceso",
+      "IVA",
+      "Legislación"
+    ],
+    "url": "https://www.votovisible.cl/votaciones/senado/11898",
+    "additional_sources": [
+      "https://www.senado.cl/comunicaciones/noticias/llega-al-senado-proyecto-que-reembolsa-el-iva-de-panales-y-medicamentos",
+      "https://www.latercera.com/nacional/noticia/senado-aprueba-en-general-proyecto-que-establece-mecanismo-para-compensar-compra-de-panales-y-medicamentos/"
+    ],
+    "date": "2026-12-02",
+    "source_type": "Votación reproducida y prensa contrastada",
+    "medication": "",
+    "published": "2026-12-02",
+    "status": "Verificado"
   },
   {
     "id": "senado-18930-11-pagares-20261201",
@@ -584,6 +628,25 @@
     ],
     "source_type": "Fuente oficial",
     "url": "https://www.ispch.cl/noticia/isp-realizo-el-conversatorio-temperaturas-extremas-en-el-trabajo-acciones-y-desafios-desde-la-institucionalidad-y-los-organismos-administradores/"
+  },
+  {
+    "id": "isp-folletos-oxaliplatino-metotrexato-20261127",
+    "category": "farmaceutico",
+    "authority": "Instituto de Salud Pública",
+    "title": "ISP registra resoluciones sobre actualización de folletos de oxaliplatino y metotrexato",
+    "summary": "El índice oficial identifica las resoluciones E5978 (27 de noviembre) y E5878 (24 de noviembre), relativas a folletos de información al profesional y al paciente de productos con oxaliplatino y metotrexato, respectivamente.",
+    "implications": "Actos relevantes para titulares de registros; el contenido específico y los plazos requieren contrastar el texto íntegro de cada resolución. No se infiere modificación de indicaciones clínicas.",
+    "topics": [
+      "Regulación farmacéutica",
+      "Oxaliplatino",
+      "Metotrexato"
+    ],
+    "url": "https://ispch.gob.cl/resoluciones/",
+    "date": "2026-11-27",
+    "source_type": "Índice oficial de resoluciones",
+    "medication": "",
+    "published": "2026-11-27",
+    "status": "Verificado"
   },
   {
     "status": "Verificado",

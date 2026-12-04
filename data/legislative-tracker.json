@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "projects": [
     {
       "title": "Presupuesto 2027 · Salud",
@@ -99,6 +99,26 @@
           "date": "2026-12-01",
           "title": "Ingreso de la iniciativa",
           "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=18930-11"
+        }
+      ]
+    },
+    {
+      "title": "Compensación por compra de pañales y medicamentos",
+      "bulletin": "18.255-31",
+      "status": "Aprobado en general por el Senado · 02/12/2026",
+      "summary": "18 votos a favor y uno en contra. Segundo trámite constitucional; plazo de indicaciones informado por prensa hasta el 17 de diciembre.",
+      "next": "Discusión particular; indicaciones hasta 17/12, según prensa. Lista de medicamentos sujeta a reglamento si se aprueba la ley.",
+      "url": "https://www.senado.cl/comunicaciones/noticias/llega-al-senado-proyecto-que-reembolsa-el-iva-de-panales-y-medicamentos",
+      "timeline": [
+        {
+          "date": "2026-09-30",
+          "title": "Senado informa ingreso del proyecto",
+          "url": "https://www.senado.cl/comunicaciones/noticias/llega-al-senado-proyecto-que-reembolsa-el-iva-de-panales-y-medicamentos"
+        },
+        {
+          "date": "2026-12-02",
+          "title": "Sala aprueba en general por 18 votos a favor y uno en contra",
+          "url": "https://www.votovisible.cl/votaciones/senado/11898"
         }
       ]
     }
