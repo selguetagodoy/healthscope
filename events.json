@@ -1,5 +1,24 @@
 [
   {
+    "id": "isp-safis-etapa3-20261204",
+    "category": "farmaceutico",
+    "authority": "Instituto de Salud Pública",
+    "title": "ISP programa incorporación de 50 trámites adicionales a SAFIS para el 4 de diciembre",
+    "summary": "El calendario publicado por el ISP el 10 de noviembre contempla 111 prestaciones en tres etapas: 8 el 11 de noviembre, 53 el 24 de noviembre y 50 el 4 de diciembre de 2026, con acceso mediante ClaveÚnica.",
+    "implications": "Hito programado de digitalización regulatoria; no se verificó en esta revisión la disponibilidad operativa de los 50 trámites.",
+    "medication": "",
+    "topics": [
+      "SAFIS",
+      "Digitalización",
+      "Regulación sanitaria"
+    ],
+    "url": "https://www.ispch.cl/noticia/isp-incorporara-111-prestaciones-mas-a-plataforma-safis-con-ingreso-mediante-claveunica/",
+    "date": "2026-12-04",
+    "published": "2026-11-10",
+    "status": "Verificado",
+    "source_type": "Calendario oficial programado"
+  },
+  {
     "id": "do-delegacion-ss-nuble-20261203",
     "category": "legislacion",
     "authority": "Servicio de Salud Ñuble · Diario Oficial",
@@ -589,6 +608,25 @@
     "source_type": "Fuente oficial"
   },
   {
+    "id": "minsal-mesa-magallanes-20261129",
+    "category": "actualidad",
+    "authority": "Ministerio de Salud",
+    "title": "Minsal crea mesa técnica regional de prevención del suicidio en Magallanes",
+    "summary": "El 29 de noviembre el Minsal informó la creación de una instancia regional con reuniones mensuales para coordinar vigilancia, prevención y continuidad asistencial, liderada por la Seremi de Salud.",
+    "implications": "Hito institucional territorial, con refuerzo de equipos previsto en 2027; no equivale a nueva cobertura GES.",
+    "medication": "",
+    "topics": [
+      "Salud mental",
+      "Gestión territorial",
+      "Magallanes"
+    ],
+    "url": "https://www.minsal.cl/ministerio-de-salud-crea-por-primera-vez-una-mesa-tecnica-regional-para-prevenir-suicidios-en-magallanes/",
+    "date": "2026-11-29",
+    "published": "2026-11-29",
+    "status": "Verificado",
+    "source_type": "Fuente oficial"
+  },
+  {
     "id": "isp-e5978-oxaliplatino-20261127",
     "category": "farmaceutico",
     "authority": "ISP · ANAMED",
@@ -953,7 +991,10 @@
     ],
     "status": "Verificado",
     "source_type": "Prensa · audiencia parlamentaria",
-    "url": "https://www.diarioestrategia.cl/texto-diario/mostrar/6109741/cenabast-comienza-ronda-audiencias-cambios-ley-ricarte-soto"
+    "url": "https://www.diarioestrategia.cl/texto-diario/mostrar/6109741/cenabast-comienza-ronda-audiencias-cambios-ley-ricarte-soto",
+    "additional_sources": [
+      "https://www.senado.cl/comunicaciones/noticias/cenabast-comienza-ronda-de-audiencias-por-cambios-la-ley-ricarte-soto"
+    ]
   },
   {
     "id": "isp-terapias-avanzadas-ops-2026-11-24",
