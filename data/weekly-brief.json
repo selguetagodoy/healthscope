@@ -1,11 +1,11 @@
 {
-  "window_start": "2026-11-27",
-  "window_end": "2026-12-03",
-  "generated_at": "2026-12-03T10:21:55-03:00",
-  "last_monitor_at": "2026-12-03T13:21:20Z",
-  "extra_checked_at": "2026-12-03T10:21:55-03:00",
+  "window_start": "2026-11-28",
+  "window_end": "2026-12-04",
+  "generated_at": "2026-12-04T05:36:19-03:00",
+  "last_monitor_at": "2026-12-04T08:35:18Z",
+  "extra_checked_at": "2026-12-04T05:36:19-03:00",
   "legislative_tracker": {
-    "updated": "2026-12-02",
+    "updated": "2026-12-03",
     "projects": [
       {
         "title": "Presupuesto 2027 · Salud",
@@ -107,11 +107,79 @@
             "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=18930-11"
           }
         ]
+      },
+      {
+        "title": "Compensación por compra de pañales y medicamentos",
+        "bulletin": "18.255-31",
+        "status": "Aprobado en general por el Senado · 02/12/2026",
+        "summary": "18 votos a favor y uno en contra. Segundo trámite constitucional; plazo de indicaciones informado por prensa hasta el 17 de diciembre.",
+        "next": "Discusión particular; indicaciones hasta 17/12, según prensa. Lista de medicamentos sujeta a reglamento si se aprueba la ley.",
+        "url": "https://www.senado.cl/comunicaciones/noticias/llega-al-senado-proyecto-que-reembolsa-el-iva-de-panales-y-medicamentos",
+        "timeline": [
+          {
+            "date": "2026-09-30",
+            "title": "Senado informa ingreso del proyecto",
+            "url": "https://www.senado.cl/comunicaciones/noticias/llega-al-senado-proyecto-que-reembolsa-el-iva-de-panales-y-medicamentos"
+          },
+          {
+            "date": "2026-12-02",
+            "title": "Sala aprueba en general por 18 votos a favor y uno en contra",
+            "url": "https://www.votovisible.cl/votaciones/senado/11898"
+          }
+        ]
       }
     ]
   },
   "schedule": "Cada 3 horas en jornada hábil; fin de semana, corte diario. Horario aproximado según UTC y estación.",
   "verified": [
+    {
+      "id": "do-delegacion-ss-nuble-20261203",
+      "published": "2026-12-03",
+      "title": "Servicio de Salud Ñuble modifica delegaciones de facultades en hospitales comunitarios y CESFAM Violeta Parra",
+      "authority": "Servicio de Salud Ñuble · Diario Oficial",
+      "source_type": "Diario Oficial",
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/03/44615/01/2908883.pdf",
+      "topic": "Regulación y Congreso",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 2,
+      "status": "Verificado",
+      "summary": "El sumario oficial de la edición 44.615 del 3 de diciembre identifica la Resolución Exenta 1C N.º 5.423 de 2026, que modifica las resoluciones 6.514/2019 y 5.959/2024 sobre facultades delegadas a directores y subdirectores médicos.",
+      "implications": "Acto de administración territorial; alcance identificado a partir del sumario, sin análisis del articulado íntegro.",
+      "new_since_previous": true
+    },
+    {
+      "id": "minsal-paig-revision-20261203",
+      "published": "2026-12-03",
+      "title": "Minsal anuncia revisión técnica del PAIG y circulares relacionadas",
+      "authority": "MINSAL · declaraciones a medios",
+      "source_type": "Prensa atribuida",
+      "url": "https://www.latercera.com/nacional/noticia/chomali-convoca-a-mesa-tecnica-por-hormonizacion-en-adolescentes-revisaran-programa-paig-y-circulares-del-minsal/",
+      "topic": "Actualidad sanitaria",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 0,
+      "status": "Verificado",
+      "summary": "El 3 de diciembre la ministra de Salud sostuvo una reunión con representantes de partidos para discutir posibles ajustes al Programa de Acompañamiento a la Identidad de Género y sus orientaciones técnicas, según La Tercera y Cooperativa.",
+      "implications": "Proceso de revisión anunciado; no se acredita nueva circular ni modificación normativa publicada.",
+      "new_since_previous": true
+    },
+    {
+      "id": "udd-biomedical-summit-20261203",
+      "published": "2026-12-03",
+      "title": "Chile Biomedical Innovation Summit aborda innovación, IA y financiamiento sanitario",
+      "authority": "Universidad del Desarrollo",
+      "source_type": "Agenda institucional",
+      "url": "https://ingenieria.udd.cl/chile-biomedical-innovation-summit-2026/",
+      "topic": "Actualidad sanitaria",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 0,
+      "status": "Verificado",
+      "summary": "La programación oficial de las facultades de Ingeniería y Medicina Clínica Alemana UDD fija la jornada el 3 de diciembre, con ejes sobre inteligencia artificial, dispositivos médicos y financiamiento de innovación.",
+      "implications": "Encuentro académico-sectorial; la agenda no acredita acuerdos regulatorios ni cambios de cobertura.",
+      "new_since_previous": true
+    },
     {
       "id": "sochinep-primer-congreso-fibrosis-quistica-20261202",
       "published": "2026-12-02",
@@ -126,6 +194,38 @@
       "status": "Verificado",
       "summary": "El encuentro está programado para el 2 y 3 de diciembre en el Hotel Le Méridien de Santiago, en formato híbrido. El programa difundido por SOCHINEP incluye centros de referencia, evaluación pulmonar y actualización sobre moduladores de CFTR.",
       "implications": "Es una actividad científica. El programa no constituye un anuncio sobre acceso a Trikafta ni un cambio de las garantías GES.",
+      "new_since_previous": false
+    },
+    {
+      "id": "senado-iva-medicamentos-20261202",
+      "published": "2026-12-02",
+      "title": "Senado aprueba en general compensación por IVA de pañales y medicamentos",
+      "authority": "Senado · Sala",
+      "source_type": "Votación reproducida y prensa contrastada",
+      "url": "https://www.votovisible.cl/votaciones/senado/11898",
+      "topic": "Regulación y Congreso",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 5,
+      "status": "Verificado",
+      "summary": "El 2 de diciembre la Sala aprobó en general el boletín 18.255-31 por 18 votos a favor y uno en contra. Según La Tercera, el plazo de indicaciones vence el 17 de diciembre. La iniciativa contempla hogares del 80% más vulnerable y una bonificación equivalente al IVA bajo límites y condiciones.",
+      "implications": "No es ley vigente. La lista de medicamentos beneficiados deberá determinarse por reglamento; no se acredita cobertura de productos específicos.",
+      "new_since_previous": true
+    },
+    {
+      "id": "minsal-glosa6-20261202",
+      "published": "2026-12-02",
+      "title": "Balance sanitario a septiembre: disminuyen retrasos GES y crece espera quirúrgica",
+      "authority": "MINSAL · cifras reportadas por La Tercera",
+      "source_type": "Prensa atribuida",
+      "url": "https://www.latercera.com/nacional/noticia/luces-y-sombras-del-ultimo-balance-del-minsal-en-listas-de-espera-aumenta-la-productividad-y-crecen-las-cirugias-atrasadas/",
+      "topic": "Acceso y cobertura",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 5,
+      "status": "Verificado",
+      "summary": "Según el informe de Glosa 6 reportado el 2 de diciembre, las garantías GES retrasadas pasaron de 80.022 a 65.447 entre septiembre de 2025 y septiembre de 2026 (-18,2%). La espera quirúrgica aumentó 16,3% y su mediana pasó de 264 a 301 días.",
+      "implications": "Resultados de gestión dispares; cifras atribuidas a prensa que accedió al informe, pendiente contrastar archivo primario. No implica nuevas coberturas GES.",
       "new_since_previous": true
     },
     {
@@ -143,6 +243,54 @@
       "summary": "La citación oficial agenda de 12:30 a 14:00 el estudio particular del boletín 11.929-13 sobre contrato por horas, con el Colegio de Enfermeras invitado. De 15:00 a 16:00 se contempla votar la indicación del Ejecutivo al boletín 18.548-11 sobre movilidad territorial de médicos en período asistencial obligatorio.",
       "implications": "Ambas materias inciden en organización laboral y disponibilidad de personal sanitario. Son citaciones, no resultados de votación.",
       "new_since_previous": false
+    },
+    {
+      "id": "minsal-recetas-culturales-20261202",
+      "published": "2026-12-02",
+      "title": "Minsal anuncia piloto de recetas culturales en Hospital San Juan de Dios",
+      "authority": "Ministerio de Salud",
+      "source_type": "Fuente oficial",
+      "url": "https://www.minsal.cl/recetas-culturales-llegan-a-la-region-metropolitana-gam-y-teatro-del-lago-implementaran-plan-piloto-en-hospital-san-juan-de-dios/",
+      "topic": "Actualidad sanitaria",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 0,
+      "status": "Verificado",
+      "summary": "La iniciativa de Fundación Teatro del Lago y GAM incorpora actividades artísticas gratuitas como complemento del abordaje integral de salud.",
+      "implications": "Es un piloto asistencial; no modifica garantías GES ni coberturas farmacológicas.",
+      "new_since_previous": true
+    },
+    {
+      "id": "isp-henna-negra-20261202",
+      "published": "2026-12-02",
+      "title": "ISP advierte sobre riesgos de cosméticos comercializados como henna negra",
+      "authority": "Instituto de Salud Pública",
+      "source_type": "Fuente oficial",
+      "url": "https://ispch.cl/noticia/isp-advierte-sobre-los-peligros-de-los-tatuajes-de-henna-negra/",
+      "topic": "Medicamentos y seguridad",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 0,
+      "status": "Verificado",
+      "summary": "El ISP advierte que algunas preparaciones contienen parafenilendiamina, sustancia sensibilizante asociada a dermatitis y reacciones alérgicas.",
+      "implications": "Refuerza la cosmetovigilancia y la importancia de la autorización sanitaria; no es una prohibición general nueva.",
+      "new_since_previous": true
+    },
+    {
+      "id": "fonasa-pad-obesidad-20261202",
+      "published": "2026-12-02",
+      "title": "Fonasa evalúa ajustes a cobertura PAD de obesidad y alternativas farmacológicas",
+      "authority": "Fonasa · declaraciones a La Tercera",
+      "source_type": "Prensa atribuida",
+      "url": "https://www.latercera.com/nacional/noticia/en-ocho-meses-las-cirugias-bariatricas-superaron-en-un-39-las-de-todo-2025-el-boom-que-fonasa-busca-contener/",
+      "topic": "Acceso y cobertura",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 0,
+      "status": "Verificado",
+      "summary": "El 2 de diciembre La Tercera informó que Fonasa prepara mayores exigencias para prestadores y analiza alternativas a las cirugías. Un estudio de EFKT Consultores propone cobertura PAD de semaglutida para obesidad clase I. Los procedimientos de abdomen flácido de enero a agosto de 2026 superaron en 39% los de todo 2025; ambas cirugías concentraron 37% del gasto PAD del período.",
+      "implications": "Posible cambio futuro de acceso y financiamiento farmacológico. La propuesta es externa y las declaraciones de Fonasa no constituyen incorporación efectiva de semaglutida ni resolución vigente.",
+      "new_since_previous": true
     },
     {
       "id": "senado-salud-ricarte-soto-audiencia-20261201",
@@ -417,6 +565,22 @@
       "new_since_previous": false
     },
     {
+      "id": "isp-oms-medicamentos-falsificados-20261130",
+      "published": "2026-11-30",
+      "title": "ANAMED preside reuniones OMS sobre medicamentos falsificados y subestándar",
+      "authority": "Instituto de Salud Pública · ANAMED",
+      "source_type": "Fuente oficial",
+      "url": "https://www.ispch.cl/noticia/chile-lidera-a-nivel-mundial-la-lucha-contra-los-medicamentos-falsificados-y-subestandar-en-la-oms/",
+      "topic": "Medicamentos y seguridad",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 3,
+      "status": "Verificado",
+      "summary": "El ISP informó el 30 de noviembre que Jorge Canales presidió el comité directivo y la 15.ª reunión plenaria del mecanismo de Estados miembros de la OMS, desarrollada entre el 25 y 27 de noviembre.",
+      "implications": "Hito de cooperación regulatoria internacional; no implica una modificación normativa chilena inmediata.",
+      "new_since_previous": true
+    },
+    {
       "id": "do-antofagasta-res-2948-20261130",
       "published": "2026-11-30",
       "title": "Diario Oficial: Servicio de Salud Antofagasta actualiza delegaciones de facultades institucionales",
@@ -463,86 +627,6 @@
       "summary": "Según la cobertura de prensa del 28 de noviembre, el estudio exploratorio difundido el 26 analizó 19 clínicas especializadas y detectó escasa transparencia de precios, costos elevados y dispersión normativa.",
       "implications": "El diagnóstico puede alimentar medidas de transparencia y debate sobre acceso a medicina reproductiva. No implica por sí mismo ampliación de prestaciones o nuevas obligaciones regulatorias.",
       "new_since_previous": false
-    },
-    {
-      "id": "gremios-presupuesto-salud-2027-2026-11-27",
-      "published": "2026-11-27",
-      "title": "Gremios sanitarios mantienen estado de alerta tras despacho del Presupuesto 2027",
-      "authority": "Gremios de salud · Ministerio de Salud",
-      "source_type": "Prensa",
-      "url": "https://www.diarioconcepcion.cl/ciudad/2026/11/27/gremios-salud-cuestionan-presupuesto-minsal-2027.html",
-      "topic": "Presupuesto y financiamiento",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 12,
-      "status": "Verificado",
-      "summary": "Diario Concepción informó el 27 de noviembre que organizaciones de trabajadores de salud cuestionaron la suficiencia de los recursos sectoriales y advirtieron que mantienen un estado de alerta. La discusión se produce después de la recuperación de recursos para la Ley Ricarte Soto durante la tramitación presupuestaria.",
-      "implications": "Persiste riesgo de conflictividad gremial y presión por suficiencia financiera y ejecución de recursos. Las declaraciones no equivalen a un paro confirmado ni a una nueva modificación presupuestaria.",
-      "new_since_previous": false
-    },
-    {
-      "id": "isp-e5978-oxaliplatino-20261127",
-      "published": "2026-11-27",
-      "title": "Resolución E5978: ISP modifica folletos de medicamentos con oxaliplatino",
-      "authority": "ISP · ANAMED",
-      "source_type": "Fuente oficial",
-      "url": "https://ispch.cl/wp-content/uploads/resoluciones/37330_RES.EXTA.%20OXALIPLATINO.pdf",
-      "topic": "Medicamentos y seguridad",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 3,
-      "status": "Verificado",
-      "summary": "El registro oficial del ISP identifica la resolución E5978, de fecha 27 de noviembre, sobre modificación de información para profesionales y pacientes de productos que contienen oxaliplatino. La fecha corresponde al acto informado por el registro.",
-      "implications": "Relevante para titulares de registros y farmacovigilancia oncológica. Consultar la resolución para las instrucciones específicas.",
-      "new_since_previous": false
-    },
-    {
-      "id": "minsal-directorio-normativa-medicamentos-2026-11-27",
-      "published": "2026-11-27",
-      "title": "Minsal publica página de referencia de normativa farmacéutica y agenda regulatoria 2026–2028",
-      "authority": "Ministerio de Salud",
-      "source_type": "Fuente oficial",
-      "url": "https://www.minsal.cl/normativas-de-medicamentos/",
-      "topic": "Medicamentos y seguridad",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 3,
-      "status": "Verificado",
-      "summary": "La página fechada el 27 de noviembre reúne la política de medicamentos, legislación y documentos regulatorios, incluida la Resolución Exenta 896/2026 sobre la agenda del grupo coordinador de regulación de medicamentos, dispositivos médicos y cosméticos para 2026–2028.",
-      "implications": "Facilita el seguimiento de iniciativas regulatorias farmacéuticas. La fecha corresponde a la publicación de la página; no acredita la dictación de una resolución nueva ese día.",
-      "new_since_previous": false
-    },
-    {
-      "id": "minsal-influenza-a-vigilancia-2026-11-27",
-      "published": "2026-11-27",
-      "title": "Minsal refuerza vigilancia y gestión clínica ante aumento de influenza A",
-      "authority": "Ministerio de Salud · ISP",
-      "source_type": "Fuente oficial",
-      "url": "https://www.minsal.cl/minsal-informa-aumento-de-circulacion-de-influenza-a-y-refuerza-llamado-a-la-prevencion/",
-      "topic": "Actualidad sanitaria",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 0,
-      "status": "Verificado",
-      "summary": "El Minsal instruyó a seremis y servicios de salud reforzar la vigilancia y gestión clínica. En la semana epidemiológica 46 (15–21 de noviembre), la positividad global de virus respiratorios fue 52,3%; influenza A representó el 27,0% de las muestras positivas y la tasa de notificación de enfermedad tipo influenza alcanzó 58,8 por 100.000 habitantes. La cobertura nacional de vacunación llegó a 80,32%.",
-      "implications": "La instrucción aumenta la relevancia de la preparación asistencial y la vigilancia de demanda respiratoria. No constituye un cambio de cobertura GES ni una modificación de registro sanitario.",
-      "new_since_previous": false
-    },
-    {
-      "id": "isp-calor-riesgo-ocupacional-2026-11-27",
-      "published": "2026-11-27",
-      "title": "ISP reúne a instituciones para abordar riesgos ocupacionales por temperaturas extremas",
-      "authority": "Instituto de Salud Pública de Chile",
-      "source_type": "Fuente oficial",
-      "url": "https://www.ispch.cl/noticia/isp-realizo-el-conversatorio-temperaturas-extremas-en-el-trabajo-acciones-y-desafios-desde-la-institucionalidad-y-los-organismos-administradores/",
-      "topic": "Actualidad sanitaria",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 0,
-      "status": "Verificado",
-      "summary": "El Departamento de Salud Ocupacional del ISP informó sobre un encuentro con organismos públicos y administradores para revisar evidencia y desafíos de prevención de riesgos asociados al calor en sectores como construcción, agricultura, transporte y minería.",
-      "implications": "Señal de coordinación técnica y prevención de riesgos laborales; no se identificó en el comunicado una nueva norma obligatoria.",
-      "new_since_previous": false
     }
   ],
   "candidates": [
@@ -560,7 +644,7 @@
       "status": "Pendiente de revisión",
       "summary": "",
       "implications": "",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "media-portal-red-salud-5d720e29055e6f963b",
@@ -579,16 +663,16 @@
       "new_since_previous": false
     },
     {
-      "id": "cde5ec502744cec6108eef",
+      "id": "media-portal-red-salud-3b898ebce00ab079ae",
       "published": "2026-12-03",
-      "title": "Resolución exenta número 1C Nº 5.423, de 2026.- Modifica resoluciones Nºs. 6.514/2019 y 5.959/2024 exentas, que delega facultades en los Directores y Subdirectores Médicos de los Hospitales Comunitarios de Salud Familiar y Centro de Salud Familiar Violeta Parra, dependientes del Servicio de Salud Ñuble, en materias afectas y exentas del trámite de toma de razón, respectivamente",
-      "authority": "Diario Oficial",
-      "source_type": "Diario Oficial",
-      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/03/44615/01/2908883.pdf",
-      "topic": "Regulación y Congreso",
+      "title": "Uso digital toma fuerza: gestiones en farmacia se resuelven cada vez más desde el celular",
+      "authority": "Portal Red Salud",
+      "source_type": "Prensa",
+      "url": "https://portalredsalud.cl/2026/12/03/uso-digital-toma-fuerza-gestiones-en-farmacia-se-resuelven-cada-vez-mas-desde-el-celular",
+      "topic": "Prensa especializada",
       "vote_result": "",
       "vote_totals": "",
-      "score": 2,
+      "score": 0,
       "status": "Pendiente de revisión",
       "summary": "",
       "implications": "",
@@ -608,7 +692,7 @@
       "status": "Pendiente de revisión",
       "summary": "",
       "implications": "",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "media-portal-red-salud-ad00ca5ba60523a487",
@@ -722,7 +806,7 @@
       "name": "DIPRECE",
       "url": "https://diprece.minsal.cl/feed/",
       "status": "ok",
-      "items_seen": 2,
+      "items_seen": 1,
       "errors": []
     },
     {
@@ -752,7 +836,7 @@
       "name": "Cooperativa",
       "url": "https://www.cooperativa.cl/noticias/site/tax/port/all/rss____1.xml",
       "status": "ok",
-      "items_seen": 4,
+      "items_seen": 2,
       "errors": []
     },
     {
@@ -819,13 +903,13 @@
       "url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php",
       "status": "ok",
       "dates_checked": [
+        "2026-12-04",
         "2026-12-03",
         "2026-12-02",
         "2026-12-01",
         "2026-11-30",
         "2026-11-29",
-        "2026-11-28",
-        "2026-11-27"
+        "2026-11-28"
       ],
       "errors": [],
       "items_seen": 1
@@ -874,8 +958,16 @@
     }
   ],
   "all_ids": [
+    "do-delegacion-ss-nuble-20261203",
+    "minsal-paig-revision-20261203",
+    "udd-biomedical-summit-20261203",
     "sochinep-primer-congreso-fibrosis-quistica-20261202",
+    "senado-iva-medicamentos-20261202",
+    "minsal-glosa6-20261202",
     "senado-agenda-personal-salud-20261202",
+    "minsal-recetas-culturales-20261202",
+    "isp-henna-negra-20261202",
+    "fonasa-pad-obesidad-20261202",
     "senado-salud-ricarte-soto-audiencia-20261201",
     "senado-lrs-suma-urgencia-20261201",
     "cenabast-dapsona-f30144-20261201",
@@ -893,17 +985,13 @@
     "isapres-banmedica-vidatres-gremio-20261201",
     "seremi-arica-vih-prevencion-2026-12-01",
     "isp-anticoagulantes-farmacovigilancia-20261130",
+    "isp-oms-medicamentos-falsificados-20261130",
     "do-antofagasta-res-2948-20261130",
     "hospital-salvador-apertura-2026-11-30",
     "sernac-estudio-fertilidad-2026-11-26",
-    "gremios-presupuesto-salud-2027-2026-11-27",
-    "isp-e5978-oxaliplatino-20261127",
-    "minsal-directorio-normativa-medicamentos-2026-11-27",
-    "minsal-influenza-a-vigilancia-2026-11-27",
-    "isp-calor-riesgo-ocupacional-2026-11-27",
     "media-portal-red-salud-ae55f38dfce683711d",
     "media-portal-red-salud-5d720e29055e6f963b",
-    "cde5ec502744cec6108eef",
+    "media-portal-red-salud-3b898ebce00ab079ae",
     "media-portal-red-salud-2868304f142ab712ee",
     "media-portal-red-salud-ad00ca5ba60523a487",
     "minsal-noticias-9ed86f32ca9412b342"
