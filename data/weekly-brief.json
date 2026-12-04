@@ -1,9 +1,9 @@
 {
   "window_start": "2026-11-28",
   "window_end": "2026-12-04",
-  "generated_at": "2026-12-04T05:36:19-03:00",
-  "last_monitor_at": "2026-12-04T08:35:18Z",
-  "extra_checked_at": "2026-12-04T05:36:19-03:00",
+  "generated_at": "2026-12-04T16:43:51-03:00",
+  "last_monitor_at": "2026-12-04T19:42:57Z",
+  "extra_checked_at": "2026-12-04T16:43:51-03:00",
   "legislative_tracker": {
     "updated": "2026-12-03",
     "projects": [
@@ -146,7 +146,7 @@
       "status": "Verificado",
       "summary": "El sumario oficial de la edición 44.615 del 3 de diciembre identifica la Resolución Exenta 1C N.º 5.423 de 2026, que modifica las resoluciones 6.514/2019 y 5.959/2024 sobre facultades delegadas a directores y subdirectores médicos.",
       "implications": "Acto de administración territorial; alcance identificado a partir del sumario, sin análisis del articulado íntegro.",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "minsal-paig-revision-20261203",
@@ -162,7 +162,7 @@
       "status": "Verificado",
       "summary": "El 3 de diciembre la ministra de Salud sostuvo una reunión con representantes de partidos para discutir posibles ajustes al Programa de Acompañamiento a la Identidad de Género y sus orientaciones técnicas, según La Tercera y Cooperativa.",
       "implications": "Proceso de revisión anunciado; no se acredita nueva circular ni modificación normativa publicada.",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "udd-biomedical-summit-20261203",
@@ -178,7 +178,7 @@
       "status": "Verificado",
       "summary": "La programación oficial de las facultades de Ingeniería y Medicina Clínica Alemana UDD fija la jornada el 3 de diciembre, con ejes sobre inteligencia artificial, dispositivos médicos y financiamiento de innovación.",
       "implications": "Encuentro académico-sectorial; la agenda no acredita acuerdos regulatorios ni cambios de cobertura.",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "sochinep-primer-congreso-fibrosis-quistica-20261202",
@@ -210,7 +210,7 @@
       "status": "Verificado",
       "summary": "El 2 de diciembre la Sala aprobó en general el boletín 18.255-31 por 18 votos a favor y uno en contra. Según La Tercera, el plazo de indicaciones vence el 17 de diciembre. La iniciativa contempla hogares del 80% más vulnerable y una bonificación equivalente al IVA bajo límites y condiciones.",
       "implications": "No es ley vigente. La lista de medicamentos beneficiados deberá determinarse por reglamento; no se acredita cobertura de productos específicos.",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "minsal-glosa6-20261202",
@@ -226,7 +226,7 @@
       "status": "Verificado",
       "summary": "Según el informe de Glosa 6 reportado el 2 de diciembre, las garantías GES retrasadas pasaron de 80.022 a 65.447 entre septiembre de 2025 y septiembre de 2026 (-18,2%). La espera quirúrgica aumentó 16,3% y su mediana pasó de 264 a 301 días.",
       "implications": "Resultados de gestión dispares; cifras atribuidas a prensa que accedió al informe, pendiente contrastar archivo primario. No implica nuevas coberturas GES.",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "senado-agenda-personal-salud-20261202",
@@ -258,7 +258,7 @@
       "status": "Verificado",
       "summary": "La iniciativa de Fundación Teatro del Lago y GAM incorpora actividades artísticas gratuitas como complemento del abordaje integral de salud.",
       "implications": "Es un piloto asistencial; no modifica garantías GES ni coberturas farmacológicas.",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "isp-henna-negra-20261202",
@@ -274,7 +274,7 @@
       "status": "Verificado",
       "summary": "El ISP advierte que algunas preparaciones contienen parafenilendiamina, sustancia sensibilizante asociada a dermatitis y reacciones alérgicas.",
       "implications": "Refuerza la cosmetovigilancia y la importancia de la autorización sanitaria; no es una prohibición general nueva.",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "fonasa-pad-obesidad-20261202",
@@ -290,7 +290,7 @@
       "status": "Verificado",
       "summary": "El 2 de diciembre La Tercera informó que Fonasa prepara mayores exigencias para prestadores y analiza alternativas a las cirugías. Un estudio de EFKT Consultores propone cobertura PAD de semaglutida para obesidad clase I. Los procedimientos de abdomen flácido de enero a agosto de 2026 superaron en 39% los de todo 2025; ambas cirugías concentraron 37% del gasto PAD del período.",
       "implications": "Posible cambio futuro de acceso y financiamiento farmacológico. La propuesta es externa y las declaraciones de Fonasa no constituyen incorporación efectiva de semaglutida ni resolución vigente.",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "senado-salud-ricarte-soto-audiencia-20261201",
@@ -578,7 +578,7 @@
       "status": "Verificado",
       "summary": "El ISP informó el 30 de noviembre que Jorge Canales presidió el comité directivo y la 15.ª reunión plenaria del mecanismo de Estados miembros de la OMS, desarrollada entre el 25 y 27 de noviembre.",
       "implications": "Hito de cooperación regulatoria internacional; no implica una modificación normativa chilena inmediata.",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "do-antofagasta-res-2948-20261130",
@@ -611,6 +611,22 @@
       "summary": "El subsecretario de Redes Asistenciales, Julio Montt, informó que la puesta en marcha del nuevo hospital se estima para el segundo trimestre de 2027. El Instituto Nacional de Geriatría iniciaría sus atenciones antes, durante diciembre de 2026.",
       "implications": "El nuevo calendario condiciona la disponibilidad de capacidad hospitalaria en la red. La apertura sigue siendo una proyección, no una fecha definitiva.",
       "new_since_previous": false
+    },
+    {
+      "id": "minsal-mesa-magallanes-20261129",
+      "published": "2026-11-29",
+      "title": "Minsal crea mesa técnica regional de prevención del suicidio en Magallanes",
+      "authority": "Ministerio de Salud",
+      "source_type": "Fuente oficial",
+      "url": "https://www.minsal.cl/ministerio-de-salud-crea-por-primera-vez-una-mesa-tecnica-regional-para-prevenir-suicidios-en-magallanes/",
+      "topic": "Actualidad sanitaria",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 0,
+      "status": "Verificado",
+      "summary": "El 29 de noviembre el Minsal informó la creación de una instancia regional con reuniones mensuales para coordinar vigilancia, prevención y continuidad asistencial, liderada por la Seremi de Salud.",
+      "implications": "Hito institucional territorial, con refuerzo de equipos previsto en 2027; no equivale a nueva cobertura GES.",
+      "new_since_previous": true
     },
     {
       "id": "sernac-estudio-fertilidad-2026-11-26",
@@ -663,6 +679,22 @@
       "new_since_previous": false
     },
     {
+      "id": "diprece-2e0879abe96b6bd120",
+      "published": "2026-12-04",
+      "title": "Curso Nacional de Tuberculosis del PROCET celebra su 50ª versión",
+      "authority": "DIPRECE",
+      "source_type": "Fuente oficial",
+      "url": "https://diprece.minsal.cl/curso-nacional-de-tuberculosis-del-procet-celebra-su-50a-version",
+      "topic": "Actualidad sanitaria",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 0,
+      "status": "Pendiente de revisión",
+      "summary": "",
+      "implications": "",
+      "new_since_previous": true
+    },
+    {
       "id": "media-portal-red-salud-3b898ebce00ab079ae",
       "published": "2026-12-03",
       "title": "Uso digital toma fuerza: gestiones en farmacia se resuelven cada vez más desde el celular",
@@ -676,7 +708,7 @@
       "status": "Pendiente de revisión",
       "summary": "",
       "implications": "",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "media-portal-red-salud-2868304f142ab712ee",
@@ -702,22 +734,6 @@
       "source_type": "Prensa",
       "url": "https://portalredsalud.cl/2026/12/01/asociacion-de-isapres-incorpora-a-banmedica-y-vida-tres-y-fortalece-su-agenda-de-transformacion",
       "topic": "Prensa especializada",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 0,
-      "status": "Pendiente de revisión",
-      "summary": "",
-      "implications": "",
-      "new_since_previous": false
-    },
-    {
-      "id": "minsal-noticias-9ed86f32ca9412b342",
-      "published": "2026-11-29",
-      "title": "Ministerio de Salud crea por primera vez una mesa técnica regional para prevenir suicidios en Magallanes",
-      "authority": "Ministerio de Salud",
-      "source_type": "Fuente oficial",
-      "url": "https://www.minsal.cl/ministerio-de-salud-crea-por-primera-vez-una-mesa-tecnica-regional-para-prevenir-suicidios-en-magallanes",
-      "topic": "Actualidad sanitaria",
       "vote_result": "",
       "vote_totals": "",
       "score": 0,
@@ -806,7 +822,7 @@
       "name": "DIPRECE",
       "url": "https://diprece.minsal.cl/feed/",
       "status": "ok",
-      "items_seen": 1,
+      "items_seen": 2,
       "errors": []
     },
     {
@@ -836,7 +852,7 @@
       "name": "Cooperativa",
       "url": "https://www.cooperativa.cl/noticias/site/tax/port/all/rss____1.xml",
       "status": "ok",
-      "items_seen": 2,
+      "items_seen": 1,
       "errors": []
     },
     {
@@ -988,12 +1004,13 @@
     "isp-oms-medicamentos-falsificados-20261130",
     "do-antofagasta-res-2948-20261130",
     "hospital-salvador-apertura-2026-11-30",
+    "minsal-mesa-magallanes-20261129",
     "sernac-estudio-fertilidad-2026-11-26",
     "media-portal-red-salud-ae55f38dfce683711d",
     "media-portal-red-salud-5d720e29055e6f963b",
+    "diprece-2e0879abe96b6bd120",
     "media-portal-red-salud-3b898ebce00ab079ae",
     "media-portal-red-salud-2868304f142ab712ee",
-    "media-portal-red-salud-ad00ca5ba60523a487",
-    "minsal-noticias-9ed86f32ca9412b342"
+    "media-portal-red-salud-ad00ca5ba60523a487"
   ]
 }
