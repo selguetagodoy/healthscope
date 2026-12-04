@@ -1,5 +1,24 @@
 [
   {
+    "id": "do-delegacion-ss-nuble-20261203",
+    "category": "legislacion",
+    "authority": "Servicio de Salud Ñuble · Diario Oficial",
+    "title": "Servicio de Salud Ñuble modifica delegaciones de facultades en hospitales comunitarios y CESFAM Violeta Parra",
+    "summary": "El sumario oficial de la edición 44.615 del 3 de diciembre identifica la Resolución Exenta 1C N.º 5.423 de 2026, que modifica las resoluciones 6.514/2019 y 5.959/2024 sobre facultades delegadas a directores y subdirectores médicos.",
+    "implications": "Acto de administración territorial; alcance identificado a partir del sumario, sin análisis del articulado íntegro.",
+    "topics": [
+      "Diario Oficial",
+      "Gestión sanitaria",
+      "Ñuble"
+    ],
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/03/44615/01/2908883.pdf",
+    "date": "2026-12-03",
+    "medication": "",
+    "published": "2026-12-03",
+    "status": "Verificado",
+    "source_type": "Diario Oficial"
+  },
+  {
     "id": "sochinep-primer-congreso-fibrosis-quistica-20261202",
     "category": "actualidad",
     "authority": "Sociedad Chilena de Neumología Pediátrica (SOCHINEP)",
@@ -38,6 +57,42 @@
     "published": "2026-12-02",
     "status": "Verificado",
     "source_type": "Actividad legislativa"
+  },
+  {
+    "id": "isp-henna-negra-20261202",
+    "category": "farmaceutico",
+    "authority": "Instituto de Salud Pública",
+    "title": "ISP advierte sobre riesgos de cosméticos comercializados como henna negra",
+    "summary": "El ISP advierte que algunas preparaciones contienen parafenilendiamina, sustancia sensibilizante asociada a dermatitis y reacciones alérgicas.",
+    "implications": "Refuerza la cosmetovigilancia y la importancia de la autorización sanitaria; no es una prohibición general nueva.",
+    "topics": [
+      "Cosmetovigilancia",
+      "Seguridad sanitaria"
+    ],
+    "url": "https://ispch.cl/noticia/isp-advierte-sobre-los-peligros-de-los-tatuajes-de-henna-negra/",
+    "date": "2026-12-02",
+    "medication": "",
+    "published": "2026-12-02",
+    "status": "Verificado",
+    "source_type": "Fuente oficial"
+  },
+  {
+    "id": "minsal-recetas-culturales-20261202",
+    "category": "actualidad",
+    "authority": "Ministerio de Salud",
+    "title": "Minsal anuncia piloto de recetas culturales en Hospital San Juan de Dios",
+    "summary": "La iniciativa de Fundación Teatro del Lago y GAM incorpora actividades artísticas gratuitas como complemento del abordaje integral de salud.",
+    "implications": "Es un piloto asistencial; no modifica garantías GES ni coberturas farmacológicas.",
+    "topics": [
+      "Salud integral",
+      "Red asistencial"
+    ],
+    "url": "https://www.minsal.cl/recetas-culturales-llegan-a-la-region-metropolitana-gam-y-teatro-del-lago-implementaran-plan-piloto-en-hospital-san-juan-de-dios/",
+    "date": "2026-12-02",
+    "medication": "",
+    "published": "2026-12-02",
+    "status": "Verificado",
+    "source_type": "Fuente oficial"
   },
   {
     "id": "senado-18930-11-pagares-20261201",
@@ -407,6 +462,25 @@
     "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/11/30/marcha-blanca-compleja-hospital-del-salvador-posterga-su-estreno-para-el-segundo-trimestre-de-2027.shtml",
     "status": "Verificado",
     "medication": ""
+  },
+  {
+    "id": "isp-oms-medicamentos-falsificados-20261130",
+    "category": "farmaceutico",
+    "authority": "Instituto de Salud Pública · ANAMED",
+    "title": "ANAMED preside reuniones OMS sobre medicamentos falsificados y subestándar",
+    "summary": "El ISP informó el 30 de noviembre que Jorge Canales presidió el comité directivo y la 15.ª reunión plenaria del mecanismo de Estados miembros de la OMS, desarrollada entre el 25 y 27 de noviembre.",
+    "implications": "Hito de cooperación regulatoria internacional; no implica una modificación normativa chilena inmediata.",
+    "topics": [
+      "Medicamentos falsificados",
+      "OMS",
+      "ANAMED"
+    ],
+    "url": "https://www.ispch.cl/noticia/chile-lidera-a-nivel-mundial-la-lucha-contra-los-medicamentos-falsificados-y-subestandar-en-la-oms/",
+    "date": "2026-11-30",
+    "medication": "",
+    "published": "2026-11-30",
+    "status": "Verificado",
+    "source_type": "Fuente oficial"
   },
   {
     "id": "isp-e5978-oxaliplatino-20261127",
