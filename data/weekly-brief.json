@@ -1,9 +1,9 @@
 {
-  "window_start": "2026-11-28",
-  "window_end": "2026-12-04",
-  "generated_at": "2026-12-04T23:27:13-03:00",
-  "last_monitor_at": "2026-12-05T02:26:18Z",
-  "extra_checked_at": "2026-12-04T23:27:13-03:00",
+  "window_start": "2026-11-29",
+  "window_end": "2026-12-05",
+  "generated_at": "2026-12-05T19:22:26-03:00",
+  "last_monitor_at": "2026-12-05T22:21:38Z",
+  "extra_checked_at": "2026-12-05T19:22:26-03:00",
   "legislative_tracker": {
     "updated": "2026-12-04",
     "projects": [
@@ -161,7 +161,7 @@
       "status": "Verificado",
       "summary": "La alerta publicada el 4 de diciembre identifica el lote KET226009 de ketorolaco trometamina inyectable 30 mg/1 mL, registro F-28387 de Flexing Chile SpA, por una partícula extraña en una ampolla sellada. El documento consigna notificación el 30 de noviembre.",
       "implications": "El retiro instruido identifica este lote; no es un retiro general del principio activo.",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "minsal-borrador-ram-2026-2030-20261204",
@@ -177,7 +177,7 @@
       "status": "Verificado",
       "summary": "El Ministerio informó el 4 de diciembre la presentación de la propuesta 2026–2030, que incorpora al Ministerio de Relaciones Exteriores. Las seis líneas de trabajo abarcan vigilancia y laboratorios, prevención de infecciones, uso adecuado de antimicrobianos, educación, investigación y coordinación intersectorial.",
       "implications": "La publicación da a conocer un borrador; no acredita la entrada en vigencia de nuevas exigencias regulatorias.",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "isp-andim-dispositivos-sin-registro-20261204",
@@ -193,7 +193,7 @@
       "status": "Verificado",
       "summary": "La Agencia Nacional de Dispositivos Médicos detectó en Santiago preservativos comercializados como Durex que el titular local no reconoce y que carecen de verificación de conformidad y registro sanitario vigente.",
       "implications": "La advertencia se refiere a los productos detectados y descritos en la nota del ISP; no al conjunto de productos autorizados de la marca.",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "do-delegacion-ss-nuble-20261203",
@@ -273,7 +273,7 @@
       "status": "Verificado",
       "summary": "La licitación 621-1153-LR26, publicada el 2 de diciembre, solicita factor IX humano en kits de 500–600 UI y 1.000–1.200 UI. La ficha de Mercado Público fija el cierre de ofertas para el 4 de enero de 2027 a las 16:00.",
       "implications": "Es un proceso de adquisición, no una adjudicación ni un cambio en la cobertura de hemofilia.",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "senado-iva-medicamentos-20261202",
@@ -706,22 +706,6 @@
       "summary": "El 29 de noviembre el Minsal informó la creación de una instancia regional con reuniones mensuales para coordinar vigilancia, prevención y continuidad asistencial, liderada por la Seremi de Salud.",
       "implications": "Hito institucional territorial, con refuerzo de equipos previsto en 2027; no equivale a nueva cobertura GES.",
       "new_since_previous": false
-    },
-    {
-      "id": "sernac-estudio-fertilidad-2026-11-26",
-      "published": "2026-11-28",
-      "title": "Estudio de SERNAC identifica barreras económicas e informativas en fertilización asistida",
-      "authority": "SERNAC",
-      "source_type": "Prensa",
-      "url": "https://chocale.cl/2026/11/sernac-alerta-por-altos-costos-y-falta-de-informacion-en-tratamientos-de-fertilidad/",
-      "topic": "Acceso y cobertura",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 0,
-      "status": "Verificado",
-      "summary": "Según la cobertura de prensa del 28 de noviembre, el estudio exploratorio difundido el 26 analizó 19 clínicas especializadas y detectó escasa transparencia de precios, costos elevados y dispersión normativa.",
-      "implications": "El diagnóstico puede alimentar medidas de transparencia y debate sobre acceso a medicina reproductiva. No implica por sí mismo ampliación de prestaciones o nuevas obligaciones regulatorias.",
-      "new_since_previous": false
     }
   ],
   "candidates": [
@@ -742,20 +726,20 @@
       "new_since_previous": false
     },
     {
-      "id": "media-portal-red-salud-5d720e29055e6f963b",
-      "published": "2026-11-28",
-      "title": "Columna de opinión | “Ya me siento bien”: Experto advierte sobre el riesgo oculto de abandonar el tratamiento con medicamentos antes de tiempo",
+      "id": "media-portal-red-salud-f440c06f38848a54ed",
+      "published": "2026-12-05",
+      "title": "Reportaje | Retrasos en los registros sanitarios e incertidumbre regulatoria son los principales riesgos para la industria farmacéutica, según lo conversado en evento de EY y la Cámara Nacional de Laboratorios Farmacéuticos",
       "authority": "Portal Red Salud",
       "source_type": "Prensa",
-      "url": "https://portalredsalud.cl/2026/11/28/columna-de-opinion-ya-me-siento-bien-experto-advierte-sobre-el-riesgo-oculto-de-abandonar-el-tratamiento-con-medicamentos-antes-de-tiempo",
+      "url": "https://portalredsalud.cl/2026/12/05/reportaje-retrasos-en-los-registros-sanitarios-e-incertidumbre-regulatoria-son-los-principales-riesgos-para-la-industria-farmaceutica-segun-lo-conversado-en-evento-de-ey-y-la-camara-nacional-de-lab",
       "topic": "Prensa especializada",
       "vote_result": "",
       "vote_totals": "",
-      "score": 3,
+      "score": 0,
       "status": "Pendiente de revisión",
       "summary": "",
       "implications": "",
-      "new_since_previous": false
+      "new_since_previous": true
     },
     {
       "id": "diprece-2e0879abe96b6bd120",
@@ -907,11 +891,9 @@
     {
       "name": "ChileCompra",
       "url": "https://www.chilecompra.cl/category/noticias/noticias/feed/",
-      "status": "error",
+      "status": "ok",
       "items_seen": 0,
-      "errors": [
-        "HTTP Error 403: Forbidden"
-      ]
+      "errors": []
     },
     {
       "name": "Portal Prensa Salud",
@@ -937,15 +919,17 @@
     {
       "name": "Diario El Día",
       "url": "https://www.diarioeldia.cl/rss/salud/",
-      "status": "ok",
-      "items_seen": 1,
-      "errors": []
+      "status": "error",
+      "items_seen": 0,
+      "errors": [
+        "HTTP Error 404: Not Found"
+      ]
     },
     {
       "name": "CIPER",
       "url": "https://www.ciperchile.cl/feed/",
       "status": "ok",
-      "items_seen": 1,
+      "items_seen": 0,
       "errors": []
     },
     {
@@ -958,9 +942,11 @@
     {
       "name": "FENPOF Chile",
       "url": "https://fenpof.cl/feed/",
-      "status": "ok",
+      "status": "error",
       "items_seen": 0,
-      "errors": []
+      "errors": [
+        "HTTP Error 415: Unsupported Media Type"
+      ]
     },
     {
       "name": "ISP · Publicaciones oficiales",
@@ -988,9 +974,11 @@
     {
       "name": "Colegio de Enfermeras de Chile",
       "url": "https://colegiodeenfermeras.cl/feed/",
-      "status": "ok",
+      "status": "error",
       "items_seen": 0,
-      "errors": []
+      "errors": [
+        "HTTP Error 415: Unsupported Media Type"
+      ]
     },
     {
       "id": "diario-oficial-ediciones",
@@ -998,13 +986,13 @@
       "url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php",
       "status": "ok",
       "dates_checked": [
+        "2026-12-05",
         "2026-12-04",
         "2026-12-03",
         "2026-12-02",
         "2026-12-01",
         "2026-11-30",
-        "2026-11-29",
-        "2026-11-28"
+        "2026-11-29"
       ],
       "errors": [],
       "items_seen": 1
@@ -1088,9 +1076,8 @@
     "do-antofagasta-res-2948-20261130",
     "hospital-salvador-apertura-2026-11-30",
     "minsal-mesa-magallanes-20261129",
-    "sernac-estudio-fertilidad-2026-11-26",
     "media-portal-red-salud-ae55f38dfce683711d",
-    "media-portal-red-salud-5d720e29055e6f963b",
+    "media-portal-red-salud-f440c06f38848a54ed",
     "diprece-2e0879abe96b6bd120",
     "media-portal-red-salud-3b898ebce00ab079ae",
     "media-portal-red-salud-2868304f142ab712ee",
