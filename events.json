@@ -1,5 +1,62 @@
 [
   {
+    "medication": "",
+    "id": "minsal-borrador-ram-2026-2030-20261204",
+    "category": "actualidad",
+    "authority": "Ministerio de Salud",
+    "title": "Minsal presenta el borrador del Plan Nacional de Resistencia a los Antimicrobianos 2026–2030",
+    "summary": "El Ministerio informó el 4 de diciembre la presentación de la propuesta 2026–2030, que incorpora al Ministerio de Relaciones Exteriores. Las seis líneas de trabajo abarcan vigilancia y laboratorios, prevención de infecciones, uso adecuado de antimicrobianos, educación, investigación y coordinación intersectorial.",
+    "implications": "La publicación da a conocer un borrador; no acredita la entrada en vigencia de nuevas exigencias regulatorias.",
+    "topics": [
+      "Resistencia a los antimicrobianos",
+      "Una Salud",
+      "Salud pública"
+    ],
+    "url": "https://www.minsal.cl/ministerio-de-salud-presenta-actualizacion-del-plan-nacional-resistencia-a-los-antimicrobianos-2026-2030/",
+    "date": "2026-12-04",
+    "source_type": "Comunicado oficial",
+    "published": "2026-12-04",
+    "status": "Verificado"
+  },
+  {
+    "medication": "Ketorolaco trometamina",
+    "id": "isp-retiro-40-26-20261204",
+    "category": "farmaceutico",
+    "authority": "Instituto de Salud Pública · ANAMED",
+    "title": "ISP publica alerta de retiro N.º 40/26 de un lote de ketorolaco inyectable",
+    "summary": "La alerta publicada el 4 de diciembre identifica el lote KET226009 de ketorolaco trometamina inyectable 30 mg/1 mL, registro F-28387 de Flexing Chile SpA, por una partícula extraña en una ampolla sellada. El documento consigna notificación el 30 de noviembre.",
+    "implications": "El retiro instruido identifica este lote; no es un retiro general del principio activo.",
+    "topics": [
+      "Farmacovigilancia",
+      "Retiro de mercado",
+      "Control sanitario"
+    ],
+    "url": "https://www.ispch.cl/wp-content/uploads/2026/12/Alerta-N%C2%B0-40-26.pdf",
+    "date": "2026-12-04",
+    "source_type": "Alerta sanitaria oficial",
+    "published": "2026-12-04",
+    "status": "Verificado"
+  },
+  {
+    "medication": "",
+    "id": "isp-andim-dispositivos-sin-registro-20261204",
+    "category": "farmaceutico",
+    "authority": "Instituto de Salud Pública · ANDIM",
+    "title": "ISP advierte sobre preservativos comercializados como Durex sin certificación",
+    "summary": "La Agencia Nacional de Dispositivos Médicos detectó en Santiago preservativos comercializados como Durex que el titular local no reconoce y que carecen de verificación de conformidad y registro sanitario vigente.",
+    "implications": "La advertencia se refiere a los productos detectados y descritos en la nota del ISP; no al conjunto de productos autorizados de la marca.",
+    "topics": [
+      "Dispositivos médicos",
+      "Tecnovigilancia",
+      "Control sanitario"
+    ],
+    "url": "https://www.ispch.cl/noticia/isp-advierte-comercializacion-de-condones-durex-sin-certificacion-en-el-pais-e-insta-a-no-comprar-ni-utilizarlos/",
+    "date": "2026-12-04",
+    "source_type": "Comunicado oficial",
+    "published": "2026-12-04",
+    "status": "Verificado"
+  },
+  {
     "id": "isp-safis-etapa3-20261204",
     "category": "farmaceutico",
     "authority": "Instituto de Salud Pública",
@@ -78,6 +135,27 @@
     "published": "2026-12-03",
     "status": "Verificado",
     "source_type": "Prensa atribuida"
+  },
+  {
+    "medication": "Factor IX humano",
+    "id": "cenabast-factor-ix-humano-621-1153-lr26",
+    "category": "compras",
+    "authority": "Cenabast · Mercado Público",
+    "title": "Cenabast publica licitación de factor IX humano para el Programa Hemofilia",
+    "summary": "La licitación 621-1153-LR26, publicada el 2 de diciembre, solicita factor IX humano en kits de 500–600 UI y 1.000–1.200 UI. La ficha de Mercado Público fija el cierre de ofertas para el 4 de enero de 2027 a las 16:00.",
+    "implications": "Es un proceso de adquisición, no una adjudicación ni un cambio en la cobertura de hemofilia.",
+    "topics": [
+      "Hemofilia",
+      "Factor IX",
+      "Cenabast",
+      "621-1153-LR26",
+      "Licitaciones"
+    ],
+    "url": "https://www.mercadopublico.cl/fichaLicitacion.html?idLicitacion=621-1153-LR26",
+    "date": "2026-12-02",
+    "source_type": "Ficha oficial de Mercado Público",
+    "published": "2026-12-02",
+    "status": "Verificado"
   },
   {
     "id": "sochinep-primer-congreso-fibrosis-quistica-20261202",
@@ -160,7 +238,7 @@
     "category": "legislacion",
     "authority": "Senado · Sala",
     "title": "Senado aprueba en general compensación por IVA de pañales y medicamentos",
-    "summary": "El 2 de diciembre la Sala aprobó en general el boletín 18.255-31 por 18 votos a favor y uno en contra. Según La Tercera, el plazo de indicaciones vence el 17 de diciembre. La iniciativa contempla hogares del 80% más vulnerable y una bonificación equivalente al IVA bajo límites y condiciones.",
+    "summary": "El 2 de diciembre la Sala aprobó en general el boletín 18.255-31 por 18 votos a favor y uno en contra. La tabla oficial del Senado fija el plazo de indicaciones para el 17 de diciembre a las 12:00. La iniciativa contempla hogares del 80% más vulnerable y una bonificación equivalente al IVA bajo límites y condiciones.",
     "implications": "No es ley vigente. La lista de medicamentos beneficiados deberá determinarse por reglamento; no se acredita cobertura de productos específicos.",
     "topics": [
       "Medicamentos",
@@ -171,7 +249,8 @@
     "url": "https://www.votovisible.cl/votaciones/senado/11898",
     "additional_sources": [
       "https://www.senado.cl/comunicaciones/noticias/llega-al-senado-proyecto-que-reembolsa-el-iva-de-panales-y-medicamentos",
-      "https://www.latercera.com/nacional/noticia/senado-aprueba-en-general-proyecto-que-establece-mecanismo-para-compensar-compra-de-panales-y-medicamentos/"
+      "https://www.latercera.com/nacional/noticia/senado-aprueba-en-general-proyecto-que-establece-mecanismo-para-compensar-compra-de-panales-y-medicamentos/",
+      "https://tramitacion.senado.cl/appsenado/index.php?ac=plazosIndicaciones&mo=sesionessala"
     ],
     "date": "2026-12-02",
     "source_type": "Votación reproducida y prensa contrastada",
@@ -244,7 +323,7 @@
     "authority": "Senado · Ejecutivo",
     "title": "Ejecutivo renueva suma urgencia a la reforma de la Ley Ricarte Soto",
     "summary": "La ficha de tramitación registra el mensaje 509-374 del 1 de diciembre: retira y hace presente la urgencia suma para el boletín matriz 15.047-11, refundido con 17.567-11. El proyecto continúa en segundo trámite constitucional y en primer informe de Salud.",
-    "implications": "El cambio de urgencia no equivale a indicaciones nuevas, aprobación de la reforma ni incorporación de tratamientos.",
+    "implications": "Al corte del 4 de diciembre, la ficha del boletín matriz no mostraba indicaciones registradas en el Senado y el proyecto no figuraba en su tabla de plazos. La suma urgencia no fija un plazo de indicaciones ni modifica la cobertura vigente.",
     "medication": "",
     "topics": [
       "Ley Ricarte Soto",
@@ -255,7 +334,11 @@
     "date": "2026-12-01",
     "published": "2026-12-01",
     "status": "Verificado",
-    "source_type": "Fuente oficial"
+    "source_type": "Fuente oficial",
+    "additional_sources": [
+      "https://tramitacion.senado.cl/appsenado/index.php?mo=tramitacion&ac=indicaciones&proyid=15554",
+      "https://tramitacion.senado.cl/appsenado/index.php?ac=plazosIndicaciones&mo=sesionessala"
+    ]
   },
   {
     "id": "senado-salud-ricarte-soto-audiencia-20261201",
