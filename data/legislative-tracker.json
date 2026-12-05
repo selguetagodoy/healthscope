@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "projects": [
     {
       "title": "Presupuesto 2027 · Salud",
       "bulletin": "18.702-05",
-      "status": "Despachado a ley · 25/11/2026",
-      "summary": "Ambas salas aprobaron el informe de Mixta. La negociación repuso recursos para Ley Ricarte Soto y Hospital Digital; el texto consolidado se contrastará con la ley publicada.",
+      "status": "Despachado por el Congreso · remitido al Tribunal Constitucional el 27/11",
+      "summary": "Ambas salas aprobaron el informe de Mixta el 25 de noviembre. La negociación repuso recursos para Ley Ricarte Soto y Hospital Digital. La ficha de la Cámara registra el oficio 21.814 al Tribunal Constitucional para control preventivo.",
       "metric": "$28.208 millones",
       "metric_label": "Reposición del aporte fiscal LRS (ajuste combinado: $5.464 millones)",
-      "next": "Promulgación, publicación y seguimiento de ejecución y coberturas 2027.",
+      "next": "Control constitucional, promulgación y publicación; luego, seguimiento de la ejecución sanitaria 2027.",
       "url": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18702-05&prmID=19391",
       "timeline": [
         {
@@ -45,6 +45,11 @@
           "date": "2026-11-25",
           "title": "Senado ratifica informe de Mixta: presupuesto despachado a ley",
           "url": "https://www.elmostrador.cl/noticias/pais/2026/11/25/congreso-despacha-primer-presupuesto-de-kast-tras-acuerdo-para-reponer-recursos-a-programas-sociales/"
+        },
+        {
+          "date": "2026-11-27",
+          "title": "Cámara remite el proyecto al Tribunal Constitucional (oficio 21.814)",
+          "url": "https://www.camara.cl/verDoc.aspx?prmID=37558&prmTIPO=OFICIOPLEY"
         }
       ]
     },
@@ -53,7 +58,7 @@
       "bulletin": "15.047-11",
       "status": "Pendiente en Comisión de Salud · suma urgencia renovada el 01/12",
       "summary": "Acta oficial del 1 de diciembre: exposiciones de Fundación Me Muevo y CIF, discusión pendiente, reiteración de oficio S 80/2026 sobre guías GES. Mensaje 509-374 renueva suma urgencia.",
-      "next": "Nueva sesión de Salud y seguimiento de indicaciones; sin ampliación de coberturas ni traspaso específico confirmado.",
+      "next": "Al 4/12 no constan indicaciones en la ficha del Senado ni aparece un plazo en su tabla oficial. La discusión quedó pendiente en Comisión; no hay nueva cobertura aprobada.",
       "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=15047-11",
       "timeline": [
         {
@@ -75,6 +80,11 @@
           "date": "2026-12-01",
           "title": "Mensaje 509-374 renueva suma urgencia",
           "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=15047-11"
+        },
+        {
+          "date": "2026-12-04",
+          "title": "Revisión de la ficha del Senado: sin indicaciones registradas en el boletín matriz",
+          "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=tramitacion&ac=indicaciones&proyid=15554"
         }
       ]
     },
@@ -106,8 +116,8 @@
       "title": "Compensación por compra de pañales y medicamentos",
       "bulletin": "18.255-31",
       "status": "Aprobado en general por el Senado · 02/12/2026",
-      "summary": "18 votos a favor y uno en contra. Segundo trámite constitucional; plazo de indicaciones informado por prensa hasta el 17 de diciembre.",
-      "next": "Discusión particular; indicaciones hasta 17/12, según prensa. Lista de medicamentos sujeta a reglamento si se aprueba la ley.",
+      "summary": "18 votos a favor y uno en contra. El Senado fijó el cierre de indicaciones para el jueves 17 de diciembre a las 12:00.",
+      "next": "Discusión particular. La lista de medicamentos queda sujeta a reglamento si se aprueba la ley.",
       "url": "https://www.senado.cl/comunicaciones/noticias/llega-al-senado-proyecto-que-reembolsa-el-iva-de-panales-y-medicamentos",
       "timeline": [
         {
@@ -119,6 +129,11 @@
           "date": "2026-12-02",
           "title": "Sala aprueba en general por 18 votos a favor y uno en contra",
           "url": "https://www.votovisible.cl/votaciones/senado/11898"
+        },
+        {
+          "date": "2026-12-04",
+          "title": "Revisión de tabla oficial: indicaciones hasta el 17 de diciembre a las 12:00",
+          "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=plazosIndicaciones&mo=sesionessala"
         }
       ]
     }
