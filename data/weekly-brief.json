@@ -1,9 +1,9 @@
 {
-  "window_start": "2026-11-29",
-  "window_end": "2026-12-05",
-  "generated_at": "2026-12-05T19:22:26-03:00",
-  "last_monitor_at": "2026-12-05T22:21:38Z",
-  "extra_checked_at": "2026-12-05T19:22:26-03:00",
+  "window_start": "2026-11-30",
+  "window_end": "2026-12-06",
+  "generated_at": "2026-12-06T19:24:59-03:00",
+  "last_monitor_at": "2026-12-06T22:24:01Z",
+  "extra_checked_at": "2026-12-06T19:24:59-03:00",
   "legislative_tracker": {
     "updated": "2026-12-04",
     "projects": [
@@ -690,22 +690,6 @@
       "summary": "El subsecretario de Redes Asistenciales, Julio Montt, informó que la puesta en marcha del nuevo hospital se estima para el segundo trimestre de 2027. El Instituto Nacional de Geriatría iniciaría sus atenciones antes, durante diciembre de 2026.",
       "implications": "El nuevo calendario condiciona la disponibilidad de capacidad hospitalaria en la red. La apertura sigue siendo una proyección, no una fecha definitiva.",
       "new_since_previous": false
-    },
-    {
-      "id": "minsal-mesa-magallanes-20261129",
-      "published": "2026-11-29",
-      "title": "Minsal crea mesa técnica regional de prevención del suicidio en Magallanes",
-      "authority": "Ministerio de Salud",
-      "source_type": "Fuente oficial",
-      "url": "https://www.minsal.cl/ministerio-de-salud-crea-por-primera-vez-una-mesa-tecnica-regional-para-prevenir-suicidios-en-magallanes/",
-      "topic": "Actualidad sanitaria",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 0,
-      "status": "Verificado",
-      "summary": "El 29 de noviembre el Minsal informó la creación de una instancia regional con reuniones mensuales para coordinar vigilancia, prevención y continuidad asistencial, liderada por la Seremi de Salud.",
-      "implications": "Hito institucional territorial, con refuerzo de equipos previsto en 2027; no equivale a nueva cobertura GES.",
-      "new_since_previous": false
     }
   ],
   "candidates": [
@@ -739,7 +723,7 @@
       "status": "Pendiente de revisión",
       "summary": "",
       "implications": "",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "diprece-2e0879abe96b6bd120",
@@ -891,9 +875,11 @@
     {
       "name": "ChileCompra",
       "url": "https://www.chilecompra.cl/category/noticias/noticias/feed/",
-      "status": "ok",
+      "status": "error",
       "items_seen": 0,
-      "errors": []
+      "errors": [
+        "HTTP Error 403: Forbidden"
+      ]
     },
     {
       "name": "Portal Prensa Salud",
@@ -913,7 +899,7 @@
       "name": "Cooperativa",
       "url": "https://www.cooperativa.cl/noticias/site/tax/port/all/rss____1.xml",
       "status": "ok",
-      "items_seen": 1,
+      "items_seen": 2,
       "errors": []
     },
     {
@@ -942,11 +928,9 @@
     {
       "name": "FENPOF Chile",
       "url": "https://fenpof.cl/feed/",
-      "status": "error",
+      "status": "ok",
       "items_seen": 0,
-      "errors": [
-        "HTTP Error 415: Unsupported Media Type"
-      ]
+      "errors": []
     },
     {
       "name": "ISP · Publicaciones oficiales",
@@ -974,11 +958,9 @@
     {
       "name": "Colegio de Enfermeras de Chile",
       "url": "https://colegiodeenfermeras.cl/feed/",
-      "status": "error",
+      "status": "ok",
       "items_seen": 0,
-      "errors": [
-        "HTTP Error 415: Unsupported Media Type"
-      ]
+      "errors": []
     },
     {
       "id": "diario-oficial-ediciones",
@@ -986,13 +968,13 @@
       "url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php",
       "status": "ok",
       "dates_checked": [
+        "2026-12-06",
         "2026-12-05",
         "2026-12-04",
         "2026-12-03",
         "2026-12-02",
         "2026-12-01",
-        "2026-11-30",
-        "2026-11-29"
+        "2026-11-30"
       ],
       "errors": [],
       "items_seen": 1
@@ -1075,7 +1057,6 @@
     "isp-oms-medicamentos-falsificados-20261130",
     "do-antofagasta-res-2948-20261130",
     "hospital-salvador-apertura-2026-11-30",
-    "minsal-mesa-magallanes-20261129",
     "media-portal-red-salud-ae55f38dfce683711d",
     "media-portal-red-salud-f440c06f38848a54ed",
     "diprece-2e0879abe96b6bd120",
