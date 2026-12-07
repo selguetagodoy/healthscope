@@ -28,16 +28,21 @@ def write_page(path, text):
     folder = DEST / path
     folder.mkdir(parents=True, exist_ok=True)
     (folder / "index.html").write_text(text, encoding="utf-8")
-def meta(page, title, url):
+def meta(page, title, url, description=None, event=None):
     page = re.sub(r"<title>.*?</title>", "<title>"+esc(title)+" | HealthScope Chile</title>", page, count=1)
     page = re.sub(r'(<link rel="canonical" href=")[^"]+(")', lambda m:m[1]+esc(url)+m[2], page, count=1)
     page = re.sub(r'(<meta property="og:url" content=")[^"]+(")', lambda m:m[1]+esc(url)+m[2], page, count=1)
     page = re.sub(r'(<meta property="og:title" content=")[^"]+(")', lambda m:m[1]+esc(title+" | HealthScope Chile")+m[2], page, count=1)
-    description = title + " — información pública sobre salud, regulación y acceso en Chile. HealthScope Chile."
+    description = description or title + " — información pública sobre salud, regulación y acceso en Chile. HealthScope Chile."
+    description = " ".join(description.split())
+    if len(description) > 165:
+        description = description[:162].rsplit(" ", 1)[0] + "…"
     page = re.sub(r'(<meta name="description" content=")[^"]*(")', lambda m:m[1]+esc(description)+m[2], page, count=1)
     page = re.sub(r'(<meta property="og:description" content=")[^"]*(")', lambda m:m[1]+esc(description)+m[2], page, count=1)
     graph = {"@context":"https://schema.org","@type":"WebPage","@id":url+"#webpage","url":url,"name":title,"description":description,"inLanguage":"es-CL","isPartOf":{"@id":BASE+"#website"},"creator":{"@id":"https://selguetagodoy.github.io/#person"}}
-    page=page.replace("</head>", '<script type="application/ld+json">'+json.dumps(graph,ensure_ascii=True).replace("<","\\u003c")+'</script></head>',1)
+    if event and event.get("url"):
+        graph["citation"] = event["url"]
+    page=page.replace("</head>", '<meta name="twitter:title" content="'+esc(title+" | HealthScope Chile")+'"><meta name="twitter:description" content="'+esc(description)+'"><script type="application/ld+json">'+json.dumps(graph,ensure_ascii=True).replace("<","\\u003c")+'</script></head>',1)
     return page
 BILINGUAL_GUIDE = json.loads("{\"repo\":\"healthscope\",\"path\":\"scripts/build_site.py\",\"brand\":\"HealthScope Chile\",\"css\":\"assets/styles.css\",\"es\":[\"Guía de inteligencia regulatoria sanitaria en Chile\",\"HealthScope Chile es un observatorio independiente creado por Sebastián Elgueta Godoy. Organiza información pública sobre regulación sanitaria, medicamentos, compras públicas, financiamiento y acceso a tratamientos en Chile.\",\"Cómo utilizar el observatorio\",\"Consultar el radar y los módulos sectoriales, abrir las fichas y verificar institución, fecha, estado editorial y fuente original. Distinguir autorización sanitaria, cobertura financiera, licitación, adjudicación y disponibilidad real. La plataforma no es autoridad sanitaria ni proporciona asesoramiento médico; la cobertura puede ser incompleta.\",\"Áreas de seguimiento\",\"Autor y metodología\"],\"en\":[\"Chile healthcare regulatory intelligence: a guide\",\"HealthScope Chile is an independent observatory created by Sebastián Elgueta Godoy. It organizes public information on healthcare regulation, medicines, public procurement, financing and treatment access in Chile.\",\"How to use the observatory\",\"Use the radar and thematic modules, open individual records and check the institution, date, editorial status and original source. Distinguish regulatory authorization, financial coverage, tenders, awards and actual availability. This platform is not a health authority or a medical advice service; coverage may be incomplete.\",\"Monitoring areas\",\"Author and methodology\"],\"links\":[[\"medicamentos/\",\"Registro sanitario de medicamentos\",\"Medicines and marketing authorization\"],[\"cobertura/\",\"GES y Ley Ricarte Soto\",\"GES and Ricarte Soto high-cost treatment coverage\"],[\"compras-farmaceuticas/\",\"Compras públicas de medicamentos\",\"Public pharmaceutical procurement\"],[\"enfermedades-raras/\",\"Enfermedades poco frecuentes\",\"Rare diseases\"],[\"presupuesto/\",\"Presupuesto sanitario\",\"Healthcare budget\"],[\"ensayos-clinicos/\",\"Ensayos clínicos\",\"Clinical trials\"],[\"normativa/\",\"Regulación sanitaria\",\"Healthcare regulation\"],[\"radar/\",\"Radar documental\",\"Documentary radar\"]],\"method\":\"METHODOLOGY.md\"}")
 def build_bilingual_guides(folder):
@@ -183,7 +188,7 @@ def main():
     (DEST/"index.html").write_text(prune(render(template,brief),{"weekly","inicio","tender-banner","actualidad","observatories","citaciones"},{"app","weekly","pharma-search"}),encoding="utf-8")
     sitemap=[BASE]
     for route,(section,title) in MODULES.items():
-        page=meta(template,title,BASE+route+"/").replace("<head>","<head>\n  <base href=\"../\">",1).replace("<body>",'<body data-view="'+section+'">',1)
+        page=meta(template,title,BASE+route+"/",description=EDITORIAL_CONTEXT[route][1] if route in EDITORIAL_CONTEXT else None).replace("<head>","<head>\n  <base href=\"../\">",1).replace("<body>",'<body data-view="'+section+'">',1)
         page=re.sub(r'<section ([^>]*\bid="'+re.escape(section)+r'"[^>]*)>',lambda m:'<section '+re.sub(r'class="([^"]*)"',r'class="\1 module-active"',m[1],count=1)+'>',page,count=1)
         page=page.replace('<div id="dataNotice"', '<div class="module-intro"><a href="./">Inicio</a> / '+esc(title)+'</div><div id="dataNotice"',1)
         page=page.replace('href="#contenido"','href="./'+route+'/#contenido"',1)
@@ -211,7 +216,7 @@ def main():
         if e.get("status")!="Verificado" or not re.fullmatch(r"[a-z0-9-]+",eid) or urlsplit(e.get("url","")).scheme!="https": continue
         path="fichas/"+eid+"/"; url=BASE+path
         title=esc(e.get("title")); source=esc(e.get("url"))
-        page=meta(template,e.get("title"),url).replace("<head>","<head>\n  <base href=\"../../\">",1)
+        page=meta(template,e.get("title"),url,description=e.get("summary"),event=e).replace("<head>","<head>\n  <base href=\"../../\">",1)
         main='<main id="contenido" class="shell"><article class="event-detail"><p class="module-intro"><a href="./">Inicio</a> / <a href="./radar/">Radar</a> / Ficha</p><p class="eyebrow">REGISTRO VERIFICADO · '+esc({"legislacion":"Legislación","farmaceutico":"Farmacéutico","compras":"Compras públicas","acceso":"Acceso","datos":"Datos e indicadores","investigacion":"Investigación"}.get(e.get("category"),e.get("category")))+'</p><h1>'+title+'</h1><p class="detail-meta">Fecha del hecho: '+esc(e.get("date"))+' · Publicación: '+esc(e.get("published"))+' · '+esc(e.get("authority"))+'</p><h2>Hecho documentado</h2><p>'+esc(e.get("summary"))+'</p><h2>Implicancias</h2><p>'+esc(e.get("implications"))+'</p><p class="detail-meta">Medicamento o tema: '+esc(e.get("medication"))+'</p><div class="detail-actions"><a class="button button-dark" href="'+source+'" target="_blank" rel="noopener noreferrer">Fuente original ↗</a><a class="button button-light" href="./radar/">Volver al radar</a></div></article></main>'
         if not e.get("implications"): main=main.replace("<h2>Implicancias</h2><p></p>","")
         if not e.get("medication"): main=main.replace('<p class="detail-meta">Medicamento o tema: </p>',"")
