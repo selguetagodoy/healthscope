@@ -1,9 +1,9 @@
 {
-  "window_start": "2026-11-30",
-  "window_end": "2026-12-06",
-  "generated_at": "2026-12-06T19:24:59-03:00",
-  "last_monitor_at": "2026-12-06T22:24:01Z",
-  "extra_checked_at": "2026-12-06T19:24:59-03:00",
+  "window_start": "2026-12-01",
+  "window_end": "2026-12-07",
+  "generated_at": "2026-12-07T21:32:17-03:00",
+  "last_monitor_at": "2026-12-08T00:30:43Z",
+  "extra_checked_at": "2026-12-07T21:32:17-03:00",
   "legislative_tracker": {
     "updated": "2026-12-04",
     "projects": [
@@ -626,70 +626,6 @@
       "summary": "La Seremi de Salud realizó una actividad de prevención en Plaza Colón, según Frontera Norte. La autoridad informó 519 notificaciones regionales de VIH/SIDA entre 2021 y 2025, de acuerdo con cifras provisorias de EPIVIGILA.",
       "implications": "Los datos requieren validación definitiva y no equivalen a una estimación de prevalencia. La actividad refuerza la prevención y el diagnóstico oportuno.",
       "new_since_previous": false
-    },
-    {
-      "id": "isp-anticoagulantes-farmacovigilancia-20261130",
-      "published": "2026-11-30",
-      "title": "ISP publica nota de farmacovigilancia sobre anticoagulantes orales",
-      "authority": "ISP · ANAMED",
-      "source_type": "Fuente oficial",
-      "url": "https://www.ispch.cl/alerta/nota-informativa-de-farmacovigilancia-anticoagulantes-orales-y-riesgo-de-sangrado-uterino-anormal-y-ruptura-esplenica-atraumatica/",
-      "topic": "Medicamentos y seguridad",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 4,
-      "status": "Verificado",
-      "summary": "El listado oficial de alertas del 30 de noviembre incorpora una nota sobre riesgo de sangrado uterino anormal y ruptura esplénica atraumática asociado a anticoagulantes orales.",
-      "implications": "Consultar el documento oficial para el alcance y recomendaciones; se trata de una comunicación de seguridad, no de un retiro general.",
-      "new_since_previous": false
-    },
-    {
-      "id": "isp-oms-medicamentos-falsificados-20261130",
-      "published": "2026-11-30",
-      "title": "ANAMED preside reuniones OMS sobre medicamentos falsificados y subestándar",
-      "authority": "Instituto de Salud Pública · ANAMED",
-      "source_type": "Fuente oficial",
-      "url": "https://www.ispch.cl/noticia/chile-lidera-a-nivel-mundial-la-lucha-contra-los-medicamentos-falsificados-y-subestandar-en-la-oms/",
-      "topic": "Medicamentos y seguridad",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 3,
-      "status": "Verificado",
-      "summary": "El ISP informó el 30 de noviembre que Jorge Canales presidió el comité directivo y la 15.ª reunión plenaria del mecanismo de Estados miembros de la OMS, desarrollada entre el 25 y 27 de noviembre.",
-      "implications": "Hito de cooperación regulatoria internacional; no implica una modificación normativa chilena inmediata.",
-      "new_since_previous": false
-    },
-    {
-      "id": "do-antofagasta-res-2948-20261130",
-      "published": "2026-11-30",
-      "title": "Diario Oficial: Servicio de Salud Antofagasta actualiza delegaciones de facultades institucionales",
-      "authority": "Ministerio de Salud · Servicio de Salud Antofagasta",
-      "source_type": "Diario Oficial",
-      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/30/44612/01/2908507.pdf",
-      "topic": "Regulación y Congreso",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 2,
-      "status": "Verificado",
-      "summary": "La edición ordinaria 44.612 del 30 de noviembre publica el extracto de la resolución exenta 2.948/2026 (CVE 2908507), que refunde y actualiza delegaciones de facultades institucionales.",
-      "implications": "Hito administrativo de gobernanza de la red regional. El sumario no acredita cambios en cobertura o financiamiento nacional.",
-      "new_since_previous": false
-    },
-    {
-      "id": "hospital-salvador-apertura-2026-11-30",
-      "published": "2026-11-30",
-      "title": "Hospital del Salvador posterga su apertura hasta el segundo trimestre de 2027",
-      "authority": "Subsecretaría de Redes Asistenciales · BioBioChile",
-      "source_type": "Prensa",
-      "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/11/30/marcha-blanca-compleja-hospital-del-salvador-posterga-su-estreno-para-el-segundo-trimestre-de-2027.shtml",
-      "topic": "Actualidad sanitaria",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 0,
-      "status": "Verificado",
-      "summary": "El subsecretario de Redes Asistenciales, Julio Montt, informó que la puesta en marcha del nuevo hospital se estima para el segundo trimestre de 2027. El Instituto Nacional de Geriatría iniciaría sus atenciones antes, durante diciembre de 2026.",
-      "implications": "El nuevo calendario condiciona la disponibilidad de capacidad hospitalaria en la red. La apertura sigue siendo una proyección, no una fecha definitiva.",
-      "new_since_previous": false
     }
   ],
   "candidates": [
@@ -875,11 +811,9 @@
     {
       "name": "ChileCompra",
       "url": "https://www.chilecompra.cl/category/noticias/noticias/feed/",
-      "status": "error",
+      "status": "ok",
       "items_seen": 0,
-      "errors": [
-        "HTTP Error 403: Forbidden"
-      ]
+      "errors": []
     },
     {
       "name": "Portal Prensa Salud",
@@ -899,7 +833,7 @@
       "name": "Cooperativa",
       "url": "https://www.cooperativa.cl/noticias/site/tax/port/all/rss____1.xml",
       "status": "ok",
-      "items_seen": 2,
+      "items_seen": 1,
       "errors": []
     },
     {
@@ -968,13 +902,13 @@
       "url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php",
       "status": "ok",
       "dates_checked": [
+        "2026-12-07",
         "2026-12-06",
         "2026-12-05",
         "2026-12-04",
         "2026-12-03",
         "2026-12-02",
-        "2026-12-01",
-        "2026-11-30"
+        "2026-12-01"
       ],
       "errors": [],
       "items_seen": 1
@@ -1017,7 +951,7 @@
       "items_seen": 0,
       "annual_records": 1902,
       "latest_date": "2026-12-02",
-      "week_records": 23,
+      "week_records": 21,
       "budget_context_records": 0,
       "errors": []
     }
@@ -1053,10 +987,6 @@
     "uchile-vih-sifilis-jornada-2026-12-01",
     "isapres-banmedica-vidatres-gremio-20261201",
     "seremi-arica-vih-prevencion-2026-12-01",
-    "isp-anticoagulantes-farmacovigilancia-20261130",
-    "isp-oms-medicamentos-falsificados-20261130",
-    "do-antofagasta-res-2948-20261130",
-    "hospital-salvador-apertura-2026-11-30",
     "media-portal-red-salud-ae55f38dfce683711d",
     "media-portal-red-salud-f440c06f38848a54ed",
     "diprece-2e0879abe96b6bd120",
