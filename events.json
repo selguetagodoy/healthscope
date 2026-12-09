@@ -1,5 +1,48 @@
 [
   {
+    "date": "2026-12-09",
+    "published": "2026-12-09",
+    "status": "Verificado",
+    "source_type": "Diario Oficial",
+    "medication": "",
+    "id": "do-minsal-nt231-estandares-informacion-v4-20261209",
+    "category": "legislacion",
+    "authority": "Ministerio de Salud · Subsecretaría de Salud Pública",
+    "title": "Minsal actualiza a la versión 4.0 los estándares de información en salud",
+    "summary": "El Decreto Exento N.º 74, publicado el 9 de diciembre, aprueba la Norma Técnica 231 v4.0 y deja sin efecto el decreto de 2023 que aprobó la versión anterior. La actualización incorpora modelos de datos, criterios de HL7 FHIR, información geoespacial y estándares de trazabilidad y distribución logística.",
+    "implications": "Actualiza la referencia para interoperabilidad y calidad de datos en salud. El decreto no aprueba cambios de cobertura GES ni de la Ley Ricarte Soto.",
+    "topics": [
+      "Interoperabilidad",
+      "Datos en salud",
+      "HL7 FHIR",
+      "Diario Oficial",
+      "NT 231"
+    ],
+    "cve": "2910960",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/09/44619/01/2910960.pdf"
+  },
+  {
+    "date": "2026-12-09",
+    "published": "2026-12-09",
+    "status": "Verificado",
+    "source_type": "Diario Oficial",
+    "medication": "",
+    "id": "do-chile-te-cuida-ejecucion-2026-20261209",
+    "category": "acceso",
+    "authority": "Ministerio de Desarrollo Social y Familia · Subsecretaría de Servicios Sociales",
+    "title": "Chile Te Cuida actualiza la selección de comunas y personas cuidadoras para 2026",
+    "summary": "La Resolución N.º 20, publicada el 9 de diciembre, actualiza la ejecución del programa de apoyo a cuidadores no remunerados de personas con dependencia severa. Prioriza comunas no atendidas antes, con brecha de al menos 100 cuidadores, y agrega como requisito no haber sido beneficiario en convocatorias anteriores.",
+    "implications": "Regula la asignación territorial de cupos del programa de cuidados y su primera respuesta en salud y salud mental; no constituye una nueva garantía sanitaria GES ni cobertura farmacológica.",
+    "topics": [
+      "Dependencia severa",
+      "Cuidados",
+      "Salud mental",
+      "Diario Oficial"
+    ],
+    "cve": "2911367",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/09/44619/01/2911367.pdf"
+  },
+  {
     "medication": "",
     "id": "minsal-borrador-ram-2026-2030-20261204",
     "category": "actualidad",
