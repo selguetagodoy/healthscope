@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T04:41:41-03:00",
+  "checked_at": "2026-12-09T22:30:58-03:00",
   "diario": [
     {
       "id": "cde5ec502744cec6108eef",
@@ -20,17 +20,18 @@
       "id": "diario-oficial-ediciones",
       "name": "Diario Oficial · ediciones y extraordinarias",
       "url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php",
-      "status": "ok",
+      "status": "partial",
       "dates_checked": [
         "2026-12-09",
         "2026-12-08",
-        "2026-12-07",
-        "2026-12-06",
         "2026-12-05",
         "2026-12-04",
         "2026-12-03"
       ],
-      "errors": [],
+      "errors": [
+        "2026-12-07: HTTP Error 500: Internal Server Error",
+        "2026-12-06: HTTP Error 500: Internal Server Error"
+      ],
       "items_seen": 1
     },
     {

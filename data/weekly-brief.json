@@ -1,9 +1,9 @@
 {
   "window_start": "2026-12-03",
   "window_end": "2026-12-09",
-  "generated_at": "2026-12-09T04:41:41-03:00",
-  "last_monitor_at": "2026-12-09T07:40:18Z",
-  "extra_checked_at": "2026-12-09T04:41:41-03:00",
+  "generated_at": "2026-12-09T22:30:58-03:00",
+  "last_monitor_at": "2026-12-10T01:29:54Z",
+  "extra_checked_at": "2026-12-09T22:30:58-03:00",
   "legislative_tracker": {
     "updated": "2026-12-04",
     "projects": [
@@ -148,6 +148,38 @@
   "schedule": "Cada 3 horas en jornada hábil; fin de semana, corte diario. Horario aproximado según UTC y estación.",
   "verified": [
     {
+      "id": "do-minsal-nt231-estandares-informacion-v4-20261209",
+      "published": "2026-12-09",
+      "title": "Minsal actualiza a la versión 4.0 los estándares de información en salud",
+      "authority": "Ministerio de Salud · Subsecretaría de Salud Pública",
+      "source_type": "Diario Oficial",
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/09/44619/01/2910960.pdf",
+      "topic": "Regulación y Congreso",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 2,
+      "status": "Verificado",
+      "summary": "El Decreto Exento N.º 74, publicado el 9 de diciembre, aprueba la Norma Técnica 231 v4.0 y deja sin efecto el decreto de 2023 que aprobó la versión anterior. La actualización incorpora modelos de datos, criterios de HL7 FHIR, información geoespacial y estándares de trazabilidad y distribución logística.",
+      "implications": "Actualiza la referencia para interoperabilidad y calidad de datos en salud. El decreto no aprueba cambios de cobertura GES ni de la Ley Ricarte Soto.",
+      "new_since_previous": true
+    },
+    {
+      "id": "do-chile-te-cuida-ejecucion-2026-20261209",
+      "published": "2026-12-09",
+      "title": "Chile Te Cuida actualiza la selección de comunas y personas cuidadoras para 2026",
+      "authority": "Ministerio de Desarrollo Social y Familia · Subsecretaría de Servicios Sociales",
+      "source_type": "Diario Oficial",
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/09/44619/01/2911367.pdf",
+      "topic": "Regulación y Congreso",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 0,
+      "status": "Verificado",
+      "summary": "La Resolución N.º 20, publicada el 9 de diciembre, actualiza la ejecución del programa de apoyo a cuidadores no remunerados de personas con dependencia severa. Prioriza comunas no atendidas antes, con brecha de al menos 100 cuidadores, y agrega como requisito no haber sido beneficiario en convocatorias anteriores.",
+      "implications": "Regula la asignación territorial de cupos del programa de cuidados y su primera respuesta en salud y salud mental; no constituye una nueva garantía sanitaria GES ni cobertura farmacológica.",
+      "new_since_previous": true
+    },
+    {
       "id": "isp-retiro-40-26-20261204",
       "published": "2026-12-04",
       "title": "ISP publica alerta de retiro N.º 40/26 de un lote de ketorolaco inyectable",
@@ -245,6 +277,22 @@
     }
   ],
   "candidates": [
+    {
+      "id": "actor-colmed-c3cb01a44547408ff3",
+      "published": "2026-12-09",
+      "title": "COLMED y FONASA acuerdan mesa de trabajo para revisar aranceles de partos y cesáreas",
+      "authority": "Colegio Médico de Chile",
+      "source_type": "Comunicado institucional",
+      "url": "https://www.colegiomedico.cl/colmed-y-fonasa-acuerdan-mesa-de-trabajo-para-revisar-aranceles-de-partos-y-cesareas",
+      "topic": "Stakeholders",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 0,
+      "status": "Pendiente de revisión",
+      "summary": "",
+      "implications": "",
+      "new_since_previous": true
+    },
     {
       "id": "media-portal-red-salud-f440c06f38848a54ed",
       "published": "2026-12-05",
@@ -403,7 +451,7 @@
       "name": "Cooperativa",
       "url": "https://www.cooperativa.cl/noticias/site/tax/port/all/rss____1.xml",
       "status": "ok",
-      "items_seen": 4,
+      "items_seen": 0,
       "errors": []
     },
     {
@@ -419,14 +467,14 @@
       "name": "CIPER",
       "url": "https://www.ciperchile.cl/feed/",
       "status": "ok",
-      "items_seen": 0,
+      "items_seen": 1,
       "errors": []
     },
     {
       "name": "Colegio Médico de Chile",
       "url": "https://www.colegiomedico.cl/feed/",
       "status": "ok",
-      "items_seen": 4,
+      "items_seen": 3,
       "errors": []
     },
     {
@@ -470,17 +518,18 @@
       "id": "diario-oficial-ediciones",
       "name": "Diario Oficial · ediciones y extraordinarias",
       "url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php",
-      "status": "ok",
+      "status": "partial",
       "dates_checked": [
         "2026-12-09",
         "2026-12-08",
-        "2026-12-07",
-        "2026-12-06",
         "2026-12-05",
         "2026-12-04",
         "2026-12-03"
       ],
-      "errors": [],
+      "errors": [
+        "2026-12-07: HTTP Error 500: Internal Server Error",
+        "2026-12-06: HTTP Error 500: Internal Server Error"
+      ],
       "items_seen": 1
     },
     {
@@ -527,12 +576,15 @@
     }
   ],
   "all_ids": [
+    "do-minsal-nt231-estandares-informacion-v4-20261209",
+    "do-chile-te-cuida-ejecucion-2026-20261209",
     "isp-retiro-40-26-20261204",
     "minsal-borrador-ram-2026-2030-20261204",
     "isp-andim-dispositivos-sin-registro-20261204",
     "do-delegacion-ss-nuble-20261203",
     "minsal-paig-revision-20261203",
     "udd-biomedical-summit-20261203",
+    "actor-colmed-c3cb01a44547408ff3",
     "media-portal-red-salud-f440c06f38848a54ed",
     "diprece-2e0879abe96b6bd120",
     "media-portal-red-salud-3b898ebce00ab079ae"
