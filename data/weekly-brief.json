@@ -1,9 +1,9 @@
 {
-  "window_start": "2026-12-03",
-  "window_end": "2026-12-09",
-  "generated_at": "2026-12-09T22:30:58-03:00",
-  "last_monitor_at": "2026-12-10T01:29:54Z",
-  "extra_checked_at": "2026-12-09T22:30:58-03:00",
+  "window_start": "2026-12-05",
+  "window_end": "2026-12-11",
+  "generated_at": "2026-12-11T01:24:36-03:00",
+  "last_monitor_at": "2026-12-11T04:23:43Z",
+  "extra_checked_at": "2026-12-11T01:24:36-03:00",
   "legislative_tracker": {
     "updated": "2026-12-04",
     "projects": [
@@ -161,7 +161,7 @@
       "status": "Verificado",
       "summary": "El Decreto Exento N.º 74, publicado el 9 de diciembre, aprueba la Norma Técnica 231 v4.0 y deja sin efecto el decreto de 2023 que aprobó la versión anterior. La actualización incorpora modelos de datos, criterios de HL7 FHIR, información geoespacial y estándares de trazabilidad y distribución logística.",
       "implications": "Actualiza la referencia para interoperabilidad y calidad de datos en salud. El decreto no aprueba cambios de cobertura GES ni de la Ley Ricarte Soto.",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "do-chile-te-cuida-ejecucion-2026-20261209",
@@ -177,106 +177,26 @@
       "status": "Verificado",
       "summary": "La Resolución N.º 20, publicada el 9 de diciembre, actualiza la ejecución del programa de apoyo a cuidadores no remunerados de personas con dependencia severa. Prioriza comunas no atendidas antes, con brecha de al menos 100 cuidadores, y agrega como requisito no haber sido beneficiario en convocatorias anteriores.",
       "implications": "Regula la asignación territorial de cupos del programa de cuidados y su primera respuesta en salud y salud mental; no constituye una nueva garantía sanitaria GES ni cobertura farmacológica.",
-      "new_since_previous": true
-    },
-    {
-      "id": "isp-retiro-40-26-20261204",
-      "published": "2026-12-04",
-      "title": "ISP publica alerta de retiro N.º 40/26 de un lote de ketorolaco inyectable",
-      "authority": "Instituto de Salud Pública · ANAMED",
-      "source_type": "Alerta sanitaria oficial",
-      "url": "https://www.ispch.cl/wp-content/uploads/2026/12/Alerta-N%C2%B0-40-26.pdf",
-      "topic": "Medicamentos y seguridad",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 4,
-      "status": "Verificado",
-      "summary": "La alerta publicada el 4 de diciembre identifica el lote KET226009 de ketorolaco trometamina inyectable 30 mg/1 mL, registro F-28387 de Flexing Chile SpA, por una partícula extraña en una ampolla sellada. El documento consigna notificación el 30 de noviembre.",
-      "implications": "El retiro instruido identifica este lote; no es un retiro general del principio activo.",
-      "new_since_previous": false
-    },
-    {
-      "id": "minsal-borrador-ram-2026-2030-20261204",
-      "published": "2026-12-04",
-      "title": "Minsal presenta el borrador del Plan Nacional de Resistencia a los Antimicrobianos 2026–2030",
-      "authority": "Ministerio de Salud",
-      "source_type": "Comunicado oficial",
-      "url": "https://www.minsal.cl/ministerio-de-salud-presenta-actualizacion-del-plan-nacional-resistencia-a-los-antimicrobianos-2026-2030/",
-      "topic": "Actualidad sanitaria",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 0,
-      "status": "Verificado",
-      "summary": "El Ministerio informó el 4 de diciembre la presentación de la propuesta 2026–2030, que incorpora al Ministerio de Relaciones Exteriores. Las seis líneas de trabajo abarcan vigilancia y laboratorios, prevención de infecciones, uso adecuado de antimicrobianos, educación, investigación y coordinación intersectorial.",
-      "implications": "La publicación da a conocer un borrador; no acredita la entrada en vigencia de nuevas exigencias regulatorias.",
-      "new_since_previous": false
-    },
-    {
-      "id": "isp-andim-dispositivos-sin-registro-20261204",
-      "published": "2026-12-04",
-      "title": "ISP advierte sobre preservativos comercializados como Durex sin certificación",
-      "authority": "Instituto de Salud Pública · ANDIM",
-      "source_type": "Comunicado oficial",
-      "url": "https://www.ispch.cl/noticia/isp-advierte-comercializacion-de-condones-durex-sin-certificacion-en-el-pais-e-insta-a-no-comprar-ni-utilizarlos/",
-      "topic": "Medicamentos y seguridad",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 0,
-      "status": "Verificado",
-      "summary": "La Agencia Nacional de Dispositivos Médicos detectó en Santiago preservativos comercializados como Durex que el titular local no reconoce y que carecen de verificación de conformidad y registro sanitario vigente.",
-      "implications": "La advertencia se refiere a los productos detectados y descritos en la nota del ISP; no al conjunto de productos autorizados de la marca.",
-      "new_since_previous": false
-    },
-    {
-      "id": "do-delegacion-ss-nuble-20261203",
-      "published": "2026-12-03",
-      "title": "Servicio de Salud Ñuble modifica delegaciones de facultades en hospitales comunitarios y CESFAM Violeta Parra",
-      "authority": "Servicio de Salud Ñuble · Diario Oficial",
-      "source_type": "Diario Oficial",
-      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/03/44615/01/2908883.pdf",
-      "topic": "Regulación y Congreso",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 2,
-      "status": "Verificado",
-      "summary": "El sumario oficial de la edición 44.615 del 3 de diciembre identifica la Resolución Exenta 1C N.º 5.423 de 2026, que modifica las resoluciones 6.514/2019 y 5.959/2024 sobre facultades delegadas a directores y subdirectores médicos.",
-      "implications": "Acto de administración territorial; alcance identificado a partir del sumario, sin análisis del articulado íntegro.",
-      "new_since_previous": false
-    },
-    {
-      "id": "minsal-paig-revision-20261203",
-      "published": "2026-12-03",
-      "title": "Minsal anuncia revisión técnica del PAIG y circulares relacionadas",
-      "authority": "MINSAL · declaraciones a medios",
-      "source_type": "Prensa atribuida",
-      "url": "https://www.latercera.com/nacional/noticia/chomali-convoca-a-mesa-tecnica-por-hormonizacion-en-adolescentes-revisaran-programa-paig-y-circulares-del-minsal/",
-      "topic": "Actualidad sanitaria",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 0,
-      "status": "Verificado",
-      "summary": "El 3 de diciembre la ministra de Salud sostuvo una reunión con representantes de partidos para discutir posibles ajustes al Programa de Acompañamiento a la Identidad de Género y sus orientaciones técnicas, según La Tercera y Cooperativa.",
-      "implications": "Proceso de revisión anunciado; no se acredita nueva circular ni modificación normativa publicada.",
-      "new_since_previous": false
-    },
-    {
-      "id": "udd-biomedical-summit-20261203",
-      "published": "2026-12-03",
-      "title": "Chile Biomedical Innovation Summit aborda innovación, IA y financiamiento sanitario",
-      "authority": "Universidad del Desarrollo",
-      "source_type": "Agenda institucional",
-      "url": "https://ingenieria.udd.cl/chile-biomedical-innovation-summit-2026/",
-      "topic": "Actualidad sanitaria",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 0,
-      "status": "Verificado",
-      "summary": "La programación oficial de las facultades de Ingeniería y Medicina Clínica Alemana UDD fija la jornada el 3 de diciembre, con ejes sobre inteligencia artificial, dispositivos médicos y financiamiento de innovación.",
-      "implications": "Encuentro académico-sectorial; la agenda no acredita acuerdos regulatorios ni cambios de cobertura.",
       "new_since_previous": false
     }
   ],
   "candidates": [
+    {
+      "id": "media-portal-red-salud-a9373ba77b40479b6c",
+      "published": "2026-12-10",
+      "title": "Menos especialistas y más medicamentos: La IA emerge como aliada del sector farmacéutico",
+      "authority": "Portal Red Salud",
+      "source_type": "Prensa",
+      "url": "https://portalredsalud.cl/2026/12/10/menos-especialistas-y-mas-medicamentos-la-ia-emerge-como-aliada-del-sector-farmaceutico",
+      "topic": "Prensa especializada",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 3,
+      "status": "Pendiente de revisión",
+      "summary": "",
+      "implications": "",
+      "new_since_previous": true
+    },
     {
       "id": "actor-colmed-c3cb01a44547408ff3",
       "published": "2026-12-09",
@@ -291,7 +211,7 @@
       "status": "Pendiente de revisión",
       "summary": "",
       "implications": "",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "media-portal-red-salud-f440c06f38848a54ed",
@@ -300,38 +220,6 @@
       "authority": "Portal Red Salud",
       "source_type": "Prensa",
       "url": "https://portalredsalud.cl/2026/12/05/reportaje-retrasos-en-los-registros-sanitarios-e-incertidumbre-regulatoria-son-los-principales-riesgos-para-la-industria-farmaceutica-segun-lo-conversado-en-evento-de-ey-y-la-camara-nacional-de-lab",
-      "topic": "Prensa especializada",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 0,
-      "status": "Pendiente de revisión",
-      "summary": "",
-      "implications": "",
-      "new_since_previous": false
-    },
-    {
-      "id": "diprece-2e0879abe96b6bd120",
-      "published": "2026-12-04",
-      "title": "Curso Nacional de Tuberculosis del PROCET celebra su 50ª versión",
-      "authority": "DIPRECE",
-      "source_type": "Fuente oficial",
-      "url": "https://diprece.minsal.cl/curso-nacional-de-tuberculosis-del-procet-celebra-su-50a-version",
-      "topic": "Actualidad sanitaria",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 0,
-      "status": "Pendiente de revisión",
-      "summary": "",
-      "implications": "",
-      "new_since_previous": false
-    },
-    {
-      "id": "media-portal-red-salud-3b898ebce00ab079ae",
-      "published": "2026-12-03",
-      "title": "Uso digital toma fuerza: gestiones en farmacia se resuelven cada vez más desde el celular",
-      "authority": "Portal Red Salud",
-      "source_type": "Prensa",
-      "url": "https://portalredsalud.cl/2026/12/03/uso-digital-toma-fuerza-gestiones-en-farmacia-se-resuelven-cada-vez-mas-desde-el-celular",
       "topic": "Prensa especializada",
       "vote_result": "",
       "vote_totals": "",
@@ -451,7 +339,7 @@
       "name": "Cooperativa",
       "url": "https://www.cooperativa.cl/noticias/site/tax/port/all/rss____1.xml",
       "status": "ok",
-      "items_seen": 0,
+      "items_seen": 2,
       "errors": []
     },
     {
@@ -518,19 +406,18 @@
       "id": "diario-oficial-ediciones",
       "name": "Diario Oficial · ediciones y extraordinarias",
       "url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php",
-      "status": "partial",
+      "status": "ok",
       "dates_checked": [
+        "2026-12-11",
+        "2026-12-10",
         "2026-12-09",
         "2026-12-08",
-        "2026-12-05",
-        "2026-12-04",
-        "2026-12-03"
+        "2026-12-07",
+        "2026-12-06",
+        "2026-12-05"
       ],
-      "errors": [
-        "2026-12-07: HTTP Error 500: Internal Server Error",
-        "2026-12-06: HTTP Error 500: Internal Server Error"
-      ],
-      "items_seen": 1
+      "errors": [],
+      "items_seen": 0
     },
     {
       "id": "Senado de Chile",
@@ -578,15 +465,8 @@
   "all_ids": [
     "do-minsal-nt231-estandares-informacion-v4-20261209",
     "do-chile-te-cuida-ejecucion-2026-20261209",
-    "isp-retiro-40-26-20261204",
-    "minsal-borrador-ram-2026-2030-20261204",
-    "isp-andim-dispositivos-sin-registro-20261204",
-    "do-delegacion-ss-nuble-20261203",
-    "minsal-paig-revision-20261203",
-    "udd-biomedical-summit-20261203",
+    "media-portal-red-salud-a9373ba77b40479b6c",
     "actor-colmed-c3cb01a44547408ff3",
-    "media-portal-red-salud-f440c06f38848a54ed",
-    "diprece-2e0879abe96b6bd120",
-    "media-portal-red-salud-3b898ebce00ab079ae"
+    "media-portal-red-salud-f440c06f38848a54ed"
   ]
 }

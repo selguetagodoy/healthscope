@@ -1,38 +1,24 @@
 {
-  "checked_at": "2026-12-09T22:30:58-03:00",
-  "diario": [
-    {
-      "id": "cde5ec502744cec6108eef",
-      "title": "Resolución exenta número 1C Nº 5.423, de 2026.- Modifica resoluciones Nºs. 6.514/2019 y 5.959/2024 exentas, que delega facultades en los Directores y Subdirectores Médicos de los Hospitales Comunitarios de Salud Familiar y Centro de Salud Familiar Violeta Parra, dependientes del Servicio de Salud Ñuble, en materias afectas y exentas del trámite de toma de razón, respectivamente",
-      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/03/44615/01/2908883.pdf",
-      "published": "2026-12-03",
-      "date": "2026-12-03",
-      "authority": "Diario Oficial",
-      "source_type": "Diario Oficial",
-      "category": "legislacion",
-      "status": "Pendiente de revisión",
-      "summary": ""
-    }
-  ],
+  "checked_at": "2026-12-11T01:24:36-03:00",
+  "diario": [],
   "legislative": [],
   "sources": [
     {
       "id": "diario-oficial-ediciones",
       "name": "Diario Oficial · ediciones y extraordinarias",
       "url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php",
-      "status": "partial",
+      "status": "ok",
       "dates_checked": [
+        "2026-12-11",
+        "2026-12-10",
         "2026-12-09",
         "2026-12-08",
-        "2026-12-05",
-        "2026-12-04",
-        "2026-12-03"
+        "2026-12-07",
+        "2026-12-06",
+        "2026-12-05"
       ],
-      "errors": [
-        "2026-12-07: HTTP Error 500: Internal Server Error",
-        "2026-12-06: HTTP Error 500: Internal Server Error"
-      ],
-      "items_seen": 1
+      "errors": [],
+      "items_seen": 0
     },
     {
       "id": "Senado de Chile",
