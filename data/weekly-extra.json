@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T01:24:36-03:00",
+  "checked_at": "2026-12-12T01:11:54-03:00",
   "diario": [],
   "legislative": [],
   "sources": [
@@ -9,13 +9,13 @@
       "url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php",
       "status": "ok",
       "dates_checked": [
+        "2026-12-12",
         "2026-12-11",
         "2026-12-10",
         "2026-12-09",
         "2026-12-08",
         "2026-12-07",
-        "2026-12-06",
-        "2026-12-05"
+        "2026-12-06"
       ],
       "errors": [],
       "items_seen": 0

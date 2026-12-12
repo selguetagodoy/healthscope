@@ -1,9 +1,9 @@
 {
-  "window_start": "2026-12-05",
-  "window_end": "2026-12-11",
-  "generated_at": "2026-12-11T01:24:36-03:00",
-  "last_monitor_at": "2026-12-11T04:23:43Z",
-  "extra_checked_at": "2026-12-11T01:24:36-03:00",
+  "window_start": "2026-12-06",
+  "window_end": "2026-12-12",
+  "generated_at": "2026-12-12T01:11:54-03:00",
+  "last_monitor_at": "2026-12-12T04:11:11Z",
+  "extra_checked_at": "2026-12-12T01:11:54-03:00",
   "legislative_tracker": {
     "updated": "2026-12-04",
     "projects": [
@@ -195,7 +195,7 @@
       "status": "Pendiente de revisión",
       "summary": "",
       "implications": "",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "actor-colmed-c3cb01a44547408ff3",
@@ -205,22 +205,6 @@
       "source_type": "Comunicado institucional",
       "url": "https://www.colegiomedico.cl/colmed-y-fonasa-acuerdan-mesa-de-trabajo-para-revisar-aranceles-de-partos-y-cesareas",
       "topic": "Stakeholders",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 0,
-      "status": "Pendiente de revisión",
-      "summary": "",
-      "implications": "",
-      "new_since_previous": false
-    },
-    {
-      "id": "media-portal-red-salud-f440c06f38848a54ed",
-      "published": "2026-12-05",
-      "title": "Reportaje | Retrasos en los registros sanitarios e incertidumbre regulatoria son los principales riesgos para la industria farmacéutica, según lo conversado en evento de EY y la Cámara Nacional de Laboratorios Farmacéuticos",
-      "authority": "Portal Red Salud",
-      "source_type": "Prensa",
-      "url": "https://portalredsalud.cl/2026/12/05/reportaje-retrasos-en-los-registros-sanitarios-e-incertidumbre-regulatoria-son-los-principales-riesgos-para-la-industria-farmaceutica-segun-lo-conversado-en-evento-de-ey-y-la-camara-nacional-de-lab",
-      "topic": "Prensa especializada",
       "vote_result": "",
       "vote_totals": "",
       "score": 0,
@@ -302,7 +286,7 @@
       "name": "Cenabast",
       "url": "https://www.cenabast.cl/feed/",
       "status": "ok",
-      "items_seen": 9,
+      "items_seen": 8,
       "errors": []
     },
     {
@@ -339,7 +323,7 @@
       "name": "Cooperativa",
       "url": "https://www.cooperativa.cl/noticias/site/tax/port/all/rss____1.xml",
       "status": "ok",
-      "items_seen": 2,
+      "items_seen": 1,
       "errors": []
     },
     {
@@ -392,7 +376,7 @@
       "name": "Clínicas de Chile",
       "url": "https://www.clinicasdechile.cl/feed/",
       "status": "ok",
-      "items_seen": 7,
+      "items_seen": 9,
       "errors": []
     },
     {
@@ -408,13 +392,13 @@
       "url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php",
       "status": "ok",
       "dates_checked": [
+        "2026-12-12",
         "2026-12-11",
         "2026-12-10",
         "2026-12-09",
         "2026-12-08",
         "2026-12-07",
-        "2026-12-06",
-        "2026-12-05"
+        "2026-12-06"
       ],
       "errors": [],
       "items_seen": 0
@@ -466,7 +450,6 @@
     "do-minsal-nt231-estandares-informacion-v4-20261209",
     "do-chile-te-cuida-ejecucion-2026-20261209",
     "media-portal-red-salud-a9373ba77b40479b6c",
-    "actor-colmed-c3cb01a44547408ff3",
-    "media-portal-red-salud-f440c06f38848a54ed"
+    "actor-colmed-c3cb01a44547408ff3"
   ]
 }
