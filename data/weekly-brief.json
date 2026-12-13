@@ -1,9 +1,9 @@
 {
-  "window_start": "2026-12-06",
-  "window_end": "2026-12-12",
-  "generated_at": "2026-12-12T01:11:54-03:00",
-  "last_monitor_at": "2026-12-12T04:11:11Z",
-  "extra_checked_at": "2026-12-12T01:11:54-03:00",
+  "window_start": "2026-12-07",
+  "window_end": "2026-12-13",
+  "generated_at": "2026-12-13T03:00:56-03:00",
+  "last_monitor_at": "2026-12-13T05:59:30Z",
+  "extra_checked_at": "2026-12-13T03:00:56-03:00",
   "legislative_tracker": {
     "updated": "2026-12-04",
     "projects": [
@@ -198,6 +198,22 @@
       "new_since_previous": false
     },
     {
+      "id": "media-portal-red-salud-754ff771b0a6e7a07f",
+      "published": "2026-12-12",
+      "title": "Control de plagas en verano: los consejos del ISP para el uso de insecticidas",
+      "authority": "Portal Red Salud",
+      "source_type": "Prensa",
+      "url": "https://portalredsalud.cl/2026/12/12/control-de-plagas-en-verano-los-consejos-del-isp-para-el-uso-de-insecticidas",
+      "topic": "Prensa especializada",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 0,
+      "status": "Pendiente de revisión",
+      "summary": "",
+      "implications": "",
+      "new_since_previous": true
+    },
+    {
       "id": "actor-colmed-c3cb01a44547408ff3",
       "published": "2026-12-09",
       "title": "COLMED y FONASA acuerdan mesa de trabajo para revisar aranceles de partos y cesáreas",
@@ -292,9 +308,11 @@
     {
       "name": "DIPRECE",
       "url": "https://diprece.minsal.cl/feed/",
-      "status": "ok",
-      "items_seen": 2,
-      "errors": []
+      "status": "error",
+      "items_seen": 0,
+      "errors": [
+        "HTTP Error 520: <none>"
+      ]
     },
     {
       "name": "ChileCompra",
@@ -323,7 +341,7 @@
       "name": "Cooperativa",
       "url": "https://www.cooperativa.cl/noticias/site/tax/port/all/rss____1.xml",
       "status": "ok",
-      "items_seen": 1,
+      "items_seen": 2,
       "errors": []
     },
     {
@@ -339,7 +357,7 @@
       "name": "CIPER",
       "url": "https://www.ciperchile.cl/feed/",
       "status": "ok",
-      "items_seen": 1,
+      "items_seen": 0,
       "errors": []
     },
     {
@@ -392,13 +410,13 @@
       "url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php",
       "status": "ok",
       "dates_checked": [
+        "2026-12-13",
         "2026-12-12",
         "2026-12-11",
         "2026-12-10",
         "2026-12-09",
         "2026-12-08",
-        "2026-12-07",
-        "2026-12-06"
+        "2026-12-07"
       ],
       "errors": [],
       "items_seen": 0
@@ -450,6 +468,7 @@
     "do-minsal-nt231-estandares-informacion-v4-20261209",
     "do-chile-te-cuida-ejecucion-2026-20261209",
     "media-portal-red-salud-a9373ba77b40479b6c",
+    "media-portal-red-salud-754ff771b0a6e7a07f",
     "actor-colmed-c3cb01a44547408ff3"
   ]
 }
