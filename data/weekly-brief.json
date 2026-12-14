@@ -1,9 +1,9 @@
 {
-  "window_start": "2026-12-07",
-  "window_end": "2026-12-13",
-  "generated_at": "2026-12-13T03:00:56-03:00",
-  "last_monitor_at": "2026-12-13T05:59:30Z",
-  "extra_checked_at": "2026-12-13T03:00:56-03:00",
+  "window_start": "2026-12-08",
+  "window_end": "2026-12-14",
+  "generated_at": "2026-12-14T02:44:38-03:00",
+  "last_monitor_at": "2026-12-14T05:43:40Z",
+  "extra_checked_at": "2026-12-14T02:44:38-03:00",
   "legislative_tracker": {
     "updated": "2026-12-04",
     "projects": [
@@ -211,7 +211,7 @@
       "status": "Pendiente de revisión",
       "summary": "",
       "implications": "",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "actor-colmed-c3cb01a44547408ff3",
@@ -308,11 +308,9 @@
     {
       "name": "DIPRECE",
       "url": "https://diprece.minsal.cl/feed/",
-      "status": "error",
-      "items_seen": 0,
-      "errors": [
-        "HTTP Error 520: <none>"
-      ]
+      "status": "ok",
+      "items_seen": 2,
+      "errors": []
     },
     {
       "name": "ChileCompra",
@@ -341,7 +339,7 @@
       "name": "Cooperativa",
       "url": "https://www.cooperativa.cl/noticias/site/tax/port/all/rss____1.xml",
       "status": "ok",
-      "items_seen": 2,
+      "items_seen": 3,
       "errors": []
     },
     {
@@ -410,13 +408,13 @@
       "url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php",
       "status": "ok",
       "dates_checked": [
+        "2026-12-14",
         "2026-12-13",
         "2026-12-12",
         "2026-12-11",
         "2026-12-10",
         "2026-12-09",
-        "2026-12-08",
-        "2026-12-07"
+        "2026-12-08"
       ],
       "errors": [],
       "items_seen": 0
