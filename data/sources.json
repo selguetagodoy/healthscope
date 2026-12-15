@@ -340,7 +340,11 @@
     "scope": "Comunicaciones regulatorias y estadísticas",
     "kind": "Fuente institucional",
     "url": "https://www.superdesalud.gob.cl/noticias",
-    "automated": false
+    "automated": true,
+    "monitor_url": "https://www.superdesalud.gob.cl/noticias/",
+    "monitor_format": "supersalud-news",
+    "category": "actualidad",
+    "source_type": "Fuente oficial"
   },
   {
     "id": "senado-salud-materias",
@@ -480,6 +484,10 @@
       "vacun",
       "sanitari",
       "presupuesto salud"
+    ],
+    "fallback_urls": [
+      "https://www.diarioeldia.cl/rss/noticias/",
+      "https://www.diarioeldia.cl/rss/actualidad/"
     ]
   },
   {

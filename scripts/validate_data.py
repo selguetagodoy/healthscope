@@ -111,7 +111,7 @@ def validate():
         check(valid_https(source.get("url")), prefix + " must have an HTTPS URL", errors)
         if source.get("automated"):
             check(valid_https(source.get("monitor_url")), prefix + " must have an HTTPS monitor URL", errors)
-            check(source.get("monitor_format") in ("rss", "isp-alert-table"), prefix + " has an unknown monitor format", errors)
+            check(source.get("monitor_format") in ("rss", "isp-alert-table", "supersalud-news"), prefix + " has an unknown monitor format", errors)
     for i, record in enumerate(medicines + indicators + institutions + research + pending):
         if "url" in record:
             check(valid_https(record.get("url")), "linked record " + str(i) + " must use HTTPS", errors)

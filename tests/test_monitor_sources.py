@@ -59,6 +59,17 @@ class MonitorSourceTests(unittest.TestCase):
         self.assertEqual(result["coverage"]["state"], "partial")
         self.assertEqual(result["coverage"]["failed"], 1)
 
+    def test_supersalud_dated_news_only(self):
+        html = b'<a href="/noticias/2026/11/isapres"><span>26/11/2026</span><h3>Resultados Isapres</h3><span>Leer noticia</span></a><a href="/noticias/2026/11/undated">Sin fecha</a><a href="https://example.org/noticias/2026/11/other">26/11/2026 Falso</a>'
+        source = {"id":"supersalud-noticias","name":"Superintendencia","monitor_url":"https://www.superdesalud.gob.cl/noticias/"}
+        rows = monitor_sources.parse_supersalud_news(html, source, datetime(2026,12,15,tzinfo=timezone.utc))
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0]["title"], "Resultados Isapres")
+        self.assertEqual(rows[0]["date"], "2026-11-26")
+        self.assertEqual(rows[0]["status"], "Pendiente de revisión")
+        with self.assertRaises(ValueError):
+            monitor_sources.parse_supersalud_news(b"<html/>", source)
+
     def test_schedule_window_uses_santiago_daylight_time(self):
         summertime = datetime(2026, 11, 24, 11, 0, tzinfo=timezone.utc)
         wintertime = datetime(2026, 6, 24, 12, 0, tzinfo=timezone.utc)

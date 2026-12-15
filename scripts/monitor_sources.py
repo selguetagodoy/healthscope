@@ -220,6 +220,73 @@ def parse_isp_alerts(content: bytes, source: dict, now: datetime | None = None) 
     return records
 
 
+class NewsIndexParser(HTMLParser):
+    """Read dated article links, without inferring missing publication dates."""
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.href = None
+        self.parts = []
+        self.links = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "a":
+            self.href = dict(attrs).get("href")
+            self.parts = []
+
+    def handle_data(self, data):
+        if self.href:
+            self.parts.append(data)
+
+    def handle_endtag(self, tag):
+        if tag == "a" and self.href:
+            self.links.append((self.href, " ".join(self.parts)))
+            self.href = None
+            self.parts = []
+
+
+def parse_supersalud_news(content: bytes, source: dict, now: datetime | None = None) -> list[dict]:
+    from urllib.parse import urljoin
+    now_local = (now or datetime.now(timezone.utc)).astimezone(LOCAL_TZ)
+    parser = NewsIndexParser()
+    parser.feed(content.decode("utf-8", errors="replace"))
+    records = {}
+    recognized = 0
+    for href, text in parser.links:
+        url = canonical_url(urljoin(source["monitor_url"], href))
+        parts = urlsplit(url)
+        if parts.hostname not in {"www.superdesalud.gob.cl", "superdesalud.gob.cl"}:
+            continue
+        path_date = re.match(r"^/noticias/(\d{4})/(\d{2})/[^/]+$", parts.path)
+        match = re.search(r"\b(\d{2}/\d{2}/\d{4})\b", text)
+        if not path_date or not match:
+            continue
+        try:
+            day = datetime.strptime(match.group(1), "%d/%m/%Y").date()
+        except ValueError:
+            continue
+        if (str(day.year), f"{day.month:02d}") != path_date.groups():
+            continue
+        title = re.sub(r"\s+", " ", text[match.end():]).strip()
+        title = re.sub(r"\s*Leer noticia\s*$", "", title, flags=re.I).strip()
+        if not title:
+            continue
+        recognized += 1
+        if not now_local.date() - timedelta(days=RECENT_DAYS) <= day <= now_local.date():
+            continue
+        records[url] = {
+            "id": source["id"] + "-" + stable_id(url), "source_id": source["id"],
+            "authority": source["name"], "date": day.isoformat(), "published": day.isoformat(),
+            "category": source.get("category", "actualidad"), "title": title,
+            "source_type": "Fuente oficial", "summary": "", "medication": "",
+            "status": "Pendiente de revisión", "captured_at": now_local.isoformat(timespec="seconds"),
+            "url": url,
+        }
+    if not recognized:
+        raise ValueError("No se reconocieron enlaces oficiales con fecha y título en Superintendencia")
+    return list(records.values())
+
+
 def in_santiago_cut_window(now: datetime, tolerance_minutes: int = 20) -> bool:
     local = now.astimezone(LOCAL_TZ)
     minute_of_day = local.hour * 60 + local.minute
@@ -267,6 +334,8 @@ def collect(now: datetime | None = None) -> tuple[list[dict], dict]:
                     code, body = fetch_url(endpoint)
                     if source.get("monitor_format") == "rss":
                         records = parse_rss(body, source, now_utc)
+                    elif source.get("monitor_format") == "supersalud-news":
+                        records = parse_supersalud_news(body, source, now_utc)
                     elif source.get("monitor_format") == "isp-alert-table":
                         records = parse_isp_alerts(body, source, now_utc)
                         if not records:
