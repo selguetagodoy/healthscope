@@ -1,9 +1,9 @@
 {
   "window_start": "2026-12-09",
   "window_end": "2026-12-15",
-  "generated_at": "2026-12-15T09:03:16-03:00",
-  "last_monitor_at": "2026-12-15T12:02:00Z",
-  "extra_checked_at": "2026-12-15T09:03:16-03:00",
+  "generated_at": "2026-12-15T10:19:47-03:00",
+  "last_monitor_at": "2026-12-15T13:19:24Z",
+  "extra_checked_at": "2026-12-15T10:19:47-03:00",
   "legislative_tracker": {
     "updated": "2026-12-04",
     "projects": [
@@ -347,11 +347,16 @@
     {
       "name": "ChileCompra",
       "url": "https://www.chilecompra.cl/category/noticias/noticias/feed/",
-      "status": "error",
+      "status": "ok",
       "items_seen": 0,
-      "errors": [
-        "HTTP Error 403: Forbidden"
-      ]
+      "errors": []
+    },
+    {
+      "name": "Superintendencia de Salud · Noticias",
+      "url": "https://www.superdesalud.gob.cl/noticias/",
+      "status": "ok",
+      "items_seen": 5,
+      "errors": []
     },
     {
       "name": "Portal Prensa Salud",
@@ -377,11 +382,9 @@
     {
       "name": "Diario El Día",
       "url": "https://www.diarioeldia.cl/rss/salud/",
-      "status": "error",
-      "items_seen": 0,
-      "errors": [
-        "HTTP Error 404: Not Found"
-      ]
+      "status": "ok",
+      "items_seen": 4,
+      "errors": []
     },
     {
       "name": "CIPER",
@@ -400,9 +403,11 @@
     {
       "name": "FENPOF Chile",
       "url": "https://fenpof.cl/feed/",
-      "status": "ok",
+      "status": "error",
       "items_seen": 0,
-      "errors": []
+      "errors": [
+        "HTTP Error 415: Unsupported Media Type"
+      ]
     },
     {
       "name": "ISP · Publicaciones oficiales",
@@ -430,9 +435,11 @@
     {
       "name": "Colegio de Enfermeras de Chile",
       "url": "https://colegiodeenfermeras.cl/feed/",
-      "status": "ok",
+      "status": "error",
       "items_seen": 0,
-      "errors": []
+      "errors": [
+        "HTTP Error 415: Unsupported Media Type"
+      ]
     },
     {
       "id": "diario-oficial-ediciones",
