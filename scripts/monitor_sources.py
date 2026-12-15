@@ -261,20 +261,24 @@ def collect(now: datetime | None = None) -> tuple[list[dict], dict]:
             continue
         status = {"id": source["id"], "name": source["name"], "monitor_url": source["monitor_url"], "checked_at": now_local.isoformat(timespec="seconds"), "items_seen": 0}
         try:
-            failures=[]
-            for endpoint in [source["monitor_url"]]+source.get("fallback_urls",[]):
+            failures = []
+            for endpoint in [source["monitor_url"]] + source.get("fallback_urls", []):
                 try:
-                    code,body=fetch_url(endpoint)
-                    status["resolved_url"]=endpoint
+                    code, body = fetch_url(endpoint)
+                    if source.get("monitor_format") == "rss":
+                        records = parse_rss(body, source, now_utc)
+                    elif source.get("monitor_format") == "isp-alert-table":
+                        records = parse_isp_alerts(body, source, now_utc)
+                        if not records:
+                            raise ValueError("No se reconocieron alertas recientes en la tabla ISP")
+                    else:
+                        raise ValueError("Formato de fuente sin parser registrado")
+                    status["resolved_url"] = endpoint
                     break
-                except (OSError, urllib.error.URLError, ValueError) as exc: failures.append(str(exc))
-            else: raise ValueError("; ".join(failures))
-            if source.get("monitor_format") == "rss":
-                records = parse_rss(body, source, now_utc)
-            elif source.get("monitor_format") == "isp-alert-table":
-                records = parse_isp_alerts(body, source, now_utc)
+                except (OSError, urllib.error.URLError, ET.ParseError, UnicodeError, ValueError) as exc:
+                    failures.append(str(exc))
             else:
-                raise ValueError("Formato de fuente sin parser registrado")
+                raise ValueError("; ".join(failures))
             successful += 1
             status["http_status"] = code
             status["status"] = "ok"
@@ -305,6 +309,14 @@ def collect(now: datetime | None = None) -> tuple[list[dict], dict]:
         "schedule": ["Cada 3 horas en jornada hábil (UTC 11:17–23:17)", "Fin de semana: 15:17 UTC"],
         "last_attempt_at": now_utc.astimezone(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"),
         "sources": source_results,
+        "coverage": {
+            "configured": len(source_results),
+            "successful": successful,
+            "failed": len(source_results) - successful,
+            "state": "complete" if source_results and successful == len(source_results) else ("partial" if successful else "failed"),
+            "new_captures": len(new_items),
+            "pending_review": len(all_pending),
+        },
     })
     if successful:
         monitor["last_success_at"] = now_utc.astimezone(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
@@ -319,6 +331,23 @@ def main() -> int:
     write_json(ROOT / "data" / "monitoring.json", monitor)
     print("Fuentes consultadas: " + str(len(monitor.get("sources", []))))
     print("Capturas pendientes: " + str(len(pending)))
+    coverage = monitor["coverage"]
+    summary = (
+        f"### Cobertura del monitor HealthScope: {coverage['state']}\n"
+        f"- Fuentes exitosas: {coverage['successful']} de {coverage['configured']}\n"
+        f"- Fuentes con error: {coverage['failed']}\n"
+        f"- Capturas nuevas: {coverage['new_captures']}\n"
+        f"- Pendientes de revisión: {coverage['pending_review']}\n"
+    )
+    if coverage["failed"]:
+        print(f"::warning::Cobertura parcial o fallida: {coverage['failed']} fuentes con error; no equivale a monitoreo completo.")
+    if coverage["pending_review"]:
+        print(f"::warning::{coverage['pending_review']} capturas pendientes de revisión editorial.")
+    summary_path = os.getenv("GITHUB_STEP_SUMMARY")
+    if summary_path:
+        with open(summary_path, "a", encoding="utf-8") as report:
+            report.write(summary)
+
     success_count = sum(1 for item in monitor.get("sources", []) if item.get("status") == "ok")
     output_path = os.getenv("GITHUB_OUTPUT")
     if output_path:

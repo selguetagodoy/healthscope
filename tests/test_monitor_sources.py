@@ -1,5 +1,6 @@
 import sys
 import unittest
+from unittest.mock import patch
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -40,6 +41,23 @@ class MonitorSourceTests(unittest.TestCase):
         self.assertEqual(monitor_sources.canonical_url("http://example.org/a"), "")
         self.assertEqual(monitor_sources.canonical_url("https://example.org/doc?id=123&utm_source=feed"), "https://example.org/doc?id=123")
         self.assertNotEqual(monitor_sources.canonical_url("https://example.org/doc?id=123"), monitor_sources.canonical_url("https://example.org/doc?id=456"))
+
+    def test_fallback_after_invalid_feed_and_partial_coverage(self):
+        source = {"id":"valid", "name":"Valid", "automated":True, "monitor_url":"https://example.org/bad", "fallback_urls":["https://example.org/good"], "monitor_format":"rss"}
+        failed = {"id":"failed", "name":"Failed", "automated":True, "monitor_url":"https://example.org/fail", "monitor_format":"rss"}
+        xml = b'<rss><channel><item><title>Salud</title><link>https://example.org/news</link><pubDate>Mon, 23 Nov 2026 14:50:23 +0000</pubDate></item></channel></rss>'
+        def read(path, default):
+            return [source, failed] if path.name == "sources.json" else default
+        def fetch(url):
+            if url.endswith("/good"):
+                return 200, xml
+            return 200, b'<html/>'
+        with patch.object(monitor_sources, "read_json", side_effect=read), patch.object(monitor_sources, "fetch_url", side_effect=fetch):
+            pending, result = monitor_sources.collect(datetime(2026, 11, 24, 12, tzinfo=timezone.utc))
+        self.assertEqual(len(pending), 1)
+        self.assertEqual(result["sources"][0]["resolved_url"], "https://example.org/good")
+        self.assertEqual(result["coverage"]["state"], "partial")
+        self.assertEqual(result["coverage"]["failed"], 1)
 
     def test_schedule_window_uses_santiago_daylight_time(self):
         summertime = datetime(2026, 11, 24, 11, 0, tzinfo=timezone.utc)
