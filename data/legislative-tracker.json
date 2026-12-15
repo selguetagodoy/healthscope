@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-15",
   "projects": [
     {
       "title": "Presupuesto 2027 · Salud",
@@ -56,9 +56,9 @@
     {
       "title": "Reforma del Fondo de Diagnósticos y Tratamientos de Alto Costo",
       "bulletin": "15.047-11",
-      "status": "Pendiente en Comisión de Salud · suma urgencia renovada el 01/12",
-      "summary": "Acta oficial del 1 de diciembre: exposiciones de Fundación Me Muevo y CIF, discusión pendiente, reiteración de oficio S 80/2026 sobre guías GES. Mensaje 509-374 renueva suma urgencia.",
-      "next": "Al 4/12 no constan indicaciones en la ficha del Senado ni aparece un plazo en su tabla oficial. La discusión quedó pendiente en Comisión; no hay nueva cobertura aprobada.",
+      "status": "Aprobada en general por 4–0 en Comisión de Salud · pasa a la Sala del Senado",
+      "summary": "El 15 de diciembre la Comisión de Salud aprobó en general la reforma de sustentabilidad del Fondo de Diagnósticos y Tratamientos de Alto Costo, por cuatro votos a favor, sin votos en contra ni abstenciones. No se votaron indicaciones.",
+      "next": "Votación general en Sala del Senado; no se ha aprobado una ampliación de cobertura ni cambiado el acceso a Trikafta.",
       "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=15047-11",
       "timeline": [
         {
@@ -85,6 +85,11 @@
           "date": "2026-12-04",
           "title": "Revisión de la ficha del Senado: sin indicaciones registradas en el boletín matriz",
           "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=tramitacion&ac=indicaciones&proyid=15554"
+        },
+        {
+          "date": "2026-12-15",
+          "title": "Comisión de Salud aprueba en general por 4–0; pasa a Sala",
+          "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=ultimos_vistos&mo=tramitacion"
         }
       ]
     },
