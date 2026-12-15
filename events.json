@@ -1,5 +1,27 @@
 [
   {
+    "authority": "Cenabast",
+    "captured_at": "2026-12-15T05:38:53-03:00",
+    "category": "acceso",
+    "date": "2026-12-14",
+    "id": "cenabast-noticias-b56bdb4fb365cec40c",
+    "medication": "",
+    "published": "2026-12-14",
+    "source_id": "cenabast-noticias",
+    "source_type": "Fuente oficial",
+    "status": "Verificado",
+    "summary": "Cenabast informó el 14 de diciembre la incorporación del Hospital Dr. Franco Ravera Zunino a la estrategia Remedios más cerca de ti, en alianza con Yapp. El piloto comienza en Rancagua y contempla inicialmente 85 pacientes con hiperplasia benigna de próstata, EPOC y asma.",
+    "title": "Cenabast amplía piloto de retiro gratuito de medicamentos en O’Higgins",
+    "url": "https://www.cenabast.cl/cenabast-impulsa-iniciativa-junto-al-hospital-dr-franco-ravera-zunino-y-yapp-para-el-retiro-gratuito-de-medicamentos-en-farmacias-de-la-region-de-ohiggins",
+    "implications": "La iniciativa facilita la dispensación en farmacias cercanas al domicilio para los pacientes incluidos. No constituye una ampliación general de cobertura GES o Ley Ricarte Soto.",
+    "topics": [
+      "Cenabast",
+      "Acceso a medicamentos",
+      "Dispensación",
+      "O’Higgins"
+    ]
+  },
+  {
     "date": "2026-12-09",
     "published": "2026-12-09",
     "status": "Verificado",
