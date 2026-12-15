@@ -1,6 +1,36 @@
 [
   {
     "authority": "Portal Red Salud",
+    "captured_at": "2026-12-15T09:02:00-03:00",
+    "category": "prensa",
+    "date": "2026-12-15",
+    "id": "media-portal-red-salud-ca58e957e9baaa9b99",
+    "medication": "",
+    "published": "2026-12-15",
+    "source_id": "media-portal-red-salud",
+    "source_type": "Prensa",
+    "status": "Pendiente de revisión",
+    "summary": "",
+    "title": "Innovación en pausa: expertos de cuatro países proponen plazos máximos y confianza regulatoria para acelerar el acceso a terapias en Chile",
+    "url": "https://portalredsalud.cl/2026/12/15/innovacion-en-pausa-expertos-de-cuatro-paises-proponen-plazos-maximos-y-confianza-regulatoria-para-acelerar-el-acceso-a-terapias-en-chile"
+  },
+  {
+    "authority": "Cooperativa",
+    "captured_at": "2026-12-15T09:02:00-03:00",
+    "category": "prensa",
+    "date": "2026-12-15",
+    "id": "media-cooperativa-7b3c79b5f7d0e0ad82",
+    "medication": "",
+    "published": "2026-12-15",
+    "source_id": "media-cooperativa",
+    "source_type": "Prensa",
+    "status": "Pendiente de revisión",
+    "summary": "",
+    "title": "Peatón murió baleado desde un auto en movimiento en La Cisterna",
+    "url": "https://www.cooperativa.cl/noticias/pais/policial/homicidios/peaton-murio-baleado-desde-un-auto-en-movimiento-en-la-cisterna/2026-12-15/074117.html"
+  },
+  {
+    "authority": "Portal Red Salud",
     "captured_at": "2026-12-15T05:38:53-03:00",
     "category": "prensa",
     "date": "2026-12-14",

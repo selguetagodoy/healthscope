@@ -1,9 +1,9 @@
 {
   "window_start": "2026-12-09",
   "window_end": "2026-12-15",
-  "generated_at": "2026-12-15T05:39:54-03:00",
-  "last_monitor_at": "2026-12-15T08:38:53Z",
-  "extra_checked_at": "2026-12-15T05:39:54-03:00",
+  "generated_at": "2026-12-15T09:03:16-03:00",
+  "last_monitor_at": "2026-12-15T12:02:00Z",
+  "extra_checked_at": "2026-12-15T09:03:16-03:00",
   "legislative_tracker": {
     "updated": "2026-12-04",
     "projects": [
@@ -148,6 +148,22 @@
   "schedule": "Cada 3 horas en jornada hábil; fin de semana, corte diario. Horario aproximado según UTC y estación.",
   "verified": [
     {
+      "id": "cenabast-noticias-b56bdb4fb365cec40c",
+      "published": "2026-12-14",
+      "title": "Cenabast amplía piloto de retiro gratuito de medicamentos en O’Higgins",
+      "authority": "Cenabast",
+      "source_type": "Fuente oficial",
+      "url": "https://www.cenabast.cl/cenabast-impulsa-iniciativa-junto-al-hospital-dr-franco-ravera-zunino-y-yapp-para-el-retiro-gratuito-de-medicamentos-en-farmacias-de-la-region-de-ohiggins",
+      "topic": "Compras y abastecimiento",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 6,
+      "status": "Verificado",
+      "summary": "Cenabast informó el 14 de diciembre la incorporación del Hospital Dr. Franco Ravera Zunino a la estrategia Remedios más cerca de ti, en alianza con Yapp. El piloto comienza en Rancagua y contempla inicialmente 85 pacientes con hiperplasia benigna de próstata, EPOC y asma.",
+      "implications": "La iniciativa facilita la dispensación en farmacias cercanas al domicilio para los pacientes incluidos. No constituye una ampliación general de cobertura GES o Ley Ricarte Soto.",
+      "new_since_previous": false
+    },
+    {
       "id": "do-minsal-nt231-estandares-informacion-v4-20261209",
       "published": "2026-12-09",
       "title": "Minsal actualiza a la versión 4.0 los estándares de información en salud",
@@ -182,22 +198,6 @@
   ],
   "candidates": [
     {
-      "id": "cenabast-noticias-b56bdb4fb365cec40c",
-      "published": "2026-12-14",
-      "title": "Cenabast impulsa iniciativa junto al Hospital Dr. Franco Ravera Zunino y Yapp para el retiro gratuito de medicamentos en farmacias de la Región de O’Higgins",
-      "authority": "Cenabast",
-      "source_type": "Fuente oficial",
-      "url": "https://www.cenabast.cl/cenabast-impulsa-iniciativa-junto-al-hospital-dr-franco-ravera-zunino-y-yapp-para-el-retiro-gratuito-de-medicamentos-en-farmacias-de-la-region-de-ohiggins",
-      "topic": "Compras y abastecimiento",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 6,
-      "status": "Pendiente de revisión",
-      "summary": "",
-      "implications": "",
-      "new_since_previous": true
-    },
-    {
       "id": "media-portal-red-salud-a9373ba77b40479b6c",
       "published": "2026-12-10",
       "title": "Menos especialistas y más medicamentos: La IA emerge como aliada del sector farmacéutico",
@@ -227,7 +227,7 @@
       "status": "Pendiente de revisión",
       "summary": "",
       "implications": "",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "media-portal-red-salud-754ff771b0a6e7a07f",
@@ -347,9 +347,11 @@
     {
       "name": "ChileCompra",
       "url": "https://www.chilecompra.cl/category/noticias/noticias/feed/",
-      "status": "ok",
+      "status": "error",
       "items_seen": 0,
-      "errors": []
+      "errors": [
+        "HTTP Error 403: Forbidden"
+      ]
     },
     {
       "name": "Portal Prensa Salud",
@@ -369,7 +371,7 @@
       "name": "Cooperativa",
       "url": "https://www.cooperativa.cl/noticias/site/tax/port/all/rss____1.xml",
       "status": "ok",
-      "items_seen": 0,
+      "items_seen": 1,
       "errors": []
     },
     {
@@ -398,11 +400,9 @@
     {
       "name": "FENPOF Chile",
       "url": "https://fenpof.cl/feed/",
-      "status": "error",
+      "status": "ok",
       "items_seen": 0,
-      "errors": [
-        "HTTP Error 415: Unsupported Media Type"
-      ]
+      "errors": []
     },
     {
       "name": "ISP · Publicaciones oficiales",
@@ -430,11 +430,9 @@
     {
       "name": "Colegio de Enfermeras de Chile",
       "url": "https://colegiodeenfermeras.cl/feed/",
-      "status": "error",
+      "status": "ok",
       "items_seen": 0,
-      "errors": [
-        "HTTP Error 415: Unsupported Media Type"
-      ]
+      "errors": []
     },
     {
       "id": "diario-oficial-ediciones",
@@ -497,9 +495,9 @@
     }
   ],
   "all_ids": [
+    "cenabast-noticias-b56bdb4fb365cec40c",
     "do-minsal-nt231-estandares-informacion-v4-20261209",
     "do-chile-te-cuida-ejecucion-2026-20261209",
-    "cenabast-noticias-b56bdb4fb365cec40c",
     "media-portal-red-salud-a9373ba77b40479b6c",
     "77b35e60cee4e2789f563b",
     "media-portal-red-salud-754ff771b0a6e7a07f",
