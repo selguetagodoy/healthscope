@@ -46,6 +46,21 @@
   },
   {
     "authority": "Diario El Día",
+    "captured_at": "2026-12-15T15:57:39-03:00",
+    "category": "prensa",
+    "date": "2026-12-15",
+    "id": "media-diarioeldia-bbd6ec7416a6326cb2",
+    "medication": "",
+    "published": "2026-12-15",
+    "source_id": "media-diarioeldia",
+    "source_type": "Prensa",
+    "status": "Pendiente de revisión",
+    "summary": "",
+    "title": "Prohíben el baño en playa Totoralillo Centro por presencia de fragata portuguesa",
+    "url": "https://www.diarioeldia.cl/articulo/prohiben-el-bano-en-playa-totoralillo-centro-por-presencia-de-fragata-portuguesa-ch-d15779697e31cca8"
+  },
+  {
+    "authority": "Diario El Día",
     "captured_at": "2026-12-15T10:19:24-03:00",
     "category": "prensa",
     "date": "2026-12-15",
@@ -58,6 +73,21 @@
     "summary": "",
     "title": "Cinco sumarios y 20 kilos de productos del mar decomisados en Coquimbo",
     "url": "https://www.diarioeldia.cl/articulo/cinco-sumarios-y-20-kilos-de-productos-del-mar-decomisados-en-coquimbo-ch-0e256afdaf934094"
+  },
+  {
+    "authority": "Cooperativa",
+    "captured_at": "2026-12-15T15:57:39-03:00",
+    "category": "prensa",
+    "date": "2026-12-15",
+    "id": "media-cooperativa-945a84f89de853fce3",
+    "medication": "",
+    "published": "2026-12-15",
+    "source_id": "media-cooperativa",
+    "source_type": "Prensa",
+    "status": "Pendiente de revisión",
+    "summary": "",
+    "title": "Anglo American busca especialista para Los Bronces a través de LinkedIn",
+    "url": "https://www.cooperativa.cl/noticias/pais/servicios-basicos/agua/anglo-american-busca-especialista-para-los-bronces-a-traves-de-linkedin/2026-12-15/150114.html"
   },
   {
     "authority": "Cooperativa",

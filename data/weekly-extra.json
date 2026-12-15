@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-15T10:19:47-03:00",
+  "checked_at": "2026-12-15T15:58:58-03:00",
   "diario": [
     {
       "id": "77b35e60cee4e2789f563b",
@@ -69,9 +69,9 @@
       "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarVotacionesXAnno?prmAnno=2026",
       "status": "ok",
       "items_seen": 0,
-      "annual_records": 1931,
-      "latest_date": "2026-12-14",
-      "week_records": 29,
+      "annual_records": 1947,
+      "latest_date": "2026-12-15",
+      "week_records": 45,
       "budget_context_records": 0,
       "errors": []
     }
