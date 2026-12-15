@@ -1,6 +1,19 @@
 {
-  "checked_at": "2026-12-14T02:44:38-03:00",
-  "diario": [],
+  "checked_at": "2026-12-15T05:39:54-03:00",
+  "diario": [
+    {
+      "id": "77b35e60cee4e2789f563b",
+      "title": "Resolución exenta número E 5.779, de 2026.- Modifica folletos de información al profesional y al paciente, en la forma que se indica, para los productos farmacéuticos que contienen agonistas del receptor del péptido similar al glucagón tipo 1 (AR-GLP-1) en su composición",
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/14/44623/01/2914002.pdf",
+      "published": "2026-12-14",
+      "date": "2026-12-14",
+      "authority": "Diario Oficial",
+      "source_type": "Diario Oficial",
+      "category": "legislacion",
+      "status": "Pendiente de revisión",
+      "summary": ""
+    }
+  ],
   "legislative": [],
   "sources": [
     {
@@ -9,16 +22,16 @@
       "url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php",
       "status": "ok",
       "dates_checked": [
+        "2026-12-15",
         "2026-12-14",
         "2026-12-13",
         "2026-12-12",
         "2026-12-11",
         "2026-12-10",
-        "2026-12-09",
-        "2026-12-08"
+        "2026-12-09"
       ],
       "errors": [],
-      "items_seen": 0
+      "items_seen": 1
     },
     {
       "id": "Senado de Chile",
@@ -56,9 +69,9 @@
       "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarVotacionesXAnno?prmAnno=2026",
       "status": "ok",
       "items_seen": 0,
-      "annual_records": 1902,
-      "latest_date": "2026-12-02",
-      "week_records": 0,
+      "annual_records": 1931,
+      "latest_date": "2026-12-14",
+      "week_records": 29,
       "budget_context_records": 0,
       "errors": []
     }
