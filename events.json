@@ -1,5 +1,24 @@
 [
   {
+    "id": "mop-hospital-salvador-geriatria-2026-12-15",
+    "date": "2026-12-15",
+    "published": "2026-12-15",
+    "category": "datos",
+    "authority": "Ministerio de Obras Públicas",
+    "title": "MOP entrega al Minsal el nuevo Hospital del Salvador y el Instituto Nacional de Geriatría",
+    "summary": "El MOP informó el término de la construcción y la entrega de ambos establecimientos, que contemplan 641 camas y una inversión cercana a US$400 millones.",
+    "implications": "Comienza la habilitación sanitaria para la puesta en marcha; la entrega no equivale a apertura clínica ni disponibilidad inmediata de camas.",
+    "medication": "",
+    "topics": [
+      "infraestructura sanitaria",
+      "hospitales",
+      "MOP"
+    ],
+    "status": "Verificado",
+    "source_type": "Fuente oficial",
+    "url": "https://www.mop.gob.cl/mop-entrega-al-minsal-el-nuevo-hospital-del-salvador-y-el-instituto-nacional-de-geriatria/"
+  },
+  {
     "authority": "Cenabast",
     "captured_at": "2026-12-15T05:38:53-03:00",
     "category": "acceso",
