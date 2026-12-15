@@ -22,6 +22,27 @@
     ]
   },
   {
+    "authority": "Clínicas de Chile",
+    "captured_at": "2026-12-12T01:11:11-03:00",
+    "category": "actualidad",
+    "date": "2026-12-11",
+    "id": "actor-clinicas-5fe493bf78684eec62",
+    "medication": "",
+    "published": "2026-12-11",
+    "source_id": "actor-clinicas",
+    "source_type": "Comunicado institucional",
+    "status": "Verificado",
+    "summary": "El gremio informó el 11 de diciembre que su presidente participó en la sesión plenaria del Consejo Nacional de Salud del día anterior. La instancia asesora al Minsal sobre atención primaria, estrategia sanitaria, listas de espera e infraestructura.",
+    "title": "Clínicas de Chile participa en la última reunión plenaria de 2026 del Consejo Nacional de Salud",
+    "url": "https://www.clinicasdechile.cl/noticias/clinicas-de-chile-participa-en-la-ultima-reunion-plenaria-de-2026-del-consejo-nacional-de-salud",
+    "implications": "Es una señal de participación de prestadores privados en la agenda de listas de espera. No acredita la adopción de una medida regulatoria ni de un acuerdo vinculante.",
+    "topics": [
+      "Consejo Nacional de Salud",
+      "Listas de espera",
+      "Prestadores privados"
+    ]
+  },
+  {
     "date": "2026-12-09",
     "published": "2026-12-09",
     "status": "Verificado",
