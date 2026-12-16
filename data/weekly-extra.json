@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T02:03:20-03:00",
+  "checked_at": "2026-12-16T17:16:40-03:00",
   "diario": [
     {
       "id": "77b35e60cee4e2789f563b",
@@ -7,6 +7,18 @@
       "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/14/44623/01/2914002.pdf",
       "published": "2026-12-14",
       "date": "2026-12-14",
+      "authority": "Diario Oficial",
+      "source_type": "Diario Oficial",
+      "category": "legislacion",
+      "status": "Pendiente de revisión",
+      "summary": ""
+    },
+    {
+      "id": "99f57749522406df80b538",
+      "title": "Resolución exenta número E 5.978, de 2026.- Modifica folletos de información al profesional y al paciente, en la forma que se indica, para los productos farmacéuticos que contienen oxaliplatino en su composición",
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/16/44625/01/2914793.pdf",
+      "published": "2026-12-16",
+      "date": "2026-12-16",
       "authority": "Diario Oficial",
       "source_type": "Diario Oficial",
       "category": "legislacion",
@@ -31,7 +43,7 @@
         "2026-12-10"
       ],
       "errors": [],
-      "items_seen": 1
+      "items_seen": 2
     },
     {
       "id": "Senado de Chile",
@@ -69,9 +81,9 @@
       "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarVotacionesXAnno?prmAnno=2026",
       "status": "ok",
       "items_seen": 0,
-      "annual_records": 1949,
-      "latest_date": "2026-12-15",
-      "week_records": 47,
+      "annual_records": 1968,
+      "latest_date": "2026-12-16",
+      "week_records": 66,
       "budget_context_records": 0,
       "errors": []
     }

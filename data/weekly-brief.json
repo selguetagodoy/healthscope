@@ -1,9 +1,9 @@
 {
   "window_start": "2026-12-10",
   "window_end": "2026-12-16",
-  "generated_at": "2026-12-16T02:03:20-03:00",
-  "last_monitor_at": "2026-12-16T05:01:38Z",
-  "extra_checked_at": "2026-12-16T02:03:20-03:00",
+  "generated_at": "2026-12-16T17:16:40-03:00",
+  "last_monitor_at": "2026-12-16T20:16:14Z",
+  "extra_checked_at": "2026-12-16T17:16:40-03:00",
   "legislative_tracker": {
     "updated": "2026-12-15",
     "projects": [
@@ -166,7 +166,7 @@
       "status": "Verificado",
       "summary": "El MOP informó la entrega al Ministerio de Salud del nuevo Hospital del Salvador y del Instituto Nacional de Geriatría. El hito corresponde a infraestructura sanitaria.",
       "implications": "Comienza la habilitación sanitaria para la puesta en marcha; la entrega no equivale a apertura clínica ni disponibilidad inmediata de camas.",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "cenabast-noticias-b56bdb4fb365cec40c",
@@ -219,6 +219,22 @@
       "new_since_previous": false
     },
     {
+      "id": "99f57749522406df80b538",
+      "published": "2026-12-16",
+      "title": "Resolución exenta número E 5.978, de 2026.- Modifica folletos de información al profesional y al paciente, en la forma que se indica, para los productos farmacéuticos que contienen oxaliplatino en su composición",
+      "authority": "Diario Oficial",
+      "source_type": "Diario Oficial",
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/16/44625/01/2914793.pdf",
+      "topic": "Regulación y Congreso",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 2,
+      "status": "Pendiente de revisión",
+      "summary": "",
+      "implications": "",
+      "new_since_previous": true
+    },
+    {
       "id": "77b35e60cee4e2789f563b",
       "published": "2026-12-14",
       "title": "Resolución exenta número E 5.779, de 2026.- Modifica folletos de información al profesional y al paciente, en la forma que se indica, para los productos farmacéuticos que contienen agonistas del receptor del péptido similar al glucagón tipo 1 (AR-GLP-1) en su composición",
@@ -248,7 +264,7 @@
       "status": "Pendiente de revisión",
       "summary": "",
       "implications": "",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "media-portal-red-salud-754ff771b0a6e7a07f",
@@ -345,9 +361,11 @@
     {
       "name": "DIPRECE",
       "url": "https://diprece.minsal.cl/feed/",
-      "status": "ok",
-      "items_seen": 2,
-      "errors": []
+      "status": "error",
+      "items_seen": 0,
+      "errors": [
+        "HTTP Error 404: Not Found"
+      ]
     },
     {
       "name": "ChileCompra",
@@ -383,14 +401,14 @@
       "name": "Cooperativa",
       "url": "https://www.cooperativa.cl/noticias/site/tax/port/all/rss____1.xml",
       "status": "ok",
-      "items_seen": 5,
+      "items_seen": 2,
       "errors": []
     },
     {
       "name": "Diario El Día",
       "url": "https://www.diarioeldia.cl/rss/salud/",
       "status": "ok",
-      "items_seen": 5,
+      "items_seen": 4,
       "errors": []
     },
     {
@@ -404,7 +422,7 @@
       "name": "Colegio Médico de Chile",
       "url": "https://www.colegiomedico.cl/feed/",
       "status": "ok",
-      "items_seen": 3,
+      "items_seen": 2,
       "errors": []
     },
     {
@@ -459,7 +477,7 @@
         "2026-12-10"
       ],
       "errors": [],
-      "items_seen": 1
+      "items_seen": 2
     },
     {
       "id": "Senado de Chile",
@@ -497,9 +515,9 @@
       "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarVotacionesXAnno?prmAnno=2026",
       "status": "ok",
       "items_seen": 0,
-      "annual_records": 1949,
-      "latest_date": "2026-12-15",
-      "week_records": 47,
+      "annual_records": 1968,
+      "latest_date": "2026-12-16",
+      "week_records": 66,
       "budget_context_records": 0,
       "errors": []
     }
@@ -509,6 +527,7 @@
     "cenabast-noticias-b56bdb4fb365cec40c",
     "actor-clinicas-5fe493bf78684eec62",
     "media-portal-red-salud-a9373ba77b40479b6c",
+    "99f57749522406df80b538",
     "77b35e60cee4e2789f563b",
     "media-portal-red-salud-9bc4537b8030162254",
     "media-portal-red-salud-754ff771b0a6e7a07f"
