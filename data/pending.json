@@ -61,6 +61,21 @@
   },
   {
     "authority": "Portal Red Salud",
+    "captured_at": "2026-12-16T22:25:59-03:00",
+    "category": "prensa",
+    "date": "2026-12-16",
+    "id": "media-portal-red-salud-9079c0038bb5195c3a",
+    "medication": "",
+    "published": "2026-12-16",
+    "source_id": "media-portal-red-salud",
+    "source_type": "Prensa",
+    "status": "Pendiente de revisión",
+    "summary": "",
+    "title": "Senado estudia prohibir la venta de bebidas energéticas a menores de edad",
+    "url": "https://portalredsalud.cl/2026/12/16/bebidas-energeticas-a-menores-senado-prohibicion"
+  },
+  {
+    "authority": "Portal Red Salud",
     "captured_at": "2026-12-16T17:16:14-03:00",
     "category": "prensa",
     "date": "2026-12-16",

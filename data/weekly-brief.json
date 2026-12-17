@@ -1,9 +1,9 @@
 {
   "window_start": "2026-12-10",
   "window_end": "2026-12-16",
-  "generated_at": "2026-12-16T17:16:40-03:00",
-  "last_monitor_at": "2026-12-16T20:16:14Z",
-  "extra_checked_at": "2026-12-16T17:16:40-03:00",
+  "generated_at": "2026-12-16T22:26:30-03:00",
+  "last_monitor_at": "2026-12-17T01:25:59Z",
+  "extra_checked_at": "2026-12-16T22:26:30-03:00",
   "legislative_tracker": {
     "updated": "2026-12-15",
     "projects": [
@@ -153,6 +153,22 @@
   "schedule": "Cada 3 horas en jornada hábil; fin de semana, corte diario. Horario aproximado según UTC y estación.",
   "verified": [
     {
+      "id": "senado-salud-ricarte-soto-votacion-general-20261215",
+      "published": "2026-12-15",
+      "title": "Comisión de Salud aprueba en general la reforma de la Ley Ricarte Soto por 4–0",
+      "authority": "Senado · Comisión de Salud",
+      "source_type": "Fuente oficial",
+      "url": "https://www.senado.cl/comunicaciones/noticias/aprueban-en-general-norma-que-optimiza-el-fondo-de-la-ley-ricarte-soto",
+      "topic": "Regulación y Congreso",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 15,
+      "status": "Verificado",
+      "summary": "La Comisión de Salud aprobó la idea de legislar sobre los boletines refundidos 15.047-11 y 17.567-11 por cuatro votos a favor, sin votos en contra ni abstenciones. La iniciativa pasó a la Sala del Senado para su discusión y votación en general.",
+      "implications": "La comisión no votó indicaciones ni modificó la cobertura de Trikafta. Si la Sala aprueba la idea de legislar, seguirá la discusión en particular.",
+      "new_since_previous": true
+    },
+    {
       "id": "mop-hospital-salvador-geriatria-2026-12-15",
       "published": "2026-12-15",
       "title": "MOP entrega al Minsal el nuevo Hospital del Salvador y el Instituto Nacional de Geriatría",
@@ -232,7 +248,7 @@
       "status": "Pendiente de revisión",
       "summary": "",
       "implications": "",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "77b35e60cee4e2789f563b",
@@ -361,11 +377,9 @@
     {
       "name": "DIPRECE",
       "url": "https://diprece.minsal.cl/feed/",
-      "status": "error",
-      "items_seen": 0,
-      "errors": [
-        "HTTP Error 404: Not Found"
-      ]
+      "status": "ok",
+      "items_seen": 2,
+      "errors": []
     },
     {
       "name": "ChileCompra",
@@ -401,14 +415,14 @@
       "name": "Cooperativa",
       "url": "https://www.cooperativa.cl/noticias/site/tax/port/all/rss____1.xml",
       "status": "ok",
-      "items_seen": 2,
+      "items_seen": 0,
       "errors": []
     },
     {
       "name": "Diario El Día",
       "url": "https://www.diarioeldia.cl/rss/salud/",
       "status": "ok",
-      "items_seen": 4,
+      "items_seen": 2,
       "errors": []
     },
     {
@@ -523,6 +537,7 @@
     }
   ],
   "all_ids": [
+    "senado-salud-ricarte-soto-votacion-general-20261215",
     "mop-hospital-salvador-geriatria-2026-12-15",
     "cenabast-noticias-b56bdb4fb365cec40c",
     "actor-clinicas-5fe493bf78684eec62",
