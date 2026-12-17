@@ -4,6 +4,29 @@
     "published": "2026-12-17",
     "category": "legislacion",
     "medication": "",
+    "status": "Agendado",
+    "source_type": "Agenda oficial del Senado",
+    "id": "senado-compensacion-panales-medicamentos-citacion-20261222",
+    "authority": "Senado · Comisión de Familia, Infancia y Adolescencia",
+    "title": "Senado cita para el 22 de diciembre el estudio de indicaciones sobre compensación por compra de pañales y medicamentos",
+    "summary": "La Comisión de Familia, Infancia y Adolescencia fue citada para el martes 22 de diciembre, de 11:15 a 12:30 (hora de Chile), para iniciar el estudio de las indicaciones del boletín 18.255-31, en segundo trámite constitucional y con suma urgencia.",
+    "implications": "Es una citación, no una votación ni una nueva cobertura. El texto propone una compensación posterior a la compra; no es una exención de IVA ni permite confirmar medicamentos específicos beneficiados.",
+    "topics": [
+      "Medicamentos",
+      "Acceso",
+      "IVA",
+      "Legislación"
+    ],
+    "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=2",
+    "additional_sources": [
+      "https://www.senado.cl/comunicaciones/noticias/responsabilidad-penal-adolescente-seguridad-y-compensacion-de-panales"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "published": "2026-12-17",
+    "category": "legislacion",
+    "medication": "",
     "status": "Verificado",
     "source_type": "Diario Oficial",
     "id": "do-isp-farmacovigilancia-e5889-20261217",
