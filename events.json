@@ -1,5 +1,45 @@
 [
   {
+    "date": "2026-12-17",
+    "published": "2026-12-17",
+    "category": "legislacion",
+    "medication": "",
+    "status": "Verificado",
+    "source_type": "Diario Oficial",
+    "id": "do-isp-farmacovigilancia-e5889-20261217",
+    "authority": "Instituto de Salud Pública",
+    "title": "ISP actualiza los plazos y el canal de notificación de reacciones adversas a medicamentos",
+    "summary": "La Resolución Exenta E 5.889 establece para titulares de registros o autorizaciones sanitarias la notificación vía SVI de las sospechas ocurridas en Chile: 15 días corridos desde que el titular conoce el caso si es serio, inesperado o involucra un medicamento introducido hace menos de cinco años; 30 días corridos en los demás casos.",
+    "implications": "El informe mensual TRS debe remitirse por SVI en los primeros cinco días hábiles del mes siguiente, incluso con cero casos. Rige una vez cumplidos 30 días corridos desde su publicación. No cambia la cobertura ni la indicación de tratamientos.",
+    "topics": [
+      "Farmacovigilancia",
+      "ISP",
+      "Diario Oficial"
+    ],
+    "cve": "2917120",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/17/44626/01/2917120.pdf"
+  },
+  {
+    "date": "2026-12-17",
+    "published": "2026-12-17",
+    "category": "legislacion",
+    "medication": "",
+    "status": "Verificado",
+    "source_type": "Diario Oficial",
+    "id": "do-minsal-equivalencia-terapeutica-77-20261217",
+    "authority": "Ministerio de Salud · Subsecretaría de Salud Pública",
+    "title": "Minsal modifica la norma técnica de equivalencia terapéutica",
+    "summary": "El Decreto Exento N.º 77 incorpora la rifaximina al listado con plazo prorrogado hasta el 30 de septiembre de 2027 y añade siete registros sanitarios a la lista de productos de referencia de la Norma Técnica N.º 136.",
+    "implications": "El decreto rige desde su publicación. Actualiza requisitos y referentes regulatorios, no la cobertura GES ni de la Ley Ricarte Soto.",
+    "topics": [
+      "Equivalencia terapéutica",
+      "Medicamentos",
+      "Diario Oficial"
+    ],
+    "cve": "2914223",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/17/44626/01/2914223.pdf"
+  },
+  {
     "id": "senado-salud-ricarte-soto-votacion-general-20261215",
     "date": "2026-12-15",
     "published": "2026-12-15",
