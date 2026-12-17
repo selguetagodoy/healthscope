@@ -4,7 +4,7 @@
     "published": "2026-12-17",
     "category": "legislacion",
     "medication": "",
-    "status": "Agendado",
+    "status": "Verificado",
     "source_type": "Agenda oficial del Senado",
     "id": "senado-compensacion-panales-medicamentos-citacion-20261222",
     "authority": "Senado · Comisión de Familia, Infancia y Adolescencia",
@@ -17,8 +17,9 @@
       "IVA",
       "Legislación"
     ],
-    "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=2",
+    "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=18255-31",
     "additional_sources": [
+      "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=2",
       "https://www.senado.cl/comunicaciones/noticias/responsabilidad-penal-adolescente-seguridad-y-compensacion-de-panales"
     ]
   },
@@ -203,7 +204,8 @@
       "Isapres",
       "Acceso diagnóstico"
     ],
-    "url": "https://www.superdesalud.gob.cl/app/uploads/2026/12/circular-if-n-543-2026.pdf"
+    "url": "https://www.superdesalud.gob.cl/app/uploads/2026/12/circular-if-n-543-2026.pdf",
+    "published": "2026-12-09"
   },
   {
     "medication": "",
