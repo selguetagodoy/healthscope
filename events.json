@@ -164,6 +164,25 @@
     "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/09/44619/01/2911367.pdf"
   },
   {
+    "date": "2026-12-09",
+    "category": "acceso",
+    "medication": "",
+    "status": "Verificado",
+    "source_type": "Circular",
+    "id": "superdesalud-if-543-pesquisa-neonatal-20261209",
+    "authority": "Superintendencia de Salud · Intendencia de Fondos y Seguros Previsionales de Salud",
+    "title": "Superintendencia instruye a las Isapres sobre cobertura de la pesquisa neonatal ampliada",
+    "summary": "La Circular IF N.º 543 instruye otorgar la cobertura correspondiente al código 03-02-099 del arancel Fonasa para recién nacidos menores de 28 días si el panel incluye las determinaciones de esa prestación. El nombre del examen o la presencia de pruebas adicionales no justifican por sí solos rechazar esa cobertura.",
+    "implications": "La Norma Técnica N.º 251 del Minsal incluye la fibrosis quística en la pesquisa neonatal ampliada. La circular no obliga a cubrir por separado todas las pruebas adicionales ni modifica GES, Ricarte Soto o la cobertura de Trikafta. Prevé entrada en vigor dentro de 30 días desde la notificación; no se confirmó la fecha de notificación.",
+    "topics": [
+      "Pesquisa neonatal",
+      "Fibrosis quística",
+      "Isapres",
+      "Acceso diagnóstico"
+    ],
+    "url": "https://www.superdesalud.gob.cl/app/uploads/2026/12/circular-if-n-543-2026.pdf"
+  },
+  {
     "medication": "",
     "id": "minsal-borrador-ram-2026-2030-20261204",
     "category": "actualidad",
