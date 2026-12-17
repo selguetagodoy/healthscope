@@ -1,9 +1,9 @@
 {
-  "window_start": "2026-12-10",
-  "window_end": "2026-12-16",
-  "generated_at": "2026-12-16T22:26:30-03:00",
-  "last_monitor_at": "2026-12-17T01:25:59Z",
-  "extra_checked_at": "2026-12-16T22:26:30-03:00",
+  "window_start": "2026-12-11",
+  "window_end": "2026-12-17",
+  "generated_at": "2026-12-17T18:13:22-03:00",
+  "last_monitor_at": "2026-12-17T21:12:20Z",
+  "extra_checked_at": "2026-12-17T18:13:22-03:00",
   "legislative_tracker": {
     "updated": "2026-12-15",
     "projects": [
@@ -153,6 +153,54 @@
   "schedule": "Cada 3 horas en jornada hábil; fin de semana, corte diario. Horario aproximado según UTC y estación.",
   "verified": [
     {
+      "id": "do-isp-farmacovigilancia-e5889-20261217",
+      "published": "2026-12-17",
+      "title": "ISP actualiza los plazos y el canal de notificación de reacciones adversas a medicamentos",
+      "authority": "Instituto de Salud Pública",
+      "source_type": "Diario Oficial",
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/17/44626/01/2917120.pdf",
+      "topic": "Regulación y Congreso",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 9,
+      "status": "Verificado",
+      "summary": "La Resolución Exenta E 5.889 establece para titulares de registros o autorizaciones sanitarias la notificación vía SVI de las sospechas ocurridas en Chile: 15 días corridos desde que el titular conoce el caso si es serio, inesperado o involucra un medicamento introducido hace menos de cinco años; 30 días corridos en los demás casos.",
+      "implications": "El informe mensual TRS debe remitirse por SVI en los primeros cinco días hábiles del mes siguiente, incluso con cero casos. Rige una vez cumplidos 30 días corridos desde su publicación. No cambia la cobertura ni la indicación de tratamientos.",
+      "new_since_previous": true
+    },
+    {
+      "id": "senado-compensacion-panales-medicamentos-citacion-20261222",
+      "published": "2026-12-17",
+      "title": "Senado cita para el 22 de diciembre el estudio de indicaciones sobre compensación por compra de pañales y medicamentos",
+      "authority": "Senado · Comisión de Familia, Infancia y Adolescencia",
+      "source_type": "Agenda oficial del Senado",
+      "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=18255-31",
+      "topic": "Regulación y Congreso",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 5,
+      "status": "Verificado",
+      "summary": "La Comisión de Familia, Infancia y Adolescencia fue citada para el martes 22 de diciembre, de 11:15 a 12:30 (hora de Chile), para iniciar el estudio de las indicaciones del boletín 18.255-31, en segundo trámite constitucional y con suma urgencia.",
+      "implications": "Es una citación, no una votación ni una nueva cobertura. El texto propone una compensación posterior a la compra; no es una exención de IVA ni permite confirmar medicamentos específicos beneficiados.",
+      "new_since_previous": true
+    },
+    {
+      "id": "do-minsal-equivalencia-terapeutica-77-20261217",
+      "published": "2026-12-17",
+      "title": "Minsal modifica la norma técnica de equivalencia terapéutica",
+      "authority": "Ministerio de Salud · Subsecretaría de Salud Pública",
+      "source_type": "Diario Oficial",
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/17/44626/01/2914223.pdf",
+      "topic": "Regulación y Congreso",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 5,
+      "status": "Verificado",
+      "summary": "El Decreto Exento N.º 77 incorpora la rifaximina al listado con plazo prorrogado hasta el 30 de septiembre de 2027 y añade siete registros sanitarios a la lista de productos de referencia de la Norma Técnica N.º 136.",
+      "implications": "El decreto rige desde su publicación. Actualiza requisitos y referentes regulatorios, no la cobertura GES ni de la Ley Ricarte Soto.",
+      "new_since_previous": true
+    },
+    {
       "id": "senado-salud-ricarte-soto-votacion-general-20261215",
       "published": "2026-12-15",
       "title": "Comisión de Salud aprueba en general la reforma de la Ley Ricarte Soto por 4–0",
@@ -166,7 +214,7 @@
       "status": "Verificado",
       "summary": "La Comisión de Salud aprobó la idea de legislar sobre los boletines refundidos 15.047-11 y 17.567-11 por cuatro votos a favor, sin votos en contra ni abstenciones. La iniciativa pasó a la Sala del Senado para su discusión y votación en general.",
       "implications": "La comisión no votó indicaciones ni modificó la cobertura de Trikafta. Si la Sala aprueba la idea de legislar, seguirá la discusión en particular.",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "mop-hospital-salvador-geriatria-2026-12-15",
@@ -219,20 +267,20 @@
   ],
   "candidates": [
     {
-      "id": "media-portal-red-salud-a9373ba77b40479b6c",
-      "published": "2026-12-10",
-      "title": "Menos especialistas y más medicamentos: La IA emerge como aliada del sector farmacéutico",
-      "authority": "Portal Red Salud",
-      "source_type": "Prensa",
-      "url": "https://portalredsalud.cl/2026/12/10/menos-especialistas-y-mas-medicamentos-la-ia-emerge-como-aliada-del-sector-farmaceutico",
-      "topic": "Prensa especializada",
+      "id": "af73ef31d2938487428c19",
+      "published": "2026-12-17",
+      "title": "Resolución exenta número E 5.878, de 2026.- Instruye actualizar folletos de información al profesional y al paciente, en la forma que indica, para los productos farmacéuticos que contienen Metotrexato",
+      "authority": "Diario Oficial",
+      "source_type": "Diario Oficial",
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/17/44626/01/2917141.pdf",
+      "topic": "Regulación y Congreso",
       "vote_result": "",
       "vote_totals": "",
-      "score": 3,
+      "score": 2,
       "status": "Pendiente de revisión",
       "summary": "",
       "implications": "",
-      "new_since_previous": false
+      "new_since_previous": true
     },
     {
       "id": "99f57749522406df80b538",
@@ -415,14 +463,14 @@
       "name": "Cooperativa",
       "url": "https://www.cooperativa.cl/noticias/site/tax/port/all/rss____1.xml",
       "status": "ok",
-      "items_seen": 0,
+      "items_seen": 1,
       "errors": []
     },
     {
       "name": "Diario El Día",
       "url": "https://www.diarioeldia.cl/rss/salud/",
       "status": "ok",
-      "items_seen": 2,
+      "items_seen": 13,
       "errors": []
     },
     {
@@ -436,7 +484,7 @@
       "name": "Colegio Médico de Chile",
       "url": "https://www.colegiomedico.cl/feed/",
       "status": "ok",
-      "items_seen": 2,
+      "items_seen": 1,
       "errors": []
     },
     {
@@ -482,16 +530,16 @@
       "url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php",
       "status": "ok",
       "dates_checked": [
+        "2026-12-17",
         "2026-12-16",
         "2026-12-15",
         "2026-12-14",
         "2026-12-13",
         "2026-12-12",
-        "2026-12-11",
-        "2026-12-10"
+        "2026-12-11"
       ],
       "errors": [],
-      "items_seen": 2
+      "items_seen": 4
     },
     {
       "id": "Senado de Chile",
@@ -537,11 +585,14 @@
     }
   ],
   "all_ids": [
+    "do-isp-farmacovigilancia-e5889-20261217",
+    "senado-compensacion-panales-medicamentos-citacion-20261222",
+    "do-minsal-equivalencia-terapeutica-77-20261217",
     "senado-salud-ricarte-soto-votacion-general-20261215",
     "mop-hospital-salvador-geriatria-2026-12-15",
     "cenabast-noticias-b56bdb4fb365cec40c",
     "actor-clinicas-5fe493bf78684eec62",
-    "media-portal-red-salud-a9373ba77b40479b6c",
+    "af73ef31d2938487428c19",
     "99f57749522406df80b538",
     "77b35e60cee4e2789f563b",
     "media-portal-red-salud-9bc4537b8030162254",

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T22:26:30-03:00",
+  "checked_at": "2026-12-17T18:13:22-03:00",
   "diario": [
     {
       "id": "77b35e60cee4e2789f563b",
@@ -24,6 +24,30 @@
       "category": "legislacion",
       "status": "Pendiente de revisión",
       "summary": ""
+    },
+    {
+      "id": "c13d009bfa272757f2d52e",
+      "title": "Decreto exento número 77, de 2026.- Modifica decretos N° 48 de 2025 y N° 500 de 2012 que, respectivamente, modifican y aprueban la norma técnica N° 136 que determina los principios activos contenidos en los productos farmacéuticos que deben demostrar su equivalencia terapéutica y lista de productos farmacéuticos que sirven de referencia de los mismos",
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/17/44626/01/2914223.pdf",
+      "published": "2026-12-17",
+      "date": "2026-12-17",
+      "authority": "Diario Oficial",
+      "source_type": "Diario Oficial",
+      "category": "legislacion",
+      "status": "Pendiente de revisión",
+      "summary": ""
+    },
+    {
+      "id": "af73ef31d2938487428c19",
+      "title": "Resolución exenta número E 5.878, de 2026.- Instruye actualizar folletos de información al profesional y al paciente, en la forma que indica, para los productos farmacéuticos que contienen Metotrexato",
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/17/44626/01/2917141.pdf",
+      "published": "2026-12-17",
+      "date": "2026-12-17",
+      "authority": "Diario Oficial",
+      "source_type": "Diario Oficial",
+      "category": "legislacion",
+      "status": "Pendiente de revisión",
+      "summary": ""
     }
   ],
   "legislative": [],
@@ -34,16 +58,16 @@
       "url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php",
       "status": "ok",
       "dates_checked": [
+        "2026-12-17",
         "2026-12-16",
         "2026-12-15",
         "2026-12-14",
         "2026-12-13",
         "2026-12-12",
-        "2026-12-11",
-        "2026-12-10"
+        "2026-12-11"
       ],
       "errors": [],
-      "items_seen": 2
+      "items_seen": 4
     },
     {
       "id": "Senado de Chile",
