@@ -1,9 +1,9 @@
 {
   "window_start": "2026-12-11",
   "window_end": "2026-12-17",
-  "generated_at": "2026-12-17T18:13:22-03:00",
-  "last_monitor_at": "2026-12-17T21:12:20Z",
-  "extra_checked_at": "2026-12-17T18:13:22-03:00",
+  "generated_at": "2026-12-17T23:18:12-03:00",
+  "last_monitor_at": "2026-12-18T02:17:16Z",
+  "extra_checked_at": "2026-12-17T23:18:12-03:00",
   "legislative_tracker": {
     "updated": "2026-12-15",
     "projects": [
@@ -166,7 +166,7 @@
       "status": "Verificado",
       "summary": "La Resolución Exenta E 5.889 establece para titulares de registros o autorizaciones sanitarias la notificación vía SVI de las sospechas ocurridas en Chile: 15 días corridos desde que el titular conoce el caso si es serio, inesperado o involucra un medicamento introducido hace menos de cinco años; 30 días corridos en los demás casos.",
       "implications": "El informe mensual TRS debe remitirse por SVI en los primeros cinco días hábiles del mes siguiente, incluso con cero casos. Rige una vez cumplidos 30 días corridos desde su publicación. No cambia la cobertura ni la indicación de tratamientos.",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "senado-compensacion-panales-medicamentos-citacion-20261222",
@@ -182,7 +182,7 @@
       "status": "Verificado",
       "summary": "La Comisión de Familia, Infancia y Adolescencia fue citada para el martes 22 de diciembre, de 11:15 a 12:30 (hora de Chile), para iniciar el estudio de las indicaciones del boletín 18.255-31, en segundo trámite constitucional y con suma urgencia.",
       "implications": "Es una citación, no una votación ni una nueva cobertura. El texto propone una compensación posterior a la compra; no es una exención de IVA ni permite confirmar medicamentos específicos beneficiados.",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "do-minsal-equivalencia-terapeutica-77-20261217",
@@ -198,7 +198,7 @@
       "status": "Verificado",
       "summary": "El Decreto Exento N.º 77 incorpora la rifaximina al listado con plazo prorrogado hasta el 30 de septiembre de 2027 y añade siete registros sanitarios a la lista de productos de referencia de la Norma Técnica N.º 136.",
       "implications": "El decreto rige desde su publicación. Actualiza requisitos y referentes regulatorios, no la cobertura GES ni de la Ley Ricarte Soto.",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "senado-salud-ricarte-soto-votacion-general-20261215",
@@ -280,7 +280,7 @@
       "status": "Pendiente de revisión",
       "summary": "",
       "implications": "",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "99f57749522406df80b538",
@@ -463,14 +463,14 @@
       "name": "Cooperativa",
       "url": "https://www.cooperativa.cl/noticias/site/tax/port/all/rss____1.xml",
       "status": "ok",
-      "items_seen": 1,
+      "items_seen": 0,
       "errors": []
     },
     {
       "name": "Diario El Día",
       "url": "https://www.diarioeldia.cl/rss/salud/",
       "status": "ok",
-      "items_seen": 13,
+      "items_seen": 14,
       "errors": []
     },
     {

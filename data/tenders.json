@@ -1,21 +1,9 @@
 {
-  "checked_at": "2026-12-17T18:13:57-03:00",
+  "checked_at": "2026-12-17T23:18:52-03:00",
   "source": "Gestor Público · índice de datos de ChileCompra",
   "scope": "Procesos abiertos de Cenabast y del rubro salud e insumos médicos indexados por Gestor Público; no equivale a todas las licitaciones nacionales ni acredita adjudicaciones.",
   "errors": [],
   "rows": [
-    {
-      "code": "1233600-69-LE26",
-      "name": "Adq. equip. medico y de monitoreo presion arterial",
-      "buyer": "Corp Municipal de Renca",
-      "amount": null,
-      "close": "2026-12-17",
-      "close_text": "jue 17 dic · 19:00",
-      "category": "Suministros de intubación · Unidades de presión sanguínea y productos relacionados",
-      "url": "https://www.mercadopublico.cl/fichaLicitacion.html?idLicitacion=1233600-69-LE26",
-      "source": "https://www.gestorpublico.cl/licitaciones-de/salud-e-insumos-medicos",
-      "snapshot": "2026-12-17"
-    },
     {
       "code": "1057049-458-LP26",
       "name": "Csp - suministro de rnm varias con sedación",
