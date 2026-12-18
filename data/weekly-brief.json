@@ -1,9 +1,9 @@
 {
   "window_start": "2026-12-12",
   "window_end": "2026-12-18",
-  "generated_at": "2026-12-18T13:47:23-03:00",
-  "last_monitor_at": "2026-12-18T16:46:08Z",
-  "extra_checked_at": "2026-12-18T13:47:23-03:00",
+  "generated_at": "2026-12-18T18:08:59-03:00",
+  "last_monitor_at": "2026-12-18T21:08:31Z",
+  "extra_checked_at": "2026-12-18T18:08:59-03:00",
   "legislative_tracker": {
     "updated": "2026-12-15",
     "projects": [
@@ -166,7 +166,7 @@
       "status": "Verificado",
       "summary": "El Decreto Exento N.º 75 aprueba la Norma Técnica General N.º 267. Reordena en 24 títulos las reglas de funcionamiento para prestadores inscritos, incluida la emisión de bonos, los programas de atención, el cobro y los registros de respaldo.",
       "implications": "Rige desde el primer día hábil posterior a su publicación. Desde entonces queda sin efecto la Resolución Exenta N.º 277 de 2011. Es una norma sobre la aplicación del arancel de Libre Elección; no es una actualización del decreto GES ni una decisión de cobertura de la Ley Ricarte Soto.",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "do-isp-farmacovigilancia-e5889-20261217",
@@ -328,7 +328,7 @@
       "status": "Pendiente de revisión",
       "summary": "",
       "implications": "",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "actor-colmed-b222cf67d941608933",
@@ -344,7 +344,7 @@
       "status": "Pendiente de revisión",
       "summary": "",
       "implications": "",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "media-portal-red-salud-9bc4537b8030162254",
@@ -464,9 +464,11 @@
     {
       "name": "ChileCompra",
       "url": "https://www.chilecompra.cl/category/noticias/noticias/feed/",
-      "status": "ok",
+      "status": "error",
       "items_seen": 0,
-      "errors": []
+      "errors": [
+        "HTTP Error 403: Forbidden"
+      ]
     },
     {
       "name": "Superintendencia de Salud · Noticias",
@@ -500,7 +502,7 @@
       "name": "Diario El Día",
       "url": "https://www.diarioeldia.cl/rss/salud/",
       "status": "ok",
-      "items_seen": 14,
+      "items_seen": 15,
       "errors": []
     },
     {
@@ -520,11 +522,9 @@
     {
       "name": "FENPOF Chile",
       "url": "https://fenpof.cl/feed/",
-      "status": "error",
+      "status": "ok",
       "items_seen": 0,
-      "errors": [
-        "HTTP Error 415: Unsupported Media Type"
-      ]
+      "errors": []
     },
     {
       "name": "ISP · Publicaciones oficiales",
@@ -554,11 +554,9 @@
     {
       "name": "Colegio de Enfermeras de Chile",
       "url": "https://colegiodeenfermeras.cl/feed/",
-      "status": "error",
+      "status": "ok",
       "items_seen": 0,
-      "errors": [
-        "HTTP Error 415: Unsupported Media Type"
-      ]
+      "errors": []
     },
     {
       "id": "diario-oficial-ediciones",

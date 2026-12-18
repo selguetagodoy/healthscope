@@ -16,6 +16,21 @@
   },
   {
     "authority": "Portal Red Salud",
+    "captured_at": "2026-12-18T18:08:31-03:00",
+    "category": "prensa",
+    "date": "2026-12-18",
+    "id": "media-portal-red-salud-b2d7c56ee0d16964db",
+    "medication": "",
+    "published": "2026-12-18",
+    "source_id": "media-portal-red-salud",
+    "source_type": "Prensa",
+    "status": "Pendiente de revisión",
+    "summary": "",
+    "title": "Cómo recuperar el cuerpo después de un viaje prolongado en avión",
+    "url": "https://portalredsalud.cl/2026/12/18/como-recuperar-el-cuerpo-despues-de-un-viaje-prolongado-en-avion"
+  },
+  {
+    "authority": "Portal Red Salud",
     "captured_at": "2026-12-18T13:46:08-03:00",
     "category": "prensa",
     "date": "2026-12-18",
@@ -58,6 +73,21 @@
     "summary": "",
     "title": "Del papel a la trazabilidad total: el impacto de un HIS integrado en la rentabilidad clínica",
     "url": "https://portalprensasalud.cl/2026/12/18/his-integrado-rentabilidad-clinica"
+  },
+  {
+    "authority": "Diario El Día",
+    "captured_at": "2026-12-18T18:08:31-03:00",
+    "category": "prensa",
+    "date": "2026-12-18",
+    "id": "media-diarioeldia-a9ed9e57d9f9066bec",
+    "medication": "",
+    "published": "2026-12-18",
+    "source_id": "media-diarioeldia",
+    "source_type": "Prensa",
+    "status": "Pendiente de revisión",
+    "summary": "",
+    "title": "Alerta por fragata portuguesa: prohíben el baño en playa La Herradura y levantan restricción en Totoralillo",
+    "url": "https://www.diarioeldia.cl/articulo/alerta-por-fragata-portuguesa-prohiben-el-bano-en-playa-la-herradura-y-levantan-restriccion-en-totor-ch-fc578765400c8e17"
   },
   {
     "authority": "Colegio Médico de Chile",
