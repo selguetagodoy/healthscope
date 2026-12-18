@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-18",
+    "published": "2026-12-18",
+    "category": "legislacion",
+    "medication": "",
+    "status": "Verificado",
+    "source_type": "Diario Oficial",
+    "id": "do-minsal-fonasa-mle-norma-267-20261218",
+    "authority": "Ministerio de Salud · Subsecretaría de Salud Pública",
+    "title": "Minsal aprueba nueva norma técnica para aplicar el arancel de Libre Elección de Fonasa",
+    "summary": "El Decreto Exento N.º 75 aprueba la Norma Técnica General N.º 267. Reordena en 24 títulos las reglas de funcionamiento para prestadores inscritos, incluida la emisión de bonos, los programas de atención, el cobro y los registros de respaldo.",
+    "implications": "Rige desde el primer día hábil posterior a su publicación. Desde entonces queda sin efecto la Resolución Exenta N.º 277 de 2011. Es una norma sobre la aplicación del arancel de Libre Elección; no es una actualización del decreto GES ni una decisión de cobertura de la Ley Ricarte Soto.",
+    "topics": [
+      "Fonasa",
+      "Modalidad de Libre Elección",
+      "Prestadores",
+      "Diario Oficial"
+    ],
+    "cve": "2914300",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/18/44627/01/2914300.pdf"
+  },
+  {
     "date": "2026-12-17",
     "published": "2026-12-17",
     "category": "legislacion",
