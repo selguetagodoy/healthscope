@@ -1,9 +1,9 @@
 {
-  "window_start": "2026-12-11",
-  "window_end": "2026-12-17",
-  "generated_at": "2026-12-17T23:18:12-03:00",
-  "last_monitor_at": "2026-12-18T02:17:16Z",
-  "extra_checked_at": "2026-12-17T23:18:12-03:00",
+  "window_start": "2026-12-12",
+  "window_end": "2026-12-18",
+  "generated_at": "2026-12-18T13:47:23-03:00",
+  "last_monitor_at": "2026-12-18T16:46:08Z",
+  "extra_checked_at": "2026-12-18T13:47:23-03:00",
   "legislative_tracker": {
     "updated": "2026-12-15",
     "projects": [
@@ -153,6 +153,22 @@
   "schedule": "Cada 3 horas en jornada hábil; fin de semana, corte diario. Horario aproximado según UTC y estación.",
   "verified": [
     {
+      "id": "do-minsal-fonasa-mle-norma-267-20261218",
+      "published": "2026-12-18",
+      "title": "Minsal aprueba nueva norma técnica para aplicar el arancel de Libre Elección de Fonasa",
+      "authority": "Ministerio de Salud · Subsecretaría de Salud Pública",
+      "source_type": "Diario Oficial",
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/18/44627/01/2914300.pdf",
+      "topic": "Regulación y Congreso",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 2,
+      "status": "Verificado",
+      "summary": "El Decreto Exento N.º 75 aprueba la Norma Técnica General N.º 267. Reordena en 24 títulos las reglas de funcionamiento para prestadores inscritos, incluida la emisión de bonos, los programas de atención, el cobro y los registros de respaldo.",
+      "implications": "Rige desde el primer día hábil posterior a su publicación. Desde entonces queda sin efecto la Resolución Exenta N.º 277 de 2011. Es una norma sobre la aplicación del arancel de Libre Elección; no es una actualización del decreto GES ni una decisión de cobertura de la Ley Ricarte Soto.",
+      "new_since_previous": true
+    },
+    {
       "id": "do-isp-farmacovigilancia-e5889-20261217",
       "published": "2026-12-17",
       "title": "ISP actualiza los plazos y el canal de notificación de reacciones adversas a medicamentos",
@@ -206,14 +222,14 @@
       "title": "Comisión de Salud aprueba en general la reforma de la Ley Ricarte Soto por 4–0",
       "authority": "Senado · Comisión de Salud",
       "source_type": "Fuente oficial",
-      "url": "https://www.senado.cl/comunicaciones/noticias/aprueban-en-general-norma-que-optimiza-el-fondo-de-la-ley-ricarte-soto",
+      "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=getDocto&mo=documentos&proyid=28446&tipo=2#page=65",
       "topic": "Regulación y Congreso",
       "vote_result": "",
       "vote_totals": "",
       "score": 15,
       "status": "Verificado",
       "summary": "La Comisión de Salud aprobó la idea de legislar sobre los boletines refundidos 15.047-11 y 17.567-11 por cuatro votos a favor, sin votos en contra ni abstenciones. La iniciativa pasó a la Sala del Senado para su discusión y votación en general.",
-      "implications": "La comisión no votó indicaciones ni modificó la cobertura de Trikafta. Si la Sala aprueba la idea de legislar, seguirá la discusión en particular.",
+      "implications": "La comisión no votó indicaciones ni modificó la cobertura de Trikafta. Si la Sala aprueba la idea de legislar, seguirá la discusión en particular. El informe del 16 de diciembre propone adecuar la normativa y traspasar tecnologías de la Ley Ricarte Soto al GES en seis meses desde la publicación de una eventual ley. No identifica tecnologías para el traspaso.",
       "new_since_previous": false
     },
     {
@@ -246,22 +262,6 @@
       "status": "Verificado",
       "summary": "Cenabast informó el 14 de diciembre la incorporación del Hospital Dr. Franco Ravera Zunino a la estrategia Remedios más cerca de ti, en alianza con Yapp. El piloto comienza en Rancagua y contempla inicialmente 85 pacientes con hiperplasia benigna de próstata, EPOC y asma.",
       "implications": "La iniciativa facilita la dispensación en farmacias cercanas al domicilio para los pacientes incluidos. No constituye una ampliación general de cobertura GES o Ley Ricarte Soto.",
-      "new_since_previous": false
-    },
-    {
-      "id": "actor-clinicas-5fe493bf78684eec62",
-      "published": "2026-12-11",
-      "title": "Clínicas de Chile participa en la última reunión plenaria de 2026 del Consejo Nacional de Salud",
-      "authority": "Clínicas de Chile",
-      "source_type": "Comunicado institucional",
-      "url": "https://www.clinicasdechile.cl/noticias/clinicas-de-chile-participa-en-la-ultima-reunion-plenaria-de-2026-del-consejo-nacional-de-salud",
-      "topic": "Actualidad sanitaria",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 0,
-      "status": "Verificado",
-      "summary": "El gremio informó el 11 de diciembre que su presidente participó en la sesión plenaria del Consejo Nacional de Salud del día anterior. La instancia asesora al Minsal sobre atención primaria, estrategia sanitaria, listas de espera e infraestructura.",
-      "implications": "Es una señal de participación de prestadores privados en la agenda de listas de espera. No acredita la adopción de una medida regulatoria ni de un acuerdo vinculante.",
       "new_since_previous": false
     }
   ],
@@ -313,6 +313,38 @@
       "summary": "",
       "implications": "",
       "new_since_previous": false
+    },
+    {
+      "id": "actor-colmed-6e7221370bb8ac57ac",
+      "published": "2026-12-18",
+      "title": "Nuevas normas técnicas para la aplicación del arancel de Fonasa en Modalidad de Libre Elección",
+      "authority": "Colegio Médico de Chile",
+      "source_type": "Comunicado institucional",
+      "url": "https://www.colegiomedico.cl/nuevas-normas-tecnicas-para-la-aplicacion-del-arancel-de-fonasa-en-modalidad-de-libre-eleccion",
+      "topic": "Stakeholders",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 0,
+      "status": "Pendiente de revisión",
+      "summary": "",
+      "implications": "",
+      "new_since_previous": true
+    },
+    {
+      "id": "actor-colmed-b222cf67d941608933",
+      "published": "2026-12-18",
+      "title": "Hospital Clínico Magallanes requiere médicos especialistas",
+      "authority": "Colegio Médico de Chile",
+      "source_type": "Comunicado institucional",
+      "url": "https://www.colegiomedico.cl/hospital-clinico-magallanes-requiere-medicos-especialistas",
+      "topic": "Stakeholders",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 0,
+      "status": "Pendiente de revisión",
+      "summary": "",
+      "implications": "",
+      "new_since_previous": true
     },
     {
       "id": "media-portal-red-salud-9bc4537b8030162254",
@@ -432,11 +464,9 @@
     {
       "name": "ChileCompra",
       "url": "https://www.chilecompra.cl/category/noticias/noticias/feed/",
-      "status": "error",
+      "status": "ok",
       "items_seen": 0,
-      "errors": [
-        "HTTP Error 403: Forbidden"
-      ]
+      "errors": []
     },
     {
       "name": "Superintendencia de Salud · Noticias",
@@ -484,15 +514,17 @@
       "name": "Colegio Médico de Chile",
       "url": "https://www.colegiomedico.cl/feed/",
       "status": "ok",
-      "items_seen": 1,
+      "items_seen": 3,
       "errors": []
     },
     {
       "name": "FENPOF Chile",
       "url": "https://fenpof.cl/feed/",
-      "status": "ok",
+      "status": "error",
       "items_seen": 0,
-      "errors": []
+      "errors": [
+        "HTTP Error 415: Unsupported Media Type"
+      ]
     },
     {
       "name": "ISP · Publicaciones oficiales",
@@ -513,16 +545,20 @@
     {
       "name": "Clínicas de Chile",
       "url": "https://www.clinicasdechile.cl/feed/",
-      "status": "ok",
-      "items_seen": 9,
-      "errors": []
+      "status": "error",
+      "items_seen": 0,
+      "errors": [
+        "HTTP Error 503: Service Unavailable"
+      ]
     },
     {
       "name": "Colegio de Enfermeras de Chile",
       "url": "https://colegiodeenfermeras.cl/feed/",
-      "status": "ok",
+      "status": "error",
       "items_seen": 0,
-      "errors": []
+      "errors": [
+        "HTTP Error 415: Unsupported Media Type"
+      ]
     },
     {
       "id": "diario-oficial-ediciones",
@@ -530,13 +566,13 @@
       "url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php",
       "status": "ok",
       "dates_checked": [
+        "2026-12-18",
         "2026-12-17",
         "2026-12-16",
         "2026-12-15",
         "2026-12-14",
         "2026-12-13",
-        "2026-12-12",
-        "2026-12-11"
+        "2026-12-12"
       ],
       "errors": [],
       "items_seen": 4
@@ -585,16 +621,18 @@
     }
   ],
   "all_ids": [
+    "do-minsal-fonasa-mle-norma-267-20261218",
     "do-isp-farmacovigilancia-e5889-20261217",
     "senado-compensacion-panales-medicamentos-citacion-20261222",
     "do-minsal-equivalencia-terapeutica-77-20261217",
     "senado-salud-ricarte-soto-votacion-general-20261215",
     "mop-hospital-salvador-geriatria-2026-12-15",
     "cenabast-noticias-b56bdb4fb365cec40c",
-    "actor-clinicas-5fe493bf78684eec62",
     "af73ef31d2938487428c19",
     "99f57749522406df80b538",
     "77b35e60cee4e2789f563b",
+    "actor-colmed-6e7221370bb8ac57ac",
+    "actor-colmed-b222cf67d941608933",
     "media-portal-red-salud-9bc4537b8030162254",
     "media-portal-red-salud-754ff771b0a6e7a07f"
   ]
