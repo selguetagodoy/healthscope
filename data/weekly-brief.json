@@ -1,9 +1,9 @@
 {
-  "window_start": "2026-12-12",
-  "window_end": "2026-12-18",
-  "generated_at": "2026-12-18T23:08:11-03:00",
-  "last_monitor_at": "2026-12-19T02:07:11Z",
-  "extra_checked_at": "2026-12-18T23:08:11-03:00",
+  "window_start": "2026-12-13",
+  "window_end": "2026-12-19",
+  "generated_at": "2026-12-19T16:10:12-03:00",
+  "last_monitor_at": "2026-12-19T19:09:16Z",
+  "extra_checked_at": "2026-12-19T16:10:12-03:00",
   "legislative_tracker": {
     "updated": "2026-12-15",
     "projects": [
@@ -361,22 +361,6 @@
       "summary": "",
       "implications": "",
       "new_since_previous": false
-    },
-    {
-      "id": "media-portal-red-salud-754ff771b0a6e7a07f",
-      "published": "2026-12-12",
-      "title": "Control de plagas en verano: los consejos del ISP para el uso de insecticidas",
-      "authority": "Portal Red Salud",
-      "source_type": "Prensa",
-      "url": "https://portalredsalud.cl/2026/12/12/control-de-plagas-en-verano-los-consejos-del-isp-para-el-uso-de-insecticidas",
-      "topic": "Prensa especializada",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 0,
-      "status": "Pendiente de revisión",
-      "summary": "",
-      "implications": "",
-      "new_since_previous": false
     }
   ],
   "undated_social": [
@@ -474,7 +458,7 @@
       "name": "Superintendencia de Salud · Noticias",
       "url": "https://www.superdesalud.gob.cl/noticias/",
       "status": "ok",
-      "items_seen": 5,
+      "items_seen": 4,
       "errors": []
     },
     {
@@ -495,7 +479,7 @@
       "name": "Cooperativa",
       "url": "https://www.cooperativa.cl/noticias/site/tax/port/all/rss____1.xml",
       "status": "ok",
-      "items_seen": 0,
+      "items_seen": 2,
       "errors": []
     },
     {
@@ -564,13 +548,13 @@
       "url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php",
       "status": "ok",
       "dates_checked": [
+        "2026-12-19",
         "2026-12-18",
         "2026-12-17",
         "2026-12-16",
         "2026-12-15",
         "2026-12-14",
-        "2026-12-13",
-        "2026-12-12"
+        "2026-12-13"
       ],
       "errors": [],
       "items_seen": 4
@@ -631,7 +615,6 @@
     "77b35e60cee4e2789f563b",
     "actor-colmed-6e7221370bb8ac57ac",
     "actor-colmed-b222cf67d941608933",
-    "media-portal-red-salud-9bc4537b8030162254",
-    "media-portal-red-salud-754ff771b0a6e7a07f"
+    "media-portal-red-salud-9bc4537b8030162254"
   ]
 }

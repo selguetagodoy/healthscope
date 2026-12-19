@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T23:08:11-03:00",
+  "checked_at": "2026-12-19T16:10:12-03:00",
   "diario": [
     {
       "id": "77b35e60cee4e2789f563b",
@@ -58,13 +58,13 @@
       "url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php",
       "status": "ok",
       "dates_checked": [
+        "2026-12-19",
         "2026-12-18",
         "2026-12-17",
         "2026-12-16",
         "2026-12-15",
         "2026-12-14",
-        "2026-12-13",
-        "2026-12-12"
+        "2026-12-13"
       ],
       "errors": [],
       "items_seen": 4
