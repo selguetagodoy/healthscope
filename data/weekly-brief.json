@@ -1,9 +1,9 @@
 {
   "window_start": "2026-12-12",
   "window_end": "2026-12-18",
-  "generated_at": "2026-12-18T18:08:59-03:00",
-  "last_monitor_at": "2026-12-18T21:08:31Z",
-  "extra_checked_at": "2026-12-18T18:08:59-03:00",
+  "generated_at": "2026-12-18T23:08:11-03:00",
+  "last_monitor_at": "2026-12-19T02:07:11Z",
+  "extra_checked_at": "2026-12-18T23:08:11-03:00",
   "legislative_tracker": {
     "updated": "2026-12-15",
     "projects": [
@@ -196,8 +196,8 @@
       "vote_totals": "",
       "score": 5,
       "status": "Verificado",
-      "summary": "La Comisión de Familia, Infancia y Adolescencia fue citada para el martes 22 de diciembre, de 11:15 a 12:30 (hora de Chile), para iniciar el estudio de las indicaciones del boletín 18.255-31, en segundo trámite constitucional y con suma urgencia.",
-      "implications": "Es una citación, no una votación ni una nueva cobertura. El texto propone una compensación posterior a la compra; no es una exención de IVA ni permite confirmar medicamentos específicos beneficiados.",
+      "summary": "La Comisión de Familia, Infancia y Adolescencia fue citada para el martes 22 de diciembre, de 11:15 a 12:30 (hora de Chile), para iniciar el estudio de las indicaciones del boletín 18.255-31, en segundo trámite constitucional y con suma urgencia. Según el Informe Financiero N.º 328 de Dipres (17 de diciembre), las indicaciones 808-374 proponen partir con reembolso y habilitar gradualmente un descuento voluntario en caja en comercios adheridos, una vez que operen los sistemas de verificación del IPS.",
+      "implications": "Es una citación, no una votación. Los comercios podrían consultar la elegibilidad, pero no almacenar ni reutilizar esa información. Dipres estima $120 millones de gasto fiscal adicional por las indicaciones, no por el programa completo. La propuesta no cambia el IVA, el GES ni la Ley Ricarte Soto, ni confirma medicamentos específicos.",
       "new_since_previous": false
     },
     {

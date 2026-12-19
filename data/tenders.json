@@ -1,45 +1,9 @@
 {
-  "checked_at": "2026-12-18T18:09:31-03:00",
+  "checked_at": "2026-12-18T23:08:45-03:00",
   "source": "Gestor Público · índice de datos de ChileCompra",
   "scope": "Procesos abiertos de Cenabast y del rubro salud e insumos médicos indexados por Gestor Público; no equivale a todas las licitaciones nacionales ni acredita adjudicaciones.",
   "errors": [],
   "rows": [
-    {
-      "code": "2065-28-LE26",
-      "name": "Servicio externo de esterilizacion",
-      "buyer": "Serv Salud Arauc Sur Hosp Dr Arturo Hillerns Larranaga de Pto Saavedra",
-      "amount": 14560400,
-      "close": "2026-12-18",
-      "close_text": "vie 18 dic · 19:59",
-      "category": "Soluciones de desinfectantes y esterilización en frío",
-      "url": "https://www.mercadopublico.cl/fichaLicitacion.html?idLicitacion=2065-28-LE26",
-      "source": "https://www.gestorpublico.cl/licitaciones-de/salud-e-insumos-medicos",
-      "snapshot": "2026-12-18"
-    },
-    {
-      "code": "355-41-LP26",
-      "name": "Mantencion planta de agua de hemodialisis del hhr.",
-      "buyer": "Direccion Servicio Salud Metropolitano o",
-      "amount": null,
-      "close": "2026-12-18",
-      "close_text": "vie 18 dic · 20:00",
-      "category": "Equipo de hemodiálisis extracorpórea y suministros",
-      "url": "https://www.mercadopublico.cl/fichaLicitacion.html?idLicitacion=355-41-LP26",
-      "source": "https://www.gestorpublico.cl/licitaciones-de/salud-e-insumos-medicos",
-      "snapshot": "2026-12-18"
-    },
-    {
-      "code": "4422-3-LE26",
-      "name": "Mantención Esterilizador Autoclave",
-      "buyer": "Direccion Prevision de Carabineros de Chile",
-      "amount": 36000000,
-      "close": "2026-12-18",
-      "close_text": "vie 18 dic · 20:00",
-      "category": "Equipos y accesorios de esterilizadores y autoclaves",
-      "url": "https://www.mercadopublico.cl/fichaLicitacion.html?idLicitacion=4422-3-LE26",
-      "source": "https://www.gestorpublico.cl/licitaciones-de/salud-e-insumos-medicos",
-      "snapshot": "2026-12-18"
-    },
     {
       "code": "1002584-15-LR26",
       "name": "Equipamiento para escuela fridolina barrientos",
