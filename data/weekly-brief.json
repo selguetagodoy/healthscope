@@ -1,9 +1,9 @@
 {
-  "window_start": "2026-12-13",
-  "window_end": "2026-12-19",
-  "generated_at": "2026-12-19T16:10:12-03:00",
-  "last_monitor_at": "2026-12-19T19:09:16Z",
-  "extra_checked_at": "2026-12-19T16:10:12-03:00",
+  "window_start": "2026-12-14",
+  "window_end": "2026-12-20",
+  "generated_at": "2026-12-20T16:24:37-03:00",
+  "last_monitor_at": "2026-12-20T19:23:38Z",
+  "extra_checked_at": "2026-12-20T16:24:37-03:00",
   "legislative_tracker": {
     "updated": "2026-12-15",
     "projects": [
@@ -315,6 +315,22 @@
       "new_since_previous": false
     },
     {
+      "id": "media-portal-red-salud-dab1d730a77b01e7f4",
+      "published": "2026-12-19",
+      "title": "Reportaje | Emprendedoras conectan a pacientes con químicos farmacéuticos para acompañar sus tratamientos",
+      "authority": "Portal Red Salud",
+      "source_type": "Prensa",
+      "url": "https://portalredsalud.cl/2026/12/19/reportaje-emprendedoras-conectan-a-pacientes-con-quimicos-farmaceuticos-para-acompanar-sus-tratamientos",
+      "topic": "Prensa especializada",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 0,
+      "status": "Pendiente de revisión",
+      "summary": "",
+      "implications": "",
+      "new_since_previous": true
+    },
+    {
       "id": "actor-colmed-6e7221370bb8ac57ac",
       "published": "2026-12-18",
       "title": "Nuevas normas técnicas para la aplicación del arancel de Fonasa en Modalidad de Libre Elección",
@@ -548,13 +564,13 @@
       "url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php",
       "status": "ok",
       "dates_checked": [
+        "2026-12-20",
         "2026-12-19",
         "2026-12-18",
         "2026-12-17",
         "2026-12-16",
         "2026-12-15",
-        "2026-12-14",
-        "2026-12-13"
+        "2026-12-14"
       ],
       "errors": [],
       "items_seen": 4
@@ -613,6 +629,7 @@
     "af73ef31d2938487428c19",
     "99f57749522406df80b538",
     "77b35e60cee4e2789f563b",
+    "media-portal-red-salud-dab1d730a77b01e7f4",
     "actor-colmed-6e7221370bb8ac57ac",
     "actor-colmed-b222cf67d941608933",
     "media-portal-red-salud-9bc4537b8030162254"
