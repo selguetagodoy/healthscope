@@ -1,9 +1,9 @@
 {
-  "window_start": "2026-12-14",
-  "window_end": "2026-12-20",
-  "generated_at": "2026-12-20T16:24:37-03:00",
-  "last_monitor_at": "2026-12-20T19:23:38Z",
-  "extra_checked_at": "2026-12-20T16:24:37-03:00",
+  "window_start": "2026-12-15",
+  "window_end": "2026-12-21",
+  "generated_at": "2026-12-21T17:14:30-03:00",
+  "last_monitor_at": "2026-12-21T20:13:39Z",
+  "extra_checked_at": "2026-12-21T17:14:30-03:00",
   "legislative_tracker": {
     "updated": "2026-12-15",
     "projects": [
@@ -247,22 +247,6 @@
       "summary": "El MOP informó la entrega al Ministerio de Salud del nuevo Hospital del Salvador y del Instituto Nacional de Geriatría. El hito corresponde a infraestructura sanitaria.",
       "implications": "Comienza la habilitación sanitaria para la puesta en marcha; la entrega no equivale a apertura clínica ni disponibilidad inmediata de camas.",
       "new_since_previous": false
-    },
-    {
-      "id": "cenabast-noticias-b56bdb4fb365cec40c",
-      "published": "2026-12-14",
-      "title": "Cenabast amplía piloto de retiro gratuito de medicamentos en O’Higgins",
-      "authority": "Cenabast",
-      "source_type": "Fuente oficial",
-      "url": "https://www.cenabast.cl/cenabast-impulsa-iniciativa-junto-al-hospital-dr-franco-ravera-zunino-y-yapp-para-el-retiro-gratuito-de-medicamentos-en-farmacias-de-la-region-de-ohiggins",
-      "topic": "Compras y abastecimiento",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 6,
-      "status": "Verificado",
-      "summary": "Cenabast informó el 14 de diciembre la incorporación del Hospital Dr. Franco Ravera Zunino a la estrategia Remedios más cerca de ti, en alianza con Yapp. El piloto comienza en Rancagua y contempla inicialmente 85 pacientes con hiperplasia benigna de próstata, EPOC y asma.",
-      "implications": "La iniciativa facilita la dispensación en farmacias cercanas al domicilio para los pacientes incluidos. No constituye una ampliación general de cobertura GES o Ley Ricarte Soto.",
-      "new_since_previous": false
     }
   ],
   "candidates": [
@@ -299,22 +283,6 @@
       "new_since_previous": false
     },
     {
-      "id": "77b35e60cee4e2789f563b",
-      "published": "2026-12-14",
-      "title": "Resolución exenta número E 5.779, de 2026.- Modifica folletos de información al profesional y al paciente, en la forma que se indica, para los productos farmacéuticos que contienen agonistas del receptor del péptido similar al glucagón tipo 1 (AR-GLP-1) en su composición",
-      "authority": "Diario Oficial",
-      "source_type": "Diario Oficial",
-      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/14/44623/01/2914002.pdf",
-      "topic": "Regulación y Congreso",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 2,
-      "status": "Pendiente de revisión",
-      "summary": "",
-      "implications": "",
-      "new_since_previous": false
-    },
-    {
       "id": "media-portal-red-salud-dab1d730a77b01e7f4",
       "published": "2026-12-19",
       "title": "Reportaje | Emprendedoras conectan a pacientes con químicos farmacéuticos para acompañar sus tratamientos",
@@ -328,7 +296,7 @@
       "status": "Pendiente de revisión",
       "summary": "",
       "implications": "",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "actor-colmed-6e7221370bb8ac57ac",
@@ -495,7 +463,7 @@
       "name": "Cooperativa",
       "url": "https://www.cooperativa.cl/noticias/site/tax/port/all/rss____1.xml",
       "status": "ok",
-      "items_seen": 2,
+      "items_seen": 0,
       "errors": []
     },
     {
@@ -516,7 +484,7 @@
       "name": "Colegio Médico de Chile",
       "url": "https://www.colegiomedico.cl/feed/",
       "status": "ok",
-      "items_seen": 3,
+      "items_seen": 4,
       "errors": []
     },
     {
@@ -564,16 +532,16 @@
       "url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php",
       "status": "ok",
       "dates_checked": [
+        "2026-12-21",
         "2026-12-20",
         "2026-12-19",
         "2026-12-18",
         "2026-12-17",
         "2026-12-16",
-        "2026-12-15",
-        "2026-12-14"
+        "2026-12-15"
       ],
       "errors": [],
-      "items_seen": 4
+      "items_seen": 3
     },
     {
       "id": "Senado de Chile",
@@ -613,7 +581,7 @@
       "items_seen": 0,
       "annual_records": 1968,
       "latest_date": "2026-12-16",
-      "week_records": 66,
+      "week_records": 37,
       "budget_context_records": 0,
       "errors": []
     }
@@ -625,10 +593,8 @@
     "do-minsal-equivalencia-terapeutica-77-20261217",
     "senado-salud-ricarte-soto-votacion-general-20261215",
     "mop-hospital-salvador-geriatria-2026-12-15",
-    "cenabast-noticias-b56bdb4fb365cec40c",
     "af73ef31d2938487428c19",
     "99f57749522406df80b538",
-    "77b35e60cee4e2789f563b",
     "media-portal-red-salud-dab1d730a77b01e7f4",
     "actor-colmed-6e7221370bb8ac57ac",
     "actor-colmed-b222cf67d941608933",

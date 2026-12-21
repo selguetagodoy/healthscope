@@ -1,18 +1,6 @@
 {
-  "checked_at": "2026-12-20T16:24:37-03:00",
+  "checked_at": "2026-12-21T17:14:30-03:00",
   "diario": [
-    {
-      "id": "77b35e60cee4e2789f563b",
-      "title": "Resolución exenta número E 5.779, de 2026.- Modifica folletos de información al profesional y al paciente, en la forma que se indica, para los productos farmacéuticos que contienen agonistas del receptor del péptido similar al glucagón tipo 1 (AR-GLP-1) en su composición",
-      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/14/44623/01/2914002.pdf",
-      "published": "2026-12-14",
-      "date": "2026-12-14",
-      "authority": "Diario Oficial",
-      "source_type": "Diario Oficial",
-      "category": "legislacion",
-      "status": "Pendiente de revisión",
-      "summary": ""
-    },
     {
       "id": "99f57749522406df80b538",
       "title": "Resolución exenta número E 5.978, de 2026.- Modifica folletos de información al profesional y al paciente, en la forma que se indica, para los productos farmacéuticos que contienen oxaliplatino en su composición",
@@ -58,16 +46,16 @@
       "url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php",
       "status": "ok",
       "dates_checked": [
+        "2026-12-21",
         "2026-12-20",
         "2026-12-19",
         "2026-12-18",
         "2026-12-17",
         "2026-12-16",
-        "2026-12-15",
-        "2026-12-14"
+        "2026-12-15"
       ],
       "errors": [],
-      "items_seen": 4
+      "items_seen": 3
     },
     {
       "id": "Senado de Chile",
@@ -107,7 +95,7 @@
       "items_seen": 0,
       "annual_records": 1968,
       "latest_date": "2026-12-16",
-      "week_records": 66,
+      "week_records": 37,
       "budget_context_records": 0,
       "errors": []
     }
