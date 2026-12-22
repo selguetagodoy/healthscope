@@ -1,5 +1,28 @@
 [
   {
+    "id": "minsal-mapocho-vigilancia-sanitaria-20261222",
+    "date": "2026-12-22",
+    "published": "2026-12-22",
+    "category": "legislacion",
+    "authority": "Ministerio de Salud",
+    "title": "Minsal informa nuevas medidas de vigilancia sanitaria por contaminación del Mapocho",
+    "summary": "La ministra de Salud informó ante la Comisión de Salud del Senado el refuerzo de la vigilancia del agua potable, el muestreo de hortalizas y la notificación de cuadros gastrointestinales, enfermedades transmitidas por alimentos y dermatitis. El Ministerio informa tres sumarios sanitarios asociados a la emergencia y la suspensión del riego de hortalizas a ras de suelo.",
+    "implications": "La autoridad distingue el agua potable de red de las aguas del río y canales. La reapertura de las bocatomas de riego depende de la calidad del agua; esta comunicación no contiene el decreto firmado de alerta sanitaria ni los resultados individuales del muestreo. No modifica cobertura GES ni de tratamientos.",
+    "url": "https://www.minsal.cl/ministra-chomali-reitera-que-el-agua-potable-de-la-rm-es-segura-para-el-consumo-al-igual-que-los-alimentos-pese-a-la-emergencia-ambiental-en-el-mapocho/",
+    "additional_sources": [
+      "https://tramitacion.senado.cl/appsenado/index.php?ac=ultimas_sesiones&mo=comisiones"
+    ],
+    "topics": [
+      "Alerta sanitaria",
+      "Salud ambiental",
+      "Mapocho",
+      "Vigilancia epidemiológica"
+    ],
+    "status": "Verificado",
+    "source_type": "Comunicado oficial Minsal",
+    "medication": ""
+  },
+  {
     "id": "senado-sesion-especial-mapocho-alerta-sanitaria-20261222",
     "date": "2026-12-22",
     "published": "2026-12-21",
@@ -1614,8 +1637,8 @@
     "category": "compras",
     "authority": "Cenabast",
     "title": "Cenabast publica licitación para el Programa Hemofilia por $11.164 millones",
-    "summary": "El proceso 621-1112-LR26 solicita factor VIII recombinante de 500 y 1.000 UI. El índice público basado en Mercado Público informa un monto estimado de $11.164.133.750 CLP y cierre de ofertas el 21 de diciembre de 2026.",
-    "implications": "Proceso licitatorio, no adjudicación ni cobertura nueva. Las bases y el estado actualizado se consultan en Mercado Público por el código 621-1112-LR26.",
+    "summary": "El proceso 621-1112-LR26 solicita factor VIII recombinante de 500 y 1.000 UI. El índice de procesos informa un monto estimado de $11.164.133.750 CLP. La ficha oficial de Mercado Público consultada el 22 de diciembre registra cierre actualizado para el 23 de diciembre de 2026 a las 16:00 y apertura prevista a las 16:01 (hora de Chile).",
+    "implications": "Proceso publicado, no adjudicación ni nueva cobertura. No se ha acreditado el motivo del cambio de plazo ni los oferentes; se conserva la fecha original de publicación del llamado.",
     "medication": "Factor VIII recombinante",
     "topics": [
       "Hemofilia",
@@ -1625,13 +1648,16 @@
       "Licitaciones"
     ],
     "status": "Verificado",
-    "source_type": "Índice de licitaciones con datos de Mercado Público",
-    "url": "https://calza.cl/licitacion/621-1112-LR26",
+    "source_type": "Mercado Público e índice de licitaciones",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=621-1112-LR26",
     "metric": {
       "value": "CLP 11.164.133.750",
       "unit": "monto estimado",
       "qualification": "Monto informado en índice de procesos"
-    }
+    },
+    "additional_sources": [
+      "https://calza.cl/licitacion/621-1112-LR26"
+    ]
   },
   {
     "id": "senado-despacho-presupuesto-2027-2026-11-19",
