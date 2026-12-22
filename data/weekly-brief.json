@@ -1,9 +1,9 @@
 {
-  "window_start": "2026-12-15",
-  "window_end": "2026-12-21",
-  "generated_at": "2026-12-21T23:10:38-03:00",
-  "last_monitor_at": "2026-12-22T02:09:46Z",
-  "extra_checked_at": "2026-12-21T23:10:38-03:00",
+  "window_start": "2026-12-16",
+  "window_end": "2026-12-22",
+  "generated_at": "2026-12-22T14:58:59-03:00",
+  "last_monitor_at": "2026-12-22T17:57:56Z",
+  "extra_checked_at": "2026-12-22T14:58:59-03:00",
   "legislative_tracker": {
     "updated": "2026-12-15",
     "projects": [
@@ -153,6 +153,22 @@
   "schedule": "Cada 3 horas en jornada hábil; fin de semana, corte diario. Horario aproximado según UTC y estación.",
   "verified": [
     {
+      "id": "senado-sesion-especial-mapocho-alerta-sanitaria-20261222",
+      "published": "2026-12-21",
+      "title": "Senado cita sesión especial para revisar la respuesta ambiental y sanitaria por el Mapocho",
+      "authority": "Senado · Sala",
+      "source_type": "Agenda oficial del Senado",
+      "url": "https://www.senado.cl/comunicaciones/noticias/senado-anuncia-sesion-especial-y-presenta-proyecto-de-acuerdo-ante-nuevos",
+      "topic": "Regulación y Congreso",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 2,
+      "status": "Verificado",
+      "summary": "La tabla oficial cita una sesión especial de 12:45 a 14:00 del 22 de diciembre, con invitación a las autoridades de Salud, Medio Ambiente, Agricultura, Minería, Obras Públicas y a las superintendencias competentes.",
+      "implications": "Es una citación de fiscalización, no una decisión sanitaria ni un resultado de análisis. El Minsal anunció el 19 de diciembre que reforzaría el muestreo de agua, suelos y alimentos en la Región Metropolitana.",
+      "new_since_previous": true
+    },
+    {
       "id": "do-minsal-fonasa-mle-norma-267-20261218",
       "published": "2026-12-18",
       "title": "Minsal aprueba nueva norma técnica para aplicar el arancel de Libre Elección de Fonasa",
@@ -215,38 +231,6 @@
       "summary": "El Decreto Exento N.º 77 incorpora la rifaximina al listado con plazo prorrogado hasta el 30 de septiembre de 2027 y añade siete registros sanitarios a la lista de productos de referencia de la Norma Técnica N.º 136.",
       "implications": "El decreto rige desde su publicación. Actualiza requisitos y referentes regulatorios, no la cobertura GES ni de la Ley Ricarte Soto.",
       "new_since_previous": false
-    },
-    {
-      "id": "senado-salud-ricarte-soto-votacion-general-20261215",
-      "published": "2026-12-15",
-      "title": "Comisión de Salud aprueba en general la reforma de la Ley Ricarte Soto por 4–0",
-      "authority": "Senado · Comisión de Salud",
-      "source_type": "Fuente oficial",
-      "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=getDocto&mo=documentos&proyid=28446&tipo=2#page=65",
-      "topic": "Regulación y Congreso",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 15,
-      "status": "Verificado",
-      "summary": "La Comisión de Salud aprobó la idea de legislar sobre los boletines refundidos 15.047-11 y 17.567-11 por cuatro votos a favor, sin votos en contra ni abstenciones. La iniciativa pasó a la Sala del Senado para su discusión y votación en general.",
-      "implications": "La comisión no votó indicaciones ni modificó la cobertura de Trikafta. Si la Sala aprueba la idea de legislar, seguirá la discusión en particular. El informe del 16 de diciembre propone adecuar la normativa y traspasar tecnologías de la Ley Ricarte Soto al GES en seis meses desde la publicación de una eventual ley. No identifica tecnologías para el traspaso.",
-      "new_since_previous": false
-    },
-    {
-      "id": "mop-hospital-salvador-geriatria-2026-12-15",
-      "published": "2026-12-15",
-      "title": "MOP entrega al Minsal el nuevo Hospital del Salvador y el Instituto Nacional de Geriatría",
-      "authority": "Ministerio de Obras Públicas",
-      "source_type": "Fuente oficial",
-      "url": "https://www.mop.gob.cl/mop-entrega-al-minsal-el-nuevo-hospital-del-salvador-y-el-instituto-nacional-de-geriatria/",
-      "topic": "Medicamentos y seguridad",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 0,
-      "status": "Verificado",
-      "summary": "El MOP informó la entrega al Ministerio de Salud del nuevo Hospital del Salvador y del Instituto Nacional de Geriatría. El hito corresponde a infraestructura sanitaria.",
-      "implications": "Comienza la habilitación sanitaria para la puesta en marcha; la entrega no equivale a apertura clínica ni disponibilidad inmediata de camas.",
-      "new_since_previous": false
     }
   ],
   "candidates": [
@@ -281,6 +265,22 @@
       "summary": "",
       "implications": "",
       "new_since_previous": false
+    },
+    {
+      "id": "minsal-noticias-154d3db08d77ce0b9d",
+      "published": "2026-12-22",
+      "title": "Ministra Chomali reitera que el agua potable de la RM es segura para el consumo, al igual que los alimentos, pese a la emergencia ambiental en el Mapocho.",
+      "authority": "Ministerio de Salud",
+      "source_type": "Fuente oficial",
+      "url": "https://www.minsal.cl/ministra-chomali-reitera-que-el-agua-potable-de-la-rm-es-segura-para-el-consumo-al-igual-que-los-alimentos-pese-a-la-emergencia-ambiental-en-el-mapocho",
+      "topic": "Actualidad sanitaria",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 0,
+      "status": "Pendiente de revisión",
+      "summary": "",
+      "implications": "",
+      "new_since_previous": true
     },
     {
       "id": "media-portal-red-salud-dab1d730a77b01e7f4",
@@ -322,22 +322,6 @@
       "source_type": "Comunicado institucional",
       "url": "https://www.colegiomedico.cl/hospital-clinico-magallanes-requiere-medicos-especialistas",
       "topic": "Stakeholders",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 0,
-      "status": "Pendiente de revisión",
-      "summary": "",
-      "implications": "",
-      "new_since_previous": false
-    },
-    {
-      "id": "media-portal-red-salud-9bc4537b8030162254",
-      "published": "2026-12-15",
-      "title": "ISP entre las instituciones reconocidas por premio Confianza Chile 2026",
-      "authority": "Portal Red Salud",
-      "source_type": "Prensa",
-      "url": "https://portalredsalud.cl/2026/12/15/isp-entre-las-instituciones-reconocidas-por-premio-confianza-chile-2026",
-      "topic": "Prensa especializada",
       "vote_result": "",
       "vote_totals": "",
       "score": 0,
@@ -432,9 +416,11 @@
     {
       "name": "ChileCompra",
       "url": "https://www.chilecompra.cl/category/noticias/noticias/feed/",
-      "status": "ok",
-      "items_seen": 1,
-      "errors": []
+      "status": "error",
+      "items_seen": 0,
+      "errors": [
+        "HTTP Error 403: Forbidden"
+      ]
     },
     {
       "name": "Superintendencia de Salud · Noticias",
@@ -461,7 +447,7 @@
       "name": "Cooperativa",
       "url": "https://www.cooperativa.cl/noticias/site/tax/port/all/rss____1.xml",
       "status": "ok",
-      "items_seen": 3,
+      "items_seen": 1,
       "errors": []
     },
     {
@@ -488,11 +474,9 @@
     {
       "name": "FENPOF Chile",
       "url": "https://fenpof.cl/feed/",
-      "status": "error",
+      "status": "ok",
       "items_seen": 0,
-      "errors": [
-        "HTTP Error 415: Unsupported Media Type"
-      ]
+      "errors": []
     },
     {
       "name": "ISP · Publicaciones oficiales",
@@ -513,20 +497,16 @@
     {
       "name": "Clínicas de Chile",
       "url": "https://www.clinicasdechile.cl/feed/",
-      "status": "error",
-      "items_seen": 0,
-      "errors": [
-        "HTTP Error 503: Service Unavailable"
-      ]
+      "status": "ok",
+      "items_seen": 9,
+      "errors": []
     },
     {
       "name": "Colegio de Enfermeras de Chile",
       "url": "https://colegiodeenfermeras.cl/feed/",
-      "status": "error",
+      "status": "ok",
       "items_seen": 0,
-      "errors": [
-        "HTTP Error 415: Unsupported Media Type"
-      ]
+      "errors": []
     },
     {
       "id": "diario-oficial-ediciones",
@@ -534,13 +514,13 @@
       "url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php",
       "status": "ok",
       "dates_checked": [
+        "2026-12-22",
         "2026-12-21",
         "2026-12-20",
         "2026-12-19",
         "2026-12-18",
         "2026-12-17",
-        "2026-12-16",
-        "2026-12-15"
+        "2026-12-16"
       ],
       "errors": [],
       "items_seen": 3
@@ -581,25 +561,24 @@
       "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarVotacionesXAnno?prmAnno=2026",
       "status": "ok",
       "items_seen": 0,
-      "annual_records": 1990,
-      "latest_date": "2026-12-21",
+      "annual_records": 2008,
+      "latest_date": "2026-12-22",
       "week_records": 59,
       "budget_context_records": 0,
       "errors": []
     }
   ],
   "all_ids": [
+    "senado-sesion-especial-mapocho-alerta-sanitaria-20261222",
     "do-minsal-fonasa-mle-norma-267-20261218",
     "do-isp-farmacovigilancia-e5889-20261217",
     "senado-compensacion-panales-medicamentos-citacion-20261222",
     "do-minsal-equivalencia-terapeutica-77-20261217",
-    "senado-salud-ricarte-soto-votacion-general-20261215",
-    "mop-hospital-salvador-geriatria-2026-12-15",
     "af73ef31d2938487428c19",
     "99f57749522406df80b538",
+    "minsal-noticias-154d3db08d77ce0b9d",
     "media-portal-red-salud-dab1d730a77b01e7f4",
     "actor-colmed-6e7221370bb8ac57ac",
-    "actor-colmed-b222cf67d941608933",
-    "media-portal-red-salud-9bc4537b8030162254"
+    "actor-colmed-b222cf67d941608933"
   ]
 }
