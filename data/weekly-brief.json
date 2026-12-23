@@ -1,9 +1,9 @@
 {
-  "window_start": "2026-12-16",
-  "window_end": "2026-12-22",
-  "generated_at": "2026-12-22T21:28:33-03:00",
-  "last_monitor_at": "2026-12-23T00:27:58Z",
-  "extra_checked_at": "2026-12-22T21:28:33-03:00",
+  "window_start": "2026-12-17",
+  "window_end": "2026-12-23",
+  "generated_at": "2026-12-23T14:54:59-03:00",
+  "last_monitor_at": "2026-12-23T17:53:35Z",
+  "extra_checked_at": "2026-12-23T14:54:59-03:00",
   "legislative_tracker": {
     "updated": "2026-12-15",
     "projects": [
@@ -153,6 +153,38 @@
   "schedule": "Cada 3 horas en jornada hábil; fin de semana, corte diario. Horario aproximado según UTC y estación.",
   "verified": [
     {
+      "id": "do-fonasa-delegacion-mle-1g242-20261223",
+      "published": "2026-12-23",
+      "title": "Fonasa delega facultades de fiscalización y sanción de prestadores MLE en directores zonales",
+      "authority": "Fondo Nacional de Salud",
+      "source_type": "Diario Oficial",
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/23/44631/01/2921648.pdf#page=2",
+      "topic": "Regulación y Congreso",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 2,
+      "status": "Verificado",
+      "summary": "La Resolución Exenta 1G/242 del 15 de diciembre, publicada el 23, modifica la delegación de facultades de la Resolución 1G/100 de 2025. Los directores zonales pueden adoptar y revisar medidas provisionales respecto de prestadores de Libre Elección y resolver procedimientos sancionatorios dentro de su territorio.",
+      "implications": "Las medidas incluyen amonestación, suspensión hasta 180 días, cancelación de inscripción o multa hasta 500 UF, y reintegros. La resolución rige desde su dictación; no modifica prestaciones, cobertura ni aranceles.",
+      "new_since_previous": true
+    },
+    {
+      "id": "cenabast-respuesta-fibrosis-quistica-31090-20261222",
+      "published": "2026-12-22",
+      "title": "Cenabast responde al Congreso sobre abastecimiento de vitaminas y enzimas para fibrosis quística",
+      "authority": "Cenabast",
+      "source_type": "Respuesta oficial a oficio de fiscalización",
+      "url": "https://www.camara.cl/verdoc.aspx?prmID=183593&prmTIPO=OFICIO_FISCALIZACION_RESPUESTA",
+      "topic": "Compras y abastecimiento",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 15,
+      "status": "Verificado",
+      "summary": "En respuesta al oficio 31090, Cenabast informa un mandato de Fonasa de julio de 2025 por 3.000 unidades de DEKAS, distribución de 1.488 frascos entre junio de 2025 y mayo de 2026 y 143 en junio de 2026. Tras incumplimiento del proveedor se puso término al contrato mediante Resolución 2944 del 31 de agosto. Otros procesos no prosperaron por precio, falta de stock o invalidación técnica; el proceso 621-368-SC26 y otro de intermediación estaban en validación técnica según la respuesta.",
+      "implications": "La institución informa contratos de pancreolipasa por 27.950 cajas hasta diciembre de 2026 y 22.500 desde enero de 2027, además de licitación 621-1059-LR26. Son antecedentes de compras y distribución informada por Cenabast, no acreditan continuidad terapéutica individual ni equivalencia clínica. La respuesta no modifica garantías GES ni acceso a moduladores CFTR. Los períodos y productos informados no deben equipararse automáticamente con otros recuentos de solicitudes o despachos.",
+      "new_since_previous": true
+    },
+    {
       "id": "minsal-mapocho-vigilancia-sanitaria-20261222",
       "published": "2026-12-22",
       "title": "Minsal informa nuevas medidas de vigilancia sanitaria por contaminación del Mapocho",
@@ -165,8 +197,8 @@
       "score": 2,
       "status": "Verificado",
       "summary": "La ministra de Salud informó ante la Comisión de Salud del Senado el refuerzo de la vigilancia del agua potable, el muestreo de hortalizas y la notificación de cuadros gastrointestinales, enfermedades transmitidas por alimentos y dermatitis. El Ministerio informa tres sumarios sanitarios asociados a la emergencia y la suspensión del riego de hortalizas a ras de suelo.",
-      "implications": "La autoridad distingue el agua potable de red de las aguas del río y canales. La reapertura de las bocatomas de riego depende de la calidad del agua; esta comunicación no contiene el decreto firmado de alerta sanitaria ni los resultados individuales del muestreo. No modifica cobertura GES ni de tratamientos.",
-      "new_since_previous": true
+      "implications": "La autoridad distingue el agua potable de red de las aguas del río y canales. La reapertura de las bocatomas de riego depende de la calidad del agua; esta comunicación no contiene el decreto firmado de alerta sanitaria ni los resultados individuales del muestreo. No modifica cobertura GES ni de tratamientos. La REX DGA RMS 2425 del 19/12 cita las resoluciones sanitarias 535 y 536: la segunda extendió la suspensión preventiva de riego con aguas potencialmente afectadas a todos los vegetales, incluidos frutales. La medida no equivale a un cierre de la red potable ni de venta de alimentos. La REX SMA 3473 del 19/12 dispuso detención temporal de extracción y metalurgia de cobre por 10 días, con excepciones de seguridad, control de contingencia y seguimiento; no acredita reinicio ni cumplimiento.",
+      "new_since_previous": false
     },
     {
       "id": "senado-sesion-especial-mapocho-alerta-sanitaria-20261222",
@@ -217,22 +249,6 @@
       "new_since_previous": false
     },
     {
-      "id": "senado-compensacion-panales-medicamentos-citacion-20261222",
-      "published": "2026-12-17",
-      "title": "Senado cita para el 22 de diciembre el estudio de indicaciones sobre compensación por compra de pañales y medicamentos",
-      "authority": "Senado · Comisión de Familia, Infancia y Adolescencia",
-      "source_type": "Agenda oficial del Senado",
-      "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=18255-31",
-      "topic": "Regulación y Congreso",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 5,
-      "status": "Verificado",
-      "summary": "La Comisión de Familia, Infancia y Adolescencia fue citada para el martes 22 de diciembre, de 11:15 a 12:30 (hora de Chile), para iniciar el estudio de las indicaciones del boletín 18.255-31, en segundo trámite constitucional y con suma urgencia. Según el Informe Financiero N.º 328 de Dipres (17 de diciembre), las indicaciones 808-374 proponen partir con reembolso y habilitar gradualmente un descuento voluntario en caja en comercios adheridos, una vez que operen los sistemas de verificación del IPS.",
-      "implications": "Es una citación, no una votación. Los comercios podrían consultar la elegibilidad, pero no almacenar ni reutilizar esa información. Dipres estima $120 millones de gasto fiscal adicional por las indicaciones, no por el programa completo. La propuesta no cambia el IVA, el GES ni la Ley Ricarte Soto, ni confirma medicamentos específicos.",
-      "new_since_previous": false
-    },
-    {
       "id": "do-minsal-equivalencia-terapeutica-77-20261217",
       "published": "2026-12-17",
       "title": "Minsal modifica la norma técnica de equivalencia terapéutica",
@@ -246,6 +262,22 @@
       "status": "Verificado",
       "summary": "El Decreto Exento N.º 77 incorpora la rifaximina al listado con plazo prorrogado hasta el 30 de septiembre de 2027 y añade siete registros sanitarios a la lista de productos de referencia de la Norma Técnica N.º 136.",
       "implications": "El decreto rige desde su publicación. Actualiza requisitos y referentes regulatorios, no la cobertura GES ni de la Ley Ricarte Soto.",
+      "new_since_previous": false
+    },
+    {
+      "id": "senado-compensacion-panales-medicamentos-citacion-20261222",
+      "published": "2026-12-17",
+      "title": "Comisión del Senado inicia estudio de indicaciones sobre compensación por compra de pañales y medicamentos",
+      "authority": "Senado · Comisión de Familia, Infancia y Adolescencia",
+      "source_type": "Agenda oficial del Senado",
+      "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=18255-31",
+      "topic": "Regulación y Congreso",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 5,
+      "status": "Verificado",
+      "summary": "La Comisión de Familia, Infancia y Adolescencia fue citada para el martes 22 de diciembre, de 11:15 a 12:30 (hora de Chile), para iniciar el estudio de las indicaciones del boletín 18.255-31, en segundo trámite constitucional y con suma urgencia. Según el Informe Financiero N.º 328 de Dipres (17 de diciembre), las indicaciones 808-374 proponen partir con reembolso y habilitar gradualmente un descuento voluntario en caja en comercios adheridos, una vez que operen los sistemas de verificación del IPS. El 22/12 la Comisión escuchó al Ejecutivo e inició el estudio de las indicaciones, según el registro oficial de la sesión.",
+      "implications": "La sesión se realizó; no se acredita aprobación de indicaciones ni votación definitiva. Los comercios podrían consultar la elegibilidad, pero no almacenar ni reutilizar esa información. Dipres estima $120 millones de gasto fiscal adicional por las indicaciones, no por el programa completo. La propuesta no cambia el IVA, el GES ni la Ley Ricarte Soto, ni confirma medicamentos específicos.",
       "new_since_previous": false
     }
   ],
@@ -264,7 +296,7 @@
       "status": "Pendiente de revisión",
       "summary": "",
       "implications": "",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "af73ef31d2938487428c19",
@@ -273,22 +305,6 @@
       "authority": "Diario Oficial",
       "source_type": "Diario Oficial",
       "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/17/44626/01/2917141.pdf",
-      "topic": "Regulación y Congreso",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 2,
-      "status": "Pendiente de revisión",
-      "summary": "",
-      "implications": "",
-      "new_since_previous": false
-    },
-    {
-      "id": "99f57749522406df80b538",
-      "published": "2026-12-16",
-      "title": "Resolución exenta número E 5.978, de 2026.- Modifica folletos de información al profesional y al paciente, en la forma que se indica, para los productos farmacéuticos que contienen oxaliplatino en su composición",
-      "authority": "Diario Oficial",
-      "source_type": "Diario Oficial",
-      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/16/44625/01/2914793.pdf",
       "topic": "Regulación y Congreso",
       "vote_result": "",
       "vote_totals": "",
@@ -463,7 +479,7 @@
       "name": "Cooperativa",
       "url": "https://www.cooperativa.cl/noticias/site/tax/port/all/rss____1.xml",
       "status": "ok",
-      "items_seen": 2,
+      "items_seen": 0,
       "errors": []
     },
     {
@@ -484,7 +500,7 @@
       "name": "Colegio Médico de Chile",
       "url": "https://www.colegiomedico.cl/feed/",
       "status": "ok",
-      "items_seen": 5,
+      "items_seen": 6,
       "errors": []
     },
     {
@@ -530,16 +546,16 @@
       "url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php",
       "status": "ok",
       "dates_checked": [
+        "2026-12-23",
         "2026-12-22",
         "2026-12-21",
         "2026-12-20",
         "2026-12-19",
         "2026-12-18",
-        "2026-12-17",
-        "2026-12-16"
+        "2026-12-17"
       ],
       "errors": [],
-      "items_seen": 3
+      "items_seen": 2
     },
     {
       "id": "Senado de Chile",
@@ -577,23 +593,24 @@
       "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarVotacionesXAnno?prmAnno=2026",
       "status": "ok",
       "items_seen": 0,
-      "annual_records": 2020,
-      "latest_date": "2026-12-22",
-      "week_records": 71,
+      "annual_records": 2027,
+      "latest_date": "2026-12-23",
+      "week_records": 59,
       "budget_context_records": 0,
       "errors": []
     }
   ],
   "all_ids": [
+    "do-fonasa-delegacion-mle-1g242-20261223",
+    "cenabast-respuesta-fibrosis-quistica-31090-20261222",
     "minsal-mapocho-vigilancia-sanitaria-20261222",
     "senado-sesion-especial-mapocho-alerta-sanitaria-20261222",
     "do-minsal-fonasa-mle-norma-267-20261218",
     "do-isp-farmacovigilancia-e5889-20261217",
-    "senado-compensacion-panales-medicamentos-citacion-20261222",
     "do-minsal-equivalencia-terapeutica-77-20261217",
+    "senado-compensacion-panales-medicamentos-citacion-20261222",
     "media-portal-red-salud-f0359afb23c759e203",
     "af73ef31d2938487428c19",
-    "99f57749522406df80b538",
     "media-portal-red-salud-dab1d730a77b01e7f4",
     "actor-colmed-6e7221370bb8ac57ac",
     "actor-colmed-b222cf67d941608933"
