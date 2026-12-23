@@ -1,9 +1,9 @@
 {
   "window_start": "2026-12-16",
   "window_end": "2026-12-22",
-  "generated_at": "2026-12-22T14:58:59-03:00",
-  "last_monitor_at": "2026-12-22T17:57:56Z",
-  "extra_checked_at": "2026-12-22T14:58:59-03:00",
+  "generated_at": "2026-12-22T21:28:33-03:00",
+  "last_monitor_at": "2026-12-23T00:27:58Z",
+  "extra_checked_at": "2026-12-22T21:28:33-03:00",
   "legislative_tracker": {
     "updated": "2026-12-15",
     "projects": [
@@ -153,6 +153,22 @@
   "schedule": "Cada 3 horas en jornada hábil; fin de semana, corte diario. Horario aproximado según UTC y estación.",
   "verified": [
     {
+      "id": "minsal-mapocho-vigilancia-sanitaria-20261222",
+      "published": "2026-12-22",
+      "title": "Minsal informa nuevas medidas de vigilancia sanitaria por contaminación del Mapocho",
+      "authority": "Ministerio de Salud",
+      "source_type": "Comunicado oficial Minsal",
+      "url": "https://www.minsal.cl/ministra-chomali-reitera-que-el-agua-potable-de-la-rm-es-segura-para-el-consumo-al-igual-que-los-alimentos-pese-a-la-emergencia-ambiental-en-el-mapocho/",
+      "topic": "Regulación y Congreso",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 2,
+      "status": "Verificado",
+      "summary": "La ministra de Salud informó ante la Comisión de Salud del Senado el refuerzo de la vigilancia del agua potable, el muestreo de hortalizas y la notificación de cuadros gastrointestinales, enfermedades transmitidas por alimentos y dermatitis. El Ministerio informa tres sumarios sanitarios asociados a la emergencia y la suspensión del riego de hortalizas a ras de suelo.",
+      "implications": "La autoridad distingue el agua potable de red de las aguas del río y canales. La reapertura de las bocatomas de riego depende de la calidad del agua; esta comunicación no contiene el decreto firmado de alerta sanitaria ni los resultados individuales del muestreo. No modifica cobertura GES ni de tratamientos.",
+      "new_since_previous": true
+    },
+    {
       "id": "senado-sesion-especial-mapocho-alerta-sanitaria-20261222",
       "published": "2026-12-21",
       "title": "Senado cita sesión especial para revisar la respuesta ambiental y sanitaria por el Mapocho",
@@ -166,7 +182,7 @@
       "status": "Verificado",
       "summary": "La tabla oficial cita una sesión especial de 12:45 a 14:00 del 22 de diciembre, con invitación a las autoridades de Salud, Medio Ambiente, Agricultura, Minería, Obras Públicas y a las superintendencias competentes.",
       "implications": "Es una citación de fiscalización, no una decisión sanitaria ni un resultado de análisis. El Minsal anunció el 19 de diciembre que reforzaría el muestreo de agua, suelos y alimentos en la Región Metropolitana.",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "do-minsal-fonasa-mle-norma-267-20261218",
@@ -235,6 +251,22 @@
   ],
   "candidates": [
     {
+      "id": "media-portal-red-salud-f0359afb23c759e203",
+      "published": "2026-12-22",
+      "title": "Medicamentos para bajar de peso y caída del cabello: nuevas investigaciones alertan sobre una posible asociación",
+      "authority": "Portal Red Salud",
+      "source_type": "Prensa",
+      "url": "https://portalredsalud.cl/2026/12/22/medicamentos-para-bajar-de-peso-y-caida-del-cabello-nuevas-investigaciones-alertan-sobre-una-posible-asociacion",
+      "topic": "Prensa especializada",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 3,
+      "status": "Pendiente de revisión",
+      "summary": "",
+      "implications": "",
+      "new_since_previous": true
+    },
+    {
       "id": "af73ef31d2938487428c19",
       "published": "2026-12-17",
       "title": "Resolución exenta número E 5.878, de 2026.- Instruye actualizar folletos de información al profesional y al paciente, en la forma que indica, para los productos farmacéuticos que contienen Metotrexato",
@@ -265,22 +297,6 @@
       "summary": "",
       "implications": "",
       "new_since_previous": false
-    },
-    {
-      "id": "minsal-noticias-154d3db08d77ce0b9d",
-      "published": "2026-12-22",
-      "title": "Ministra Chomali reitera que el agua potable de la RM es segura para el consumo, al igual que los alimentos, pese a la emergencia ambiental en el Mapocho.",
-      "authority": "Ministerio de Salud",
-      "source_type": "Fuente oficial",
-      "url": "https://www.minsal.cl/ministra-chomali-reitera-que-el-agua-potable-de-la-rm-es-segura-para-el-consumo-al-igual-que-los-alimentos-pese-a-la-emergencia-ambiental-en-el-mapocho",
-      "topic": "Actualidad sanitaria",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 0,
-      "status": "Pendiente de revisión",
-      "summary": "",
-      "implications": "",
-      "new_since_previous": true
     },
     {
       "id": "media-portal-red-salud-dab1d730a77b01e7f4",
@@ -447,14 +463,14 @@
       "name": "Cooperativa",
       "url": "https://www.cooperativa.cl/noticias/site/tax/port/all/rss____1.xml",
       "status": "ok",
-      "items_seen": 1,
+      "items_seen": 2,
       "errors": []
     },
     {
       "name": "Diario El Día",
       "url": "https://www.diarioeldia.cl/rss/salud/",
       "status": "ok",
-      "items_seen": 15,
+      "items_seen": 16,
       "errors": []
     },
     {
@@ -468,7 +484,7 @@
       "name": "Colegio Médico de Chile",
       "url": "https://www.colegiomedico.cl/feed/",
       "status": "ok",
-      "items_seen": 4,
+      "items_seen": 5,
       "errors": []
     },
     {
@@ -561,22 +577,23 @@
       "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarVotacionesXAnno?prmAnno=2026",
       "status": "ok",
       "items_seen": 0,
-      "annual_records": 2008,
+      "annual_records": 2020,
       "latest_date": "2026-12-22",
-      "week_records": 59,
+      "week_records": 71,
       "budget_context_records": 0,
       "errors": []
     }
   ],
   "all_ids": [
+    "minsal-mapocho-vigilancia-sanitaria-20261222",
     "senado-sesion-especial-mapocho-alerta-sanitaria-20261222",
     "do-minsal-fonasa-mle-norma-267-20261218",
     "do-isp-farmacovigilancia-e5889-20261217",
     "senado-compensacion-panales-medicamentos-citacion-20261222",
     "do-minsal-equivalencia-terapeutica-77-20261217",
+    "media-portal-red-salud-f0359afb23c759e203",
     "af73ef31d2938487428c19",
     "99f57749522406df80b538",
-    "minsal-noticias-154d3db08d77ce0b9d",
     "media-portal-red-salud-dab1d730a77b01e7f4",
     "actor-colmed-6e7221370bb8ac57ac",
     "actor-colmed-b222cf67d941608933"
