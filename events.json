@@ -1,5 +1,48 @@
 [
   {
+    "id": "cenabast-respuesta-fibrosis-quistica-31090-20261222",
+    "date": "2026-12-21",
+    "published": "2026-12-22",
+    "category": "acceso",
+    "authority": "Cenabast",
+    "title": "Cenabast responde al Congreso sobre abastecimiento de vitaminas y enzimas para fibrosis quística",
+    "summary": "En respuesta al oficio 31090, Cenabast informa un mandato de Fonasa de julio de 2025 por 3.000 unidades de DEKAS, distribución de 1.488 frascos entre junio de 2025 y mayo de 2026 y 143 en junio de 2026. Tras incumplimiento del proveedor se puso término al contrato mediante Resolución 2944 del 31 de agosto. Otros procesos no prosperaron por precio, falta de stock o invalidación técnica; el proceso 621-368-SC26 y otro de intermediación estaban en validación técnica según la respuesta.",
+    "implications": "La institución informa contratos de pancreolipasa por 27.950 cajas hasta diciembre de 2026 y 22.500 desde enero de 2027, además de licitación 621-1059-LR26. Son antecedentes de compras y distribución informada por Cenabast, no acreditan continuidad terapéutica individual ni equivalencia clínica. La respuesta no modifica garantías GES ni acceso a moduladores CFTR. Los períodos y productos informados no deben equipararse automáticamente con otros recuentos de solicitudes o despachos.",
+    "url": "https://www.camara.cl/verdoc.aspx?prmID=183593&prmTIPO=OFICIO_FISCALIZACION_RESPUESTA",
+    "additional_sources": [
+      "https://www.camara.cl/fiscalizacion/oficios_fiscalizacion/detalle_oficio.aspx?prmIdOficio=345574"
+    ],
+    "topics": [
+      "Fibrosis quística",
+      "Cenabast",
+      "Abastecimiento",
+      "GES"
+    ],
+    "status": "Verificado",
+    "source_type": "Respuesta oficial a oficio de fiscalización",
+    "medication": ""
+  },
+  {
+    "id": "do-fonasa-delegacion-mle-1g242-20261223",
+    "date": "2026-12-15",
+    "published": "2026-12-23",
+    "category": "legislacion",
+    "authority": "Fondo Nacional de Salud",
+    "title": "Fonasa delega facultades de fiscalización y sanción de prestadores MLE en directores zonales",
+    "summary": "La Resolución Exenta 1G/242 del 15 de diciembre, publicada el 23, modifica la delegación de facultades de la Resolución 1G/100 de 2025. Los directores zonales pueden adoptar y revisar medidas provisionales respecto de prestadores de Libre Elección y resolver procedimientos sancionatorios dentro de su territorio.",
+    "implications": "Las medidas incluyen amonestación, suspensión hasta 180 días, cancelación de inscripción o multa hasta 500 UF, y reintegros. La resolución rige desde su dictación; no modifica prestaciones, cobertura ni aranceles.",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/23/44631/01/2921648.pdf#page=2",
+    "topics": [
+      "Fonasa",
+      "Modalidad de Libre Elección",
+      "Fiscalización"
+    ],
+    "source_type": "Diario Oficial",
+    "status": "Verificado",
+    "medication": "",
+    "cve": "2921648"
+  },
+  {
     "id": "minsal-mapocho-vigilancia-sanitaria-20261222",
     "date": "2026-12-22",
     "published": "2026-12-22",
@@ -7,10 +50,12 @@
     "authority": "Ministerio de Salud",
     "title": "Minsal informa nuevas medidas de vigilancia sanitaria por contaminación del Mapocho",
     "summary": "La ministra de Salud informó ante la Comisión de Salud del Senado el refuerzo de la vigilancia del agua potable, el muestreo de hortalizas y la notificación de cuadros gastrointestinales, enfermedades transmitidas por alimentos y dermatitis. El Ministerio informa tres sumarios sanitarios asociados a la emergencia y la suspensión del riego de hortalizas a ras de suelo.",
-    "implications": "La autoridad distingue el agua potable de red de las aguas del río y canales. La reapertura de las bocatomas de riego depende de la calidad del agua; esta comunicación no contiene el decreto firmado de alerta sanitaria ni los resultados individuales del muestreo. No modifica cobertura GES ni de tratamientos.",
+    "implications": "La autoridad distingue el agua potable de red de las aguas del río y canales. La reapertura de las bocatomas de riego depende de la calidad del agua; esta comunicación no contiene el decreto firmado de alerta sanitaria ni los resultados individuales del muestreo. No modifica cobertura GES ni de tratamientos. La REX DGA RMS 2425 del 19/12 cita las resoluciones sanitarias 535 y 536: la segunda extendió la suspensión preventiva de riego con aguas potencialmente afectadas a todos los vegetales, incluidos frutales. La medida no equivale a un cierre de la red potable ni de venta de alimentos. La REX SMA 3473 del 19/12 dispuso detención temporal de extracción y metalurgia de cobre por 10 días, con excepciones de seguridad, control de contingencia y seguimiento; no acredita reinicio ni cumplimiento.",
     "url": "https://www.minsal.cl/ministra-chomali-reitera-que-el-agua-potable-de-la-rm-es-segura-para-el-consumo-al-igual-que-los-alimentos-pese-a-la-emergencia-ambiental-en-el-mapocho/",
     "additional_sources": [
-      "https://tramitacion.senado.cl/appsenado/index.php?ac=ultimas_sesiones&mo=comisiones"
+      "https://tramitacion.senado.cl/appsenado/index.php?ac=ultimas_sesiones&mo=comisiones",
+      "https://dga.mop.gob.cl/uploads/sites/13/2026/12/Res-ex-2425-1.pdf#page=2",
+      "https://snifa.sma.gob.cl/General/Descargar/2070300009403#page=6"
     ],
     "topics": [
       "Alerta sanitaria",
@@ -75,9 +120,9 @@
     "source_type": "Agenda oficial del Senado",
     "id": "senado-compensacion-panales-medicamentos-citacion-20261222",
     "authority": "Senado · Comisión de Familia, Infancia y Adolescencia",
-    "title": "Senado cita para el 22 de diciembre el estudio de indicaciones sobre compensación por compra de pañales y medicamentos",
-    "summary": "La Comisión de Familia, Infancia y Adolescencia fue citada para el martes 22 de diciembre, de 11:15 a 12:30 (hora de Chile), para iniciar el estudio de las indicaciones del boletín 18.255-31, en segundo trámite constitucional y con suma urgencia. Según el Informe Financiero N.º 328 de Dipres (17 de diciembre), las indicaciones 808-374 proponen partir con reembolso y habilitar gradualmente un descuento voluntario en caja en comercios adheridos, una vez que operen los sistemas de verificación del IPS.",
-    "implications": "Es una citación, no una votación. Los comercios podrían consultar la elegibilidad, pero no almacenar ni reutilizar esa información. Dipres estima $120 millones de gasto fiscal adicional por las indicaciones, no por el programa completo. La propuesta no cambia el IVA, el GES ni la Ley Ricarte Soto, ni confirma medicamentos específicos.",
+    "title": "Comisión del Senado inicia estudio de indicaciones sobre compensación por compra de pañales y medicamentos",
+    "summary": "La Comisión de Familia, Infancia y Adolescencia fue citada para el martes 22 de diciembre, de 11:15 a 12:30 (hora de Chile), para iniciar el estudio de las indicaciones del boletín 18.255-31, en segundo trámite constitucional y con suma urgencia. Según el Informe Financiero N.º 328 de Dipres (17 de diciembre), las indicaciones 808-374 proponen partir con reembolso y habilitar gradualmente un descuento voluntario en caja en comercios adheridos, una vez que operen los sistemas de verificación del IPS. El 22/12 la Comisión escuchó al Ejecutivo e inició el estudio de las indicaciones, según el registro oficial de la sesión.",
+    "implications": "La sesión se realizó; no se acredita aprobación de indicaciones ni votación definitiva. Los comercios podrían consultar la elegibilidad, pero no almacenar ni reutilizar esa información. Dipres estima $120 millones de gasto fiscal adicional por las indicaciones, no por el programa completo. La propuesta no cambia el IVA, el GES ni la Ley Ricarte Soto, ni confirma medicamentos específicos.",
     "topics": [
       "Medicamentos",
       "Acceso",
@@ -88,7 +133,8 @@
     "additional_sources": [
       "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=2",
       "https://www.senado.cl/comunicaciones/noticias/responsabilidad-penal-adolescente-seguridad-y-compensacion-de-panales",
-      "https://www.camara.cl/verDoc.aspx?prmID=37658&prmTIPO=OFICIOPLEY"
+      "https://www.camara.cl/verDoc.aspx?prmID=37658&prmTIPO=OFICIOPLEY",
+      "https://www.senado.cl/actividad-legislativa/comisiones/1323/23323"
     ]
   },
   {
