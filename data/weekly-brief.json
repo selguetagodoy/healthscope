@@ -1,9 +1,9 @@
 {
   "window_start": "2026-12-17",
   "window_end": "2026-12-23",
-  "generated_at": "2026-12-23T14:54:59-03:00",
-  "last_monitor_at": "2026-12-23T17:53:35Z",
-  "extra_checked_at": "2026-12-23T14:54:59-03:00",
+  "generated_at": "2026-12-23T21:20:09-03:00",
+  "last_monitor_at": "2026-12-24T00:19:40Z",
+  "extra_checked_at": "2026-12-23T21:20:09-03:00",
   "legislative_tracker": {
     "updated": "2026-12-15",
     "projects": [
@@ -166,7 +166,7 @@
       "status": "Verificado",
       "summary": "La Resolución Exenta 1G/242 del 15 de diciembre, publicada el 23, modifica la delegación de facultades de la Resolución 1G/100 de 2025. Los directores zonales pueden adoptar y revisar medidas provisionales respecto de prestadores de Libre Elección y resolver procedimientos sancionatorios dentro de su territorio.",
       "implications": "Las medidas incluyen amonestación, suspensión hasta 180 días, cancelación de inscripción o multa hasta 500 UF, y reintegros. La resolución rige desde su dictación; no modifica prestaciones, cobertura ni aranceles.",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "cenabast-respuesta-fibrosis-quistica-31090-20261222",
@@ -182,6 +182,22 @@
       "status": "Verificado",
       "summary": "En respuesta al oficio 31090, Cenabast informa un mandato de Fonasa de julio de 2025 por 3.000 unidades de DEKAS, distribución de 1.488 frascos entre junio de 2025 y mayo de 2026 y 143 en junio de 2026. Tras incumplimiento del proveedor se puso término al contrato mediante Resolución 2944 del 31 de agosto. Otros procesos no prosperaron por precio, falta de stock o invalidación técnica; el proceso 621-368-SC26 y otro de intermediación estaban en validación técnica según la respuesta.",
       "implications": "La institución informa contratos de pancreolipasa por 27.950 cajas hasta diciembre de 2026 y 22.500 desde enero de 2027, además de licitación 621-1059-LR26. Son antecedentes de compras y distribución informada por Cenabast, no acreditan continuidad terapéutica individual ni equivalencia clínica. La respuesta no modifica garantías GES ni acceso a moduladores CFTR. Los períodos y productos informados no deben equipararse automáticamente con otros recuentos de solicitudes o despachos.",
+      "new_since_previous": false
+    },
+    {
+      "id": "supersalud-if-14842-20261222",
+      "published": "2026-12-22",
+      "title": "Superintendencia confirma circular sobre el formato de planes de Isapres tras rechazar recursos",
+      "authority": "Superintendencia de Salud",
+      "source_type": "Resolución institucional",
+      "url": "https://www.superdesalud.gob.cl/normativa/resolucion-exenta-if-n14842-emision-21-12-2026/",
+      "topic": "Regulación y Congreso",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 2,
+      "status": "Verificado",
+      "summary": "La Resolución Exenta IF 14.842 rechaza las reposiciones de Colmena, Consalud y Nueva Masvida contra Circular IF 540 del 4 de noviembre, y la solicitud de suspensión presentada por Nueva Masvida. Mantiene el texto y anexo de la circular, que incorpora la identificación de la cobertura PAD y de la terapia ocupacional en los formatos uniformes de planes complementarios.",
+      "implications": "Es una resolución de recursos administrativos sobre el formato contractual. No crea una nueva garantía GES, cambia cobertura de medicamentos ni establece por sí sola financiamiento de tratamientos.",
       "new_since_previous": true
     },
     {
@@ -197,7 +213,7 @@
       "score": 2,
       "status": "Verificado",
       "summary": "La ministra de Salud informó ante la Comisión de Salud del Senado el refuerzo de la vigilancia del agua potable, el muestreo de hortalizas y la notificación de cuadros gastrointestinales, enfermedades transmitidas por alimentos y dermatitis. El Ministerio informa tres sumarios sanitarios asociados a la emergencia y la suspensión del riego de hortalizas a ras de suelo.",
-      "implications": "La autoridad distingue el agua potable de red de las aguas del río y canales. La reapertura de las bocatomas de riego depende de la calidad del agua; esta comunicación no contiene el decreto firmado de alerta sanitaria ni los resultados individuales del muestreo. No modifica cobertura GES ni de tratamientos. La REX DGA RMS 2425 del 19/12 cita las resoluciones sanitarias 535 y 536: la segunda extendió la suspensión preventiva de riego con aguas potencialmente afectadas a todos los vegetales, incluidos frutales. La medida no equivale a un cierre de la red potable ni de venta de alimentos. La REX SMA 3473 del 19/12 dispuso detención temporal de extracción y metalurgia de cobre por 10 días, con excepciones de seguridad, control de contingencia y seguimiento; no acredita reinicio ni cumplimiento.",
+      "implications": "La autoridad distingue el agua potable de red de las aguas del río y canales. La reapertura de las bocatomas de riego depende de la calidad del agua; esta comunicación no contiene el decreto firmado de alerta sanitaria ni los resultados individuales del muestreo. No modifica cobertura GES ni de tratamientos. La REX DGA RMS 2425 del 19/12 cita las resoluciones sanitarias 535 y 536: la segunda extendió la suspensión preventiva de riego con aguas potencialmente afectadas a todos los vegetales, incluidos frutales. La medida no equivale a un cierre de la red potable ni de venta de alimentos. La REX SMA 3473 del 19/12 dispuso detención temporal de extracción y metalurgia de cobre por 10 días, con excepciones de seguridad, control de contingencia y seguimiento; no acredita reinicio ni cumplimiento. La minuta técnica 12 de ACHIPIA del 22/12, basada en muestreo del 21/12, distingue resultados por canal y horario: el cadmio cumplió el criterio en cuatro canales evaluados, pero persistieron excedencias de manganeso y cobre. No acredita reapertura de bocatomas; siguen siendo necesarios los resultados de vegetales y suelos. El portal oficial Reporte Mapocho consigna que al 23/12 a las 10:00 (hora de Chile) seguían cerradas las 19 bocatomas de riego y que DGA llevaba 14 campañas de muestreo. El reporte también confirma la clausura temporal de la función productiva de Los Bronces por Sernageomin, distinta de la medida SMA; no contiene el acto administrativo firmado. Estos antecedentes no prueban reapertura ni modifican la distinción entre agua potable de red y agua de riego.",
       "new_since_previous": false
     },
     {
@@ -448,11 +464,9 @@
     {
       "name": "ChileCompra",
       "url": "https://www.chilecompra.cl/category/noticias/noticias/feed/",
-      "status": "error",
-      "items_seen": 0,
-      "errors": [
-        "HTTP Error 403: Forbidden"
-      ]
+      "status": "ok",
+      "items_seen": 1,
+      "errors": []
     },
     {
       "name": "Superintendencia de Salud · Noticias",
@@ -479,7 +493,7 @@
       "name": "Cooperativa",
       "url": "https://www.cooperativa.cl/noticias/site/tax/port/all/rss____1.xml",
       "status": "ok",
-      "items_seen": 0,
+      "items_seen": 3,
       "errors": []
     },
     {
@@ -506,9 +520,11 @@
     {
       "name": "FENPOF Chile",
       "url": "https://fenpof.cl/feed/",
-      "status": "ok",
+      "status": "error",
       "items_seen": 0,
-      "errors": []
+      "errors": [
+        "HTTP Error 415: Unsupported Media Type"
+      ]
     },
     {
       "name": "ISP · Publicaciones oficiales",
@@ -536,9 +552,11 @@
     {
       "name": "Colegio de Enfermeras de Chile",
       "url": "https://colegiodeenfermeras.cl/feed/",
-      "status": "ok",
+      "status": "error",
       "items_seen": 0,
-      "errors": []
+      "errors": [
+        "HTTP Error 415: Unsupported Media Type"
+      ]
     },
     {
       "id": "diario-oficial-ediciones",
@@ -603,6 +621,7 @@
   "all_ids": [
     "do-fonasa-delegacion-mle-1g242-20261223",
     "cenabast-respuesta-fibrosis-quistica-31090-20261222",
+    "supersalud-if-14842-20261222",
     "minsal-mapocho-vigilancia-sanitaria-20261222",
     "senado-sesion-especial-mapocho-alerta-sanitaria-20261222",
     "do-minsal-fonasa-mle-norma-267-20261218",
