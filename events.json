@@ -1,46 +1,29 @@
 [
   {
-    "id": "do-ley-21866-pni-criterios-compras-mermas-20261224",
-    "date": "2026-12-24",
-    "published": "2026-12-24",
-    "category": "compras",
-    "authority": "Ministerio de Salud · Ministerio de Hacienda",
-    "title": "Ley 21.866 encarga a Minsal definir criterios de adquisición y control de mermas del Programa Nacional de Inmunizaciones",
-    "summary": "El artículo 105 de la Ley 21.866, publicada el 24 de diciembre en la edición extraordinaria del Diario Oficial, dispone que el Ministerio de Salud establezca por resolución fundada los criterios técnicos para calcular las compras de productos del Programa Nacional de Inmunizaciones que aseguren cobertura y ejecución adecuada. Manda además definir procedimientos de registro, control y justificación de mermas.",
-    "implications": "Es un nuevo mandato legal en planificación de adquisiciones y uso de productos del PNI. La ley no fija cantidades, precios, umbrales de mermas, productos nuevos ni fecha de la resolución de implementación. No equivale a una licitación, adjudicación o cambio de calendario de vacunación. El siguiente hito verificable será la resolución fundada de Minsal.",
-    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/24/44632-B/01/2924757.pdf#page=38",
-    "topics": [
-      "Programa Nacional de Inmunizaciones",
-      "Adquisiciones",
-      "Vacunas",
-      "Mermas",
-      "Minsal"
-    ],
-    "status": "Verificado",
-    "source_type": "Diario Oficial",
-    "medication": "",
-    "cve": "2924757"
-  },
-  {
     "id": "do-ley-21866-reajuste-salud-aps-20261224",
     "date": "2026-12-24",
     "published": "2026-12-24",
     "category": "legislacion",
     "authority": "Ministerio de Hacienda",
-    "title": "Ley de reajuste actualiza asignación de calidad de trato y aportes complementarios de atención primaria municipal",
-    "summary": "La Ley 21.866, publicada en la edición extraordinaria del Diario Oficial, incluye desde el 1 de enero de 2027 el aumento de la asignación por calidad de trato de la Ley 20.645 (artículos 18 y 19), de CLP 24.707.147.000 a CLP 26.507.147.000, y desplaza a 2028 el inicio de su fórmula de reajuste anual. El artículo 57 actualiza para enero-diciembre 2027 los aportes mensuales complementarios de APS municipal del DFL 3/2025 de Hacienda, asociados a cotizaciones de la Ley 21.735: máximo CLP 27.238.963.015 para comunas urbanas y rurales y CLP 239.824.741 para comunas costo fijo.",
-    "implications": "La asignación premia mejoras del trato al usuario de establecimientos municipales y se financia en el primer año con cargo a Salud y, si falta, Tesoro Público. Los aportes complementarios se vinculan a nuevas cotizaciones previsionales; no constituyen un nuevo monto del aporte per cápita de APS. Estas disposiciones no modifican la cobertura de medicamentos, GES ni Ley Ricarte Soto. Adicionalmente, el artículo 17 fija remuneraciones mínimas brutas mensuales para las categorías c–f de APS municipal de jornada completa, con reajustes desde 01/12/2026 y 01/09/2027; los artículos 58–59 complementan reglas de pago y financiamiento de los aportes.",
+    "title": "Ley de reajuste incorpora nuevas reglas de compras del PNI y actualiza el financiamiento de APS municipal",
+    "summary": "El artículo 105 de la Ley 21.866, publicada en edición extraordinaria del Diario Oficial, encarga a Minsal definir mediante resolución fundada los criterios técnicos de cálculo de adquisiciones del Programa Nacional de Inmunizaciones (PNI) y procedimientos para registrar, controlar y justificar mermas. La Ley 21.866, publicada en la edición extraordinaria del Diario Oficial, incluye desde el 1 de enero de 2027 el aumento de la asignación por calidad de trato de la Ley 20.645 (artículos 18 y 19), de CLP 24.707.147.000 a CLP 26.507.147.000, y desplaza a 2028 el inicio de su fórmula de reajuste anual. El artículo 57 actualiza para enero-diciembre 2027 los aportes mensuales complementarios de APS municipal del DFL 3/2025 de Hacienda, asociados a cotizaciones de la Ley 21.735: máximo CLP 27.238.963.015 para comunas urbanas y rurales y CLP 239.824.741 para comunas costo fijo.",
+    "implications": "La disposición del PNI no fija cantidades, precios, umbrales de mermas, vacunas nuevas ni fecha para la resolución de implementación. No equivale a una licitación, adjudicación o cambio del calendario de vacunación. El siguiente hito verificable será la resolución fundada. La asignación premia mejoras del trato al usuario de establecimientos municipales y se financia en el primer año con cargo a Salud y, si falta, Tesoro Público. Los aportes complementarios se vinculan a nuevas cotizaciones previsionales; no constituyen un nuevo monto del aporte per cápita de APS. Estas disposiciones no modifican la cobertura de medicamentos, GES ni Ley Ricarte Soto. Adicionalmente, el artículo 17 fija remuneraciones mínimas brutas mensuales para las categorías c–f de APS municipal de jornada completa, con reajustes desde 01/12/2026 y 01/09/2027; los artículos 58–59 complementan reglas de pago y financiamiento de los aportes.",
     "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/24/44632-B/01/2924757.pdf#page=8",
     "additional_sources": [
       "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/24/44632-B/01/2924757.pdf#page=18",
       "https://www.bcn.cl/leychile/navegar?idNorma=1046749&idParte=9319358&idVersion=2026-01-01",
-      "https://www.bcn.cl/leychile/navegar?idNorma=1217807"
+      "https://www.bcn.cl/leychile/navegar?idNorma=1217807",
+      "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/24/44632-B/01/2924757.pdf#page=38"
     ],
     "topics": [
       "Atención Primaria",
       "Financiamiento",
       "Salud municipal",
-      "Reajuste sector público"
+      "Reajuste sector público",
+      "Programa Nacional de Inmunizaciones",
+      "Adquisiciones",
+      "Vacunas",
+      "Mermas"
     ],
     "status": "Verificado",
     "source_type": "Diario Oficial",
