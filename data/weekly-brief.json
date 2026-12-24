@@ -1,20 +1,20 @@
 {
-  "window_start": "2026-12-17",
-  "window_end": "2026-12-23",
-  "generated_at": "2026-12-23T21:20:09-03:00",
-  "last_monitor_at": "2026-12-24T00:19:40Z",
-  "extra_checked_at": "2026-12-23T21:20:09-03:00",
+  "window_start": "2026-12-18",
+  "window_end": "2026-12-24",
+  "generated_at": "2026-12-24T14:42:53-03:00",
+  "last_monitor_at": "2026-12-24T17:42:22Z",
+  "extra_checked_at": "2026-12-24T14:42:53-03:00",
   "legislative_tracker": {
-    "updated": "2026-12-15",
+    "updated": "2026-12-24",
     "projects": [
       {
         "title": "Presupuesto 2027 · Salud",
         "bulletin": "18.702-05",
-        "status": "Despachado por el Congreso · remitido al Tribunal Constitucional el 27/11",
-        "summary": "Ambas salas aprobaron el informe de Mixta el 25 de noviembre. La negociación repuso recursos para Ley Ricarte Soto y Hospital Digital. La ficha de la Cámara registra el oficio 21.814 al Tribunal Constitucional para control preventivo.",
+        "status": "Ley 21.864 publicada el 19/12/2026 · vigencia general 01/01/2027",
+        "summary": "Ambas salas aprobaron el informe de Mixta el 25 de noviembre. La negociación repuso recursos para Ley Ricarte Soto y Hospital Digital. La ficha de la Cámara registra el oficio 21.814 al Tribunal Constitucional para control preventivo. Tras el control preventivo, el texto de la Ley 21.864 se publicó en el Diario Oficial el 19 de diciembre (CVE 2922171).",
         "metric": "$28.208 millones",
         "metric_label": "Reposición del aporte fiscal LRS (ajuste combinado: $5.464 millones)",
-        "next": "Control constitucional, promulgación y publicación; luego, seguimiento de la ejecución sanitaria 2027.",
+        "next": "Seguimiento de ejecución sanitaria 2027, asignaciones de la Partida 16 y actos de implementación. El presupuesto no equivale a una nueva cobertura.",
         "url": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18702-05&prmID=19391",
         "timeline": [
           {
@@ -56,6 +56,11 @@
             "date": "2026-11-27",
             "title": "Cámara remite el proyecto al Tribunal Constitucional (oficio 21.814)",
             "url": "https://www.camara.cl/verDoc.aspx?prmID=37558&prmTIPO=OFICIOPLEY"
+          },
+          {
+            "date": "2026-12-19",
+            "title": "Publicación de la Ley 21.864 de Presupuestos 2027",
+            "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/19/44628/01/2922171.pdf"
           }
         ]
       },
@@ -126,8 +131,8 @@
       {
         "title": "Compensación por compra de pañales y medicamentos",
         "bulletin": "18.255-31",
-        "status": "Aprobado en general por el Senado · 02/12/2026",
-        "summary": "18 votos a favor y uno en contra. El Senado fijó el cierre de indicaciones para el jueves 17 de diciembre a las 12:00.",
+        "status": "Aprobado en general por el Senado el 02/12 · inicio de indicaciones el 22/12",
+        "summary": "18 votos a favor y uno en contra. El Senado fijó el cierre de indicaciones para el jueves 17 de diciembre a las 12:00. El 22 de diciembre la Comisión de Familia escuchó al Ejecutivo e inició el estudio de las indicaciones; no hay aprobación de indicaciones acreditada.",
         "next": "Discusión particular. La lista de medicamentos queda sujeta a reglamento si se aprueba la ley.",
         "url": "https://www.senado.cl/comunicaciones/noticias/llega-al-senado-proyecto-que-reembolsa-el-iva-de-panales-y-medicamentos",
         "timeline": [
@@ -145,6 +150,11 @@
             "date": "2026-12-04",
             "title": "Revisión de tabla oficial: indicaciones hasta el 17 de diciembre a las 12:00",
             "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=plazosIndicaciones&mo=sesionessala"
+          },
+          {
+            "date": "2026-12-22",
+            "title": "Comisión inicia el estudio de indicaciones",
+            "url": "https://www.senado.cl/actividad-legislativa/comisiones/1323/23323"
           }
         ]
       }
@@ -152,6 +162,22 @@
   },
   "schedule": "Cada 3 horas en jornada hábil; fin de semana, corte diario. Horario aproximado según UTC y estación.",
   "verified": [
+    {
+      "id": "supersalud-if-548-derechos-beneficios-20261223",
+      "published": "2026-12-23",
+      "title": "Superintendencia exige acceso directo a información sobre derechos y beneficios en sitios web de Isapres",
+      "authority": "Superintendencia de Salud",
+      "source_type": "Circular",
+      "url": "https://www.superdesalud.gob.cl/normativa/circular-if-n548-emision-22-12-2026/",
+      "topic": "Regulación y Congreso",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 15,
+      "status": "Verificado",
+      "summary": "La Circular IF 548 incorpora al Compendio de Información la obligación de mantener en la portada de los sitios institucionales un acceso visible a información sobre planes, GES, CAEC, Ley Ricarte Soto, medicina preventiva y vías de reclamo. Establece exigencias de lenguaje claro, accesibilidad digital y actualización permanente.",
+      "implications": "El contenido debe explicar requisitos, redes, protección financiera y vías de reclamación ya previstas en la normativa; debe ser accesible por teclado y tecnologías de asistencia. Rige 90 días después de la notificación, cuya fecha no fue verificada. No modifica prestaciones, elegibilidad ni cobertura farmacológica.",
+      "new_since_previous": true
+    },
     {
       "id": "do-fonasa-delegacion-mle-1g242-20261223",
       "published": "2026-12-23",
@@ -198,7 +224,7 @@
       "status": "Verificado",
       "summary": "La Resolución Exenta IF 14.842 rechaza las reposiciones de Colmena, Consalud y Nueva Masvida contra Circular IF 540 del 4 de noviembre, y la solicitud de suspensión presentada por Nueva Masvida. Mantiene el texto y anexo de la circular, que incorpora la identificación de la cobertura PAD y de la terapia ocupacional en los formatos uniformes de planes complementarios.",
       "implications": "Es una resolución de recursos administrativos sobre el formato contractual. No crea una nueva garantía GES, cambia cobertura de medicamentos ni establece por sí sola financiamiento de tratamientos.",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "minsal-mapocho-vigilancia-sanitaria-20261222",
@@ -213,8 +239,24 @@
       "score": 2,
       "status": "Verificado",
       "summary": "La ministra de Salud informó ante la Comisión de Salud del Senado el refuerzo de la vigilancia del agua potable, el muestreo de hortalizas y la notificación de cuadros gastrointestinales, enfermedades transmitidas por alimentos y dermatitis. El Ministerio informa tres sumarios sanitarios asociados a la emergencia y la suspensión del riego de hortalizas a ras de suelo.",
-      "implications": "La autoridad distingue el agua potable de red de las aguas del río y canales. La reapertura de las bocatomas de riego depende de la calidad del agua; esta comunicación no contiene el decreto firmado de alerta sanitaria ni los resultados individuales del muestreo. No modifica cobertura GES ni de tratamientos. La REX DGA RMS 2425 del 19/12 cita las resoluciones sanitarias 535 y 536: la segunda extendió la suspensión preventiva de riego con aguas potencialmente afectadas a todos los vegetales, incluidos frutales. La medida no equivale a un cierre de la red potable ni de venta de alimentos. La REX SMA 3473 del 19/12 dispuso detención temporal de extracción y metalurgia de cobre por 10 días, con excepciones de seguridad, control de contingencia y seguimiento; no acredita reinicio ni cumplimiento. La minuta técnica 12 de ACHIPIA del 22/12, basada en muestreo del 21/12, distingue resultados por canal y horario: el cadmio cumplió el criterio en cuatro canales evaluados, pero persistieron excedencias de manganeso y cobre. No acredita reapertura de bocatomas; siguen siendo necesarios los resultados de vegetales y suelos. El portal oficial Reporte Mapocho consigna que al 23/12 a las 10:00 (hora de Chile) seguían cerradas las 19 bocatomas de riego y que DGA llevaba 14 campañas de muestreo. El reporte también confirma la clausura temporal de la función productiva de Los Bronces por Sernageomin, distinta de la medida SMA; no contiene el acto administrativo firmado. Estos antecedentes no prueban reapertura ni modifican la distinción entre agua potable de red y agua de riego.",
+      "implications": "La autoridad distingue el agua potable de red de las aguas del río y canales. La reapertura de las bocatomas de riego depende de la calidad del agua; esta comunicación no contiene el decreto firmado de alerta sanitaria ni los resultados individuales del muestreo. No modifica cobertura GES ni de tratamientos. La REX DGA RMS 2425 del 19/12 cita las resoluciones sanitarias 535 y 536: la segunda extendió la suspensión preventiva de riego con aguas potencialmente afectadas a todos los vegetales, incluidos frutales. La medida no equivale a un cierre de la red potable ni de venta de alimentos. La REX SMA 3473 del 19/12 dispuso detención temporal de extracción y metalurgia de cobre por 10 días, con excepciones de seguridad, control de contingencia y seguimiento; no acredita reinicio ni cumplimiento. La minuta técnica 12 de ACHIPIA del 22/12, basada en muestreo del 21/12, distingue resultados por canal y horario: el cadmio cumplió el criterio en cuatro canales evaluados, pero persistieron excedencias de manganeso y cobre. No acredita reapertura de bocatomas; siguen siendo necesarios los resultados de vegetales y suelos. El portal oficial Reporte Mapocho consigna que al 23/12 a las 10:00 (hora de Chile) seguían cerradas las 19 bocatomas de riego y que DGA llevaba 14 campañas de muestreo. El reporte también confirma la clausura temporal de la función productiva de Los Bronces por Sernageomin, distinta de la medida SMA; no contiene el acto administrativo firmado. Estos antecedentes no prueban reapertura ni modifican la distinción entre agua potable de red y agua de riego. La resolución SMA del 23/12 que rechazó la solicitud de aclaración de la suspensión cita expresamente la REX Sernageomin 2693/2026, que ordena detener la producción desde su notificación, con excepciones de control de la contingencia y manejo de aguas. SMA requiere informar, en un día hábil, alternativas de disposición de PLS para reducir el flujo hacia neutralización y clarificación. No se verificó la notificación de la medida Sernageomin ni una reapertura de bocatomas.",
       "new_since_previous": false
+    },
+    {
+      "id": "supersalud-if-545-certificacion-deuda-tfu-20261221",
+      "published": "2026-12-21",
+      "title": "Superintendencia regula certificación del pago total de deuda por Tabla Única de Factores de Isapres",
+      "authority": "Superintendencia de Salud",
+      "source_type": "Circular",
+      "url": "https://www.superdesalud.gob.cl/normativa/circular-if-n545-emision-18-12-2026/",
+      "topic": "Regulación y Congreso",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 2,
+      "status": "Verificado",
+      "summary": "La Circular IF 545 exige acreditar el pago íntegro de la deuda derivada de la Tabla Única de Factores mediante antecedentes contables, bancarios y financieros. El plazo de diez días hábiles para pronunciarse comienza al recibir la documentación completa; no existe certificación tácita.",
+      "implications": "El régimen financiero de excepción termina con la notificación de la resolución que certifica el pago total. Los saldos de excedentes pendientes de uso o cobro se incorporan a los indicadores legales de garantía, liquidez y patrimonio. La circular rige desde su notificación, no acredita pagos de una Isapre particular ni cambia las coberturas de salud.",
+      "new_since_previous": true
     },
     {
       "id": "senado-sesion-especial-mapocho-alerta-sanitaria-20261222",
@@ -247,54 +289,6 @@
       "summary": "El Decreto Exento N.º 75 aprueba la Norma Técnica General N.º 267. Reordena en 24 títulos las reglas de funcionamiento para prestadores inscritos, incluida la emisión de bonos, los programas de atención, el cobro y los registros de respaldo.",
       "implications": "Rige desde el primer día hábil posterior a su publicación. Desde entonces queda sin efecto la Resolución Exenta N.º 277 de 2011. Es una norma sobre la aplicación del arancel de Libre Elección; no es una actualización del decreto GES ni una decisión de cobertura de la Ley Ricarte Soto.",
       "new_since_previous": false
-    },
-    {
-      "id": "do-isp-farmacovigilancia-e5889-20261217",
-      "published": "2026-12-17",
-      "title": "ISP actualiza los plazos y el canal de notificación de reacciones adversas a medicamentos",
-      "authority": "Instituto de Salud Pública",
-      "source_type": "Diario Oficial",
-      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/17/44626/01/2917120.pdf",
-      "topic": "Regulación y Congreso",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 9,
-      "status": "Verificado",
-      "summary": "La Resolución Exenta E 5.889 establece para titulares de registros o autorizaciones sanitarias la notificación vía SVI de las sospechas ocurridas en Chile: 15 días corridos desde que el titular conoce el caso si es serio, inesperado o involucra un medicamento introducido hace menos de cinco años; 30 días corridos en los demás casos.",
-      "implications": "El informe mensual TRS debe remitirse por SVI en los primeros cinco días hábiles del mes siguiente, incluso con cero casos. Rige una vez cumplidos 30 días corridos desde su publicación. No cambia la cobertura ni la indicación de tratamientos.",
-      "new_since_previous": false
-    },
-    {
-      "id": "do-minsal-equivalencia-terapeutica-77-20261217",
-      "published": "2026-12-17",
-      "title": "Minsal modifica la norma técnica de equivalencia terapéutica",
-      "authority": "Ministerio de Salud · Subsecretaría de Salud Pública",
-      "source_type": "Diario Oficial",
-      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/17/44626/01/2914223.pdf",
-      "topic": "Regulación y Congreso",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 5,
-      "status": "Verificado",
-      "summary": "El Decreto Exento N.º 77 incorpora la rifaximina al listado con plazo prorrogado hasta el 30 de septiembre de 2027 y añade siete registros sanitarios a la lista de productos de referencia de la Norma Técnica N.º 136.",
-      "implications": "El decreto rige desde su publicación. Actualiza requisitos y referentes regulatorios, no la cobertura GES ni de la Ley Ricarte Soto.",
-      "new_since_previous": false
-    },
-    {
-      "id": "senado-compensacion-panales-medicamentos-citacion-20261222",
-      "published": "2026-12-17",
-      "title": "Comisión del Senado inicia estudio de indicaciones sobre compensación por compra de pañales y medicamentos",
-      "authority": "Senado · Comisión de Familia, Infancia y Adolescencia",
-      "source_type": "Agenda oficial del Senado",
-      "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=18255-31",
-      "topic": "Regulación y Congreso",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 5,
-      "status": "Verificado",
-      "summary": "La Comisión de Familia, Infancia y Adolescencia fue citada para el martes 22 de diciembre, de 11:15 a 12:30 (hora de Chile), para iniciar el estudio de las indicaciones del boletín 18.255-31, en segundo trámite constitucional y con suma urgencia. Según el Informe Financiero N.º 328 de Dipres (17 de diciembre), las indicaciones 808-374 proponen partir con reembolso y habilitar gradualmente un descuento voluntario en caja en comercios adheridos, una vez que operen los sistemas de verificación del IPS. El 22/12 la Comisión escuchó al Ejecutivo e inició el estudio de las indicaciones, según el registro oficial de la sesión.",
-      "implications": "La sesión se realizó; no se acredita aprobación de indicaciones ni votación definitiva. Los comercios podrían consultar la elegibilidad, pero no almacenar ni reutilizar esa información. Dipres estima $120 millones de gasto fiscal adicional por las indicaciones, no por el programa completo. La propuesta no cambia el IVA, el GES ni la Ley Ricarte Soto, ni confirma medicamentos específicos.",
-      "new_since_previous": false
     }
   ],
   "candidates": [
@@ -309,22 +303,6 @@
       "vote_result": "",
       "vote_totals": "",
       "score": 3,
-      "status": "Pendiente de revisión",
-      "summary": "",
-      "implications": "",
-      "new_since_previous": false
-    },
-    {
-      "id": "af73ef31d2938487428c19",
-      "published": "2026-12-17",
-      "title": "Resolución exenta número E 5.878, de 2026.- Instruye actualizar folletos de información al profesional y al paciente, en la forma que indica, para los productos farmacéuticos que contienen Metotrexato",
-      "authority": "Diario Oficial",
-      "source_type": "Diario Oficial",
-      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/17/44626/01/2917141.pdf",
-      "topic": "Regulación y Congreso",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 2,
       "status": "Pendiente de revisión",
       "summary": "",
       "implications": "",
@@ -464,9 +442,11 @@
     {
       "name": "ChileCompra",
       "url": "https://www.chilecompra.cl/category/noticias/noticias/feed/",
-      "status": "ok",
-      "items_seen": 1,
-      "errors": []
+      "status": "error",
+      "items_seen": 0,
+      "errors": [
+        "HTTP Error 403: Forbidden"
+      ]
     },
     {
       "name": "Superintendencia de Salud · Noticias",
@@ -520,11 +500,9 @@
     {
       "name": "FENPOF Chile",
       "url": "https://fenpof.cl/feed/",
-      "status": "error",
+      "status": "ok",
       "items_seen": 0,
-      "errors": [
-        "HTTP Error 415: Unsupported Media Type"
-      ]
+      "errors": []
     },
     {
       "name": "ISP · Publicaciones oficiales",
@@ -552,11 +530,9 @@
     {
       "name": "Colegio de Enfermeras de Chile",
       "url": "https://colegiodeenfermeras.cl/feed/",
-      "status": "error",
+      "status": "ok",
       "items_seen": 0,
-      "errors": [
-        "HTTP Error 415: Unsupported Media Type"
-      ]
+      "errors": []
     },
     {
       "id": "diario-oficial-ediciones",
@@ -564,16 +540,16 @@
       "url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php",
       "status": "ok",
       "dates_checked": [
+        "2026-12-24",
         "2026-12-23",
         "2026-12-22",
         "2026-12-21",
         "2026-12-20",
         "2026-12-19",
-        "2026-12-18",
-        "2026-12-17"
+        "2026-12-18"
       ],
       "errors": [],
-      "items_seen": 2
+      "items_seen": 0
     },
     {
       "id": "Senado de Chile",
@@ -619,17 +595,15 @@
     }
   ],
   "all_ids": [
+    "supersalud-if-548-derechos-beneficios-20261223",
     "do-fonasa-delegacion-mle-1g242-20261223",
     "cenabast-respuesta-fibrosis-quistica-31090-20261222",
     "supersalud-if-14842-20261222",
     "minsal-mapocho-vigilancia-sanitaria-20261222",
+    "supersalud-if-545-certificacion-deuda-tfu-20261221",
     "senado-sesion-especial-mapocho-alerta-sanitaria-20261222",
     "do-minsal-fonasa-mle-norma-267-20261218",
-    "do-isp-farmacovigilancia-e5889-20261217",
-    "do-minsal-equivalencia-terapeutica-77-20261217",
-    "senado-compensacion-panales-medicamentos-citacion-20261222",
     "media-portal-red-salud-f0359afb23c759e203",
-    "af73ef31d2938487428c19",
     "media-portal-red-salud-dab1d730a77b01e7f4",
     "actor-colmed-6e7221370bb8ac57ac",
     "actor-colmed-b222cf67d941608933"
