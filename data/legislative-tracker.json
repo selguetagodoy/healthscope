@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-24",
   "projects": [
     {
       "title": "Presupuesto 2027 · Salud",
       "bulletin": "18.702-05",
-      "status": "Despachado por el Congreso · remitido al Tribunal Constitucional el 27/11",
-      "summary": "Ambas salas aprobaron el informe de Mixta el 25 de noviembre. La negociación repuso recursos para Ley Ricarte Soto y Hospital Digital. La ficha de la Cámara registra el oficio 21.814 al Tribunal Constitucional para control preventivo.",
+      "status": "Ley 21.864 publicada el 19/12/2026 · vigencia general 01/01/2027",
+      "summary": "Ambas salas aprobaron el informe de Mixta el 25 de noviembre. La negociación repuso recursos para Ley Ricarte Soto y Hospital Digital. La ficha de la Cámara registra el oficio 21.814 al Tribunal Constitucional para control preventivo. Tras el control preventivo, el texto de la Ley 21.864 se publicó en el Diario Oficial el 19 de diciembre (CVE 2922171).",
       "metric": "$28.208 millones",
       "metric_label": "Reposición del aporte fiscal LRS (ajuste combinado: $5.464 millones)",
-      "next": "Control constitucional, promulgación y publicación; luego, seguimiento de la ejecución sanitaria 2027.",
+      "next": "Seguimiento de ejecución sanitaria 2027, asignaciones de la Partida 16 y actos de implementación. El presupuesto no equivale a una nueva cobertura.",
       "url": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18702-05&prmID=19391",
       "timeline": [
         {
@@ -50,6 +50,11 @@
           "date": "2026-11-27",
           "title": "Cámara remite el proyecto al Tribunal Constitucional (oficio 21.814)",
           "url": "https://www.camara.cl/verDoc.aspx?prmID=37558&prmTIPO=OFICIOPLEY"
+        },
+        {
+          "date": "2026-12-19",
+          "title": "Publicación de la Ley 21.864 de Presupuestos 2027",
+          "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/19/44628/01/2922171.pdf"
         }
       ]
     },
@@ -120,8 +125,8 @@
     {
       "title": "Compensación por compra de pañales y medicamentos",
       "bulletin": "18.255-31",
-      "status": "Aprobado en general por el Senado · 02/12/2026",
-      "summary": "18 votos a favor y uno en contra. El Senado fijó el cierre de indicaciones para el jueves 17 de diciembre a las 12:00.",
+      "status": "Aprobado en general por el Senado el 02/12 · inicio de indicaciones el 22/12",
+      "summary": "18 votos a favor y uno en contra. El Senado fijó el cierre de indicaciones para el jueves 17 de diciembre a las 12:00. El 22 de diciembre la Comisión de Familia escuchó al Ejecutivo e inició el estudio de las indicaciones; no hay aprobación de indicaciones acreditada.",
       "next": "Discusión particular. La lista de medicamentos queda sujeta a reglamento si se aprueba la ley.",
       "url": "https://www.senado.cl/comunicaciones/noticias/llega-al-senado-proyecto-que-reembolsa-el-iva-de-panales-y-medicamentos",
       "timeline": [
@@ -139,6 +144,11 @@
           "date": "2026-12-04",
           "title": "Revisión de tabla oficial: indicaciones hasta el 17 de diciembre a las 12:00",
           "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=plazosIndicaciones&mo=sesionessala"
+        },
+        {
+          "date": "2026-12-22",
+          "title": "Comisión inicia el estudio de indicaciones",
+          "url": "https://www.senado.cl/actividad-legislativa/comisiones/1323/23323"
         }
       ]
     }
