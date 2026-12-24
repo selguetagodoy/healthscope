@@ -1,5 +1,52 @@
 [
   {
+    "id": "supersalud-if-548-derechos-beneficios-20261223",
+    "date": "2026-12-22",
+    "published": "2026-12-23",
+    "category": "legislacion",
+    "authority": "Superintendencia de Salud",
+    "title": "Superintendencia exige acceso directo a información sobre derechos y beneficios en sitios web de Isapres",
+    "summary": "La Circular IF 548 incorpora al Compendio de Información la obligación de mantener en la portada de los sitios institucionales un acceso visible a información sobre planes, GES, CAEC, Ley Ricarte Soto, medicina preventiva y vías de reclamo. Establece exigencias de lenguaje claro, accesibilidad digital y actualización permanente.",
+    "implications": "El contenido debe explicar requisitos, redes, protección financiera y vías de reclamación ya previstas en la normativa; debe ser accesible por teclado y tecnologías de asistencia. Rige 90 días después de la notificación, cuya fecha no fue verificada. No modifica prestaciones, elegibilidad ni cobertura farmacológica.",
+    "url": "https://www.superdesalud.gob.cl/normativa/circular-if-n548-emision-22-12-2026/",
+    "additional_sources": [
+      "https://www.superdesalud.gob.cl/app/uploads/2026/12/circular-if-n-548-2026.pdf"
+    ],
+    "topics": [
+      "Isapres",
+      "GES",
+      "CAEC",
+      "Ley Ricarte Soto",
+      "Acceso a información"
+    ],
+    "status": "Verificado",
+    "source_type": "Circular",
+    "medication": ""
+  },
+  {
+    "id": "supersalud-if-545-certificacion-deuda-tfu-20261221",
+    "date": "2026-12-18",
+    "published": "2026-12-21",
+    "category": "legislacion",
+    "authority": "Superintendencia de Salud",
+    "title": "Superintendencia regula certificación del pago total de deuda por Tabla Única de Factores de Isapres",
+    "summary": "La Circular IF 545 exige acreditar el pago íntegro de la deuda derivada de la Tabla Única de Factores mediante antecedentes contables, bancarios y financieros. El plazo de diez días hábiles para pronunciarse comienza al recibir la documentación completa; no existe certificación tácita.",
+    "implications": "El régimen financiero de excepción termina con la notificación de la resolución que certifica el pago total. Los saldos de excedentes pendientes de uso o cobro se incorporan a los indicadores legales de garantía, liquidez y patrimonio. La circular rige desde su notificación, no acredita pagos de una Isapre particular ni cambia las coberturas de salud.",
+    "url": "https://www.superdesalud.gob.cl/normativa/circular-if-n545-emision-18-12-2026/",
+    "additional_sources": [
+      "https://www.superdesalud.gob.cl/app/uploads/2026/12/circular-if-n-545-2026.pdf"
+    ],
+    "topics": [
+      "Isapres",
+      "Ley corta de Isapres",
+      "Solvencia",
+      "Fiscalización"
+    ],
+    "status": "Verificado",
+    "source_type": "Circular",
+    "medication": ""
+  },
+  {
     "id": "supersalud-if-14842-20261222",
     "date": "2026-12-21",
     "published": "2026-12-22",
@@ -73,14 +120,16 @@
     "authority": "Ministerio de Salud",
     "title": "Minsal informa nuevas medidas de vigilancia sanitaria por contaminación del Mapocho",
     "summary": "La ministra de Salud informó ante la Comisión de Salud del Senado el refuerzo de la vigilancia del agua potable, el muestreo de hortalizas y la notificación de cuadros gastrointestinales, enfermedades transmitidas por alimentos y dermatitis. El Ministerio informa tres sumarios sanitarios asociados a la emergencia y la suspensión del riego de hortalizas a ras de suelo.",
-    "implications": "La autoridad distingue el agua potable de red de las aguas del río y canales. La reapertura de las bocatomas de riego depende de la calidad del agua; esta comunicación no contiene el decreto firmado de alerta sanitaria ni los resultados individuales del muestreo. No modifica cobertura GES ni de tratamientos. La REX DGA RMS 2425 del 19/12 cita las resoluciones sanitarias 535 y 536: la segunda extendió la suspensión preventiva de riego con aguas potencialmente afectadas a todos los vegetales, incluidos frutales. La medida no equivale a un cierre de la red potable ni de venta de alimentos. La REX SMA 3473 del 19/12 dispuso detención temporal de extracción y metalurgia de cobre por 10 días, con excepciones de seguridad, control de contingencia y seguimiento; no acredita reinicio ni cumplimiento. La minuta técnica 12 de ACHIPIA del 22/12, basada en muestreo del 21/12, distingue resultados por canal y horario: el cadmio cumplió el criterio en cuatro canales evaluados, pero persistieron excedencias de manganeso y cobre. No acredita reapertura de bocatomas; siguen siendo necesarios los resultados de vegetales y suelos. El portal oficial Reporte Mapocho consigna que al 23/12 a las 10:00 (hora de Chile) seguían cerradas las 19 bocatomas de riego y que DGA llevaba 14 campañas de muestreo. El reporte también confirma la clausura temporal de la función productiva de Los Bronces por Sernageomin, distinta de la medida SMA; no contiene el acto administrativo firmado. Estos antecedentes no prueban reapertura ni modifican la distinción entre agua potable de red y agua de riego.",
+    "implications": "La autoridad distingue el agua potable de red de las aguas del río y canales. La reapertura de las bocatomas de riego depende de la calidad del agua; esta comunicación no contiene el decreto firmado de alerta sanitaria ni los resultados individuales del muestreo. No modifica cobertura GES ni de tratamientos. La REX DGA RMS 2425 del 19/12 cita las resoluciones sanitarias 535 y 536: la segunda extendió la suspensión preventiva de riego con aguas potencialmente afectadas a todos los vegetales, incluidos frutales. La medida no equivale a un cierre de la red potable ni de venta de alimentos. La REX SMA 3473 del 19/12 dispuso detención temporal de extracción y metalurgia de cobre por 10 días, con excepciones de seguridad, control de contingencia y seguimiento; no acredita reinicio ni cumplimiento. La minuta técnica 12 de ACHIPIA del 22/12, basada en muestreo del 21/12, distingue resultados por canal y horario: el cadmio cumplió el criterio en cuatro canales evaluados, pero persistieron excedencias de manganeso y cobre. No acredita reapertura de bocatomas; siguen siendo necesarios los resultados de vegetales y suelos. El portal oficial Reporte Mapocho consigna que al 23/12 a las 10:00 (hora de Chile) seguían cerradas las 19 bocatomas de riego y que DGA llevaba 14 campañas de muestreo. El reporte también confirma la clausura temporal de la función productiva de Los Bronces por Sernageomin, distinta de la medida SMA; no contiene el acto administrativo firmado. Estos antecedentes no prueban reapertura ni modifican la distinción entre agua potable de red y agua de riego. La resolución SMA del 23/12 que rechazó la solicitud de aclaración de la suspensión cita expresamente la REX Sernageomin 2693/2026, que ordena detener la producción desde su notificación, con excepciones de control de la contingencia y manejo de aguas. SMA requiere informar, en un día hábil, alternativas de disposición de PLS para reducir el flujo hacia neutralización y clarificación. No se verificó la notificación de la medida Sernageomin ni una reapertura de bocatomas.",
     "url": "https://www.minsal.cl/ministra-chomali-reitera-que-el-agua-potable-de-la-rm-es-segura-para-el-consumo-al-igual-que-los-alimentos-pese-a-la-emergencia-ambiental-en-el-mapocho/",
     "additional_sources": [
       "https://tramitacion.senado.cl/appsenado/index.php?ac=ultimas_sesiones&mo=comisiones",
       "https://dga.mop.gob.cl/uploads/sites/13/2026/12/Res-ex-2425-1.pdf#page=2",
       "https://snifa.sma.gob.cl/General/Descargar/2070300009403#page=6",
       "https://www.achipia.gob.cl/wp-content/uploads/2026/12/Minuta-Tecnica-de-Evaluacion-de-Riesgo-N%C2%B012-1.pdf",
-      "https://www.gob.cl/reportemapocho/"
+      "https://www.gob.cl/reportemapocho/",
+      "https://snifa.sma.gob.cl/General/Descargar/2070700009420#page=4",
+      "https://snifa.sma.gob.cl/General/Descargar/2070700009420#page=8"
     ],
     "topics": [
       "Alerta sanitaria",
