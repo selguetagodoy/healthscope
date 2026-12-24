@@ -1,5 +1,60 @@
 [
   {
+    "id": "do-ley-21866-reajuste-salud-aps-20261224",
+    "date": "2026-12-24",
+    "published": "2026-12-24",
+    "category": "legislacion",
+    "authority": "Ministerio de Hacienda",
+    "title": "Ley de reajuste actualiza asignación de calidad de trato y aportes complementarios de atención primaria municipal",
+    "summary": "La Ley 21.866, publicada en la edición extraordinaria del Diario Oficial, incluye desde el 1 de enero de 2027 el aumento de la asignación por calidad de trato de la Ley 20.645 (artículos 18 y 19), de CLP 24.707.147.000 a CLP 26.507.147.000, y desplaza a 2028 el inicio de su fórmula de reajuste anual. El artículo 57 actualiza para enero-diciembre 2027 los aportes mensuales complementarios de APS municipal del DFL 3/2025 de Hacienda, asociados a cotizaciones de la Ley 21.735: máximo CLP 27.238.963.015 para comunas urbanas y rurales y CLP 239.824.741 para comunas costo fijo.",
+    "implications": "La asignación premia mejoras del trato al usuario de establecimientos municipales y se financia en el primer año con cargo a Salud y, si falta, Tesoro Público. Los aportes complementarios se vinculan a nuevas cotizaciones previsionales; no constituyen un nuevo monto del aporte per cápita de APS. Estas disposiciones no modifican la cobertura de medicamentos, GES ni Ley Ricarte Soto.",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/24/44632-B/01/2924757.pdf#page=8",
+    "additional_sources": [
+      "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/24/44632-B/01/2924757.pdf#page=18",
+      "https://www.bcn.cl/leychile/navegar?idNorma=1046749&idParte=9319358&idVersion=2026-01-01",
+      "https://www.bcn.cl/leychile/navegar?idNorma=1217807"
+    ],
+    "topics": [
+      "Atención Primaria",
+      "Financiamiento",
+      "Salud municipal",
+      "Reajuste sector público"
+    ],
+    "status": "Verificado",
+    "source_type": "Diario Oficial",
+    "medication": "",
+    "cve": "2924757"
+  },
+  {
+    "id": "cenabast-factor-viii-humano-621-1213-lr26",
+    "date": "2026-12-21",
+    "published": "2026-12-21",
+    "category": "compras",
+    "authority": "Cenabast · Mercado Público",
+    "title": "Cenabast abre licitación de factor VIII humano en kits de 250, 500 y 1.000 UI",
+    "summary": "El proceso 621-1213-LR26 (compra 1000023514), publicado el 21/12 a las 15:39, consta como Publicada en Mercado Público. Identifica factor VIII humano de 250 UI (100000614), 500 UI (100000615) y 1.000 UI (100000613). Preguntas hasta 31/12 17:30; respuestas 06/01/2027 17:30; cierre 20/01/2027 16:00, apertura prevista 16:01 y adjudicación referencial 20/04/2027 17:30 (hora de Chile).",
+    "implications": "Es un llamado de adquisición de factor VIII humano, distinto del proceso de factor VIII recombinante 621-1112-LR26 y del de factor IX 621-1153-LR26. El índice público de licitaciones reporta monto estimado CLP 1.794.195.160; la ficha oficial informa una garantía de seriedad por CLP 17.941.952 equivalente al 1% del monto bruto estimado. No consta adjudicación ni cantidades específicas por presentación en los datos recuperados, ni cambio de cobertura o indicación terapéutica.",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=621-1213-LR26",
+    "additional_sources": [
+      "https://www.todolicitaciones.cl/licitacion/621-1213-LR26"
+    ],
+    "topics": [
+      "Hemofilia",
+      "Factor VIII",
+      "Cenabast",
+      "621-1213-LR26",
+      "Licitaciones"
+    ],
+    "status": "Verificado",
+    "source_type": "Mercado Público e índice de licitaciones",
+    "medication": "Factor VIII humano",
+    "metric": {
+      "value": "CLP 1.794.195.160",
+      "unit": "monto estimado",
+      "qualification": "Índice de licitaciones; garantía de ficha oficial consistente con 1% estimado"
+    }
+  },
+  {
     "id": "supersalud-if-548-derechos-beneficios-20261223",
     "date": "2026-12-22",
     "published": "2026-12-23",
@@ -119,8 +174,8 @@
     "category": "legislacion",
     "authority": "Ministerio de Salud",
     "title": "Minsal informa nuevas medidas de vigilancia sanitaria por contaminación del Mapocho",
-    "summary": "La ministra de Salud informó ante la Comisión de Salud del Senado el refuerzo de la vigilancia del agua potable, el muestreo de hortalizas y la notificación de cuadros gastrointestinales, enfermedades transmitidas por alimentos y dermatitis. El Ministerio informa tres sumarios sanitarios asociados a la emergencia y la suspensión del riego de hortalizas a ras de suelo.",
-    "implications": "La autoridad distingue el agua potable de red de las aguas del río y canales. La reapertura de las bocatomas de riego depende de la calidad del agua; esta comunicación no contiene el decreto firmado de alerta sanitaria ni los resultados individuales del muestreo. No modifica cobertura GES ni de tratamientos. La REX DGA RMS 2425 del 19/12 cita las resoluciones sanitarias 535 y 536: la segunda extendió la suspensión preventiva de riego con aguas potencialmente afectadas a todos los vegetales, incluidos frutales. La medida no equivale a un cierre de la red potable ni de venta de alimentos. La REX SMA 3473 del 19/12 dispuso detención temporal de extracción y metalurgia de cobre por 10 días, con excepciones de seguridad, control de contingencia y seguimiento; no acredita reinicio ni cumplimiento. La minuta técnica 12 de ACHIPIA del 22/12, basada en muestreo del 21/12, distingue resultados por canal y horario: el cadmio cumplió el criterio en cuatro canales evaluados, pero persistieron excedencias de manganeso y cobre. No acredita reapertura de bocatomas; siguen siendo necesarios los resultados de vegetales y suelos. El portal oficial Reporte Mapocho consigna que al 23/12 a las 10:00 (hora de Chile) seguían cerradas las 19 bocatomas de riego y que DGA llevaba 14 campañas de muestreo. El reporte también confirma la clausura temporal de la función productiva de Los Bronces por Sernageomin, distinta de la medida SMA; no contiene el acto administrativo firmado. Estos antecedentes no prueban reapertura ni modifican la distinción entre agua potable de red y agua de riego. La resolución SMA del 23/12 que rechazó la solicitud de aclaración de la suspensión cita expresamente la REX Sernageomin 2693/2026, que ordena detener la producción desde su notificación, con excepciones de control de la contingencia y manejo de aguas. SMA requiere informar, en un día hábil, alternativas de disposición de PLS para reducir el flujo hacia neutralización y clarificación. No se verificó la notificación de la medida Sernageomin ni una reapertura de bocatomas.",
+    "summary": "La ministra de Salud informó ante la Comisión de Salud del Senado el refuerzo de la vigilancia del agua potable, el muestreo de hortalizas y la notificación de cuadros gastrointestinales, enfermedades transmitidas por alimentos y dermatitis. El Ministerio informa tres sumarios sanitarios asociados a la emergencia y la suspensión del riego de hortalizas a ras de suelo. El 24/12 Salud autorizó la reapertura de Mallarauco y anunció una medida preventiva acotada a lechugas regadas por surcos con agua de la cuenca.",
+    "implications": "La autoridad distingue el agua potable de red de las aguas del río y canales. La reapertura de las bocatomas de riego depende de la calidad del agua; esta comunicación no contiene el decreto firmado de alerta sanitaria ni los resultados individuales del muestreo. No modifica cobertura GES ni de tratamientos. La REX DGA RMS 2425 del 19/12 cita las resoluciones sanitarias 535 y 536: la segunda extendió la suspensión preventiva de riego con aguas potencialmente afectadas a todos los vegetales, incluidos frutales. La medida no equivale a un cierre de la red potable ni de venta de alimentos. La REX SMA 3473 del 19/12 dispuso detención temporal de extracción y metalurgia de cobre por 10 días, con excepciones de seguridad, control de contingencia y seguimiento; no acredita reinicio ni cumplimiento. La minuta técnica 12 de ACHIPIA del 22/12, basada en muestreo del 21/12, distingue resultados por canal y horario: la excedencia observada de cadmio en agua de riego fue el 20/12 y no se repitió en las dos rondas del 21/12; en Las Mercedes, 0,00428 y 0,00303 mg/L (límite 0,01). Persistieron excedencias de manganeso y cobre. No equivale a resultados de vegetales o suelos. El portal oficial Reporte Mapocho consigna que al 23/12 a las 10:00 (hora de Chile) seguían cerradas las 19 bocatomas de riego y que DGA llevaba 14 campañas de muestreo. El reporte también confirma la clausura temporal de la función productiva de Los Bronces por Sernageomin, distinta de la medida SMA; no contiene el acto administrativo firmado. Estos antecedentes del 23/12 no modifican la distinción entre agua potable de red y agua de riego. La resolución SMA del 23/12 que rechazó la solicitud de aclaración de la suspensión cita expresamente la REX Sernageomin 2693/2026, que ordena detener la producción desde su notificación, con excepciones de control de la contingencia y manejo de aguas. SMA requiere informar, en un día hábil, alternativas de disposición de PLS para reducir el flujo hacia neutralización y clarificación. No se verificó la notificación de la medida Sernageomin. Actualización 24/12: Minsal autorizó reabrir exclusivamente la bocatoma de Mallarauco tras cuatro días de mediciones bajo la norma de riego; no consta reapertura general ni ejecución física. Anunció solicitar a agricultores que no comercialicen lechugas regadas por surcos con aguas de la cuenca del Mapocho. Una de 12 muestras del 11/12 (resultados recibidos el 23/12) mostró cobre sobre lo esperado, sin atribución causal confirmada; ACHIPIA calificó el riesgo de consumo observado como insignificante. La recomendación no se extiende a otros cultivos ni a lechugas de pozo o hidropónicas. Minsal reiteró seguridad del agua potable distribuida y ausencia de pacientes notificados con síntomas compatibles con intoxicación aguda atribuible al consumo de alimentos con exceso de cobre. No se recuperó acto específico que formalice la medida comercial. Gobierno informó que SMA constató ausencia de descargas al momento de inspeccionar el 24/12, tras pequeños remanentes del 23/12: la emergencia continúa. La paralización ambiental SMA rige hasta el 28/12 según el parte oficial y una prórroga requiere autorización judicial; se distingue de la clausura minera por Sernageomin y de los 15 días hábiles comunicados por Anglo American desde el 24/12. Gobierno informó presentación de nueva querella por Ley de Seguridad del Estado, no acredita admisibilidad ni responsabilidad penal.",
     "url": "https://www.minsal.cl/ministra-chomali-reitera-que-el-agua-potable-de-la-rm-es-segura-para-el-consumo-al-igual-que-los-alimentos-pese-a-la-emergencia-ambiental-en-el-mapocho/",
     "additional_sources": [
       "https://tramitacion.senado.cl/appsenado/index.php?ac=ultimas_sesiones&mo=comisiones",
@@ -129,7 +184,10 @@
       "https://www.achipia.gob.cl/wp-content/uploads/2026/12/Minuta-Tecnica-de-Evaluacion-de-Riesgo-N%C2%B012-1.pdf",
       "https://www.gob.cl/reportemapocho/",
       "https://snifa.sma.gob.cl/General/Descargar/2070700009420#page=4",
-      "https://snifa.sma.gob.cl/General/Descargar/2070700009420#page=8"
+      "https://snifa.sma.gob.cl/General/Descargar/2070700009420#page=8",
+      "https://www.minsal.cl/minsal-prohibe-venta-de-lechugas-regadas-con-agua-del-rio-mapocho-como-medida-preventiva-y-autoriza-la-apertura-de-la-bocatoma-mallarauco/",
+      "https://www.gob.cl/noticias/los-bronces-gobierno-presenta-querella-contra-anglo-american-y-o/",
+      "https://www.angloamerican.com/media/press-releases/2026/24-12-2026"
     ],
     "topics": [
       "Alerta sanitaria",
