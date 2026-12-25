@@ -137,10 +137,11 @@
     "authority": "Cenabast",
     "title": "Cenabast responde al Congreso sobre abastecimiento de vitaminas y enzimas para fibrosis quística",
     "summary": "En respuesta al oficio 31090, Cenabast informa un mandato de Fonasa de julio de 2025 por 3.000 unidades de DEKAS, distribución de 1.488 frascos entre junio de 2025 y mayo de 2026 y 143 en junio de 2026. Tras incumplimiento del proveedor se puso término al contrato mediante Resolución 2944 del 31 de agosto. Otros procesos no prosperaron por precio, falta de stock o invalidación técnica; el proceso 621-368-SC26 y otro de intermediación estaban en validación técnica según la respuesta.",
-    "implications": "La institución informa contratos de pancreolipasa por 27.950 cajas hasta diciembre de 2026 y 22.500 desde enero de 2027, además de licitación 621-1059-LR26. Son antecedentes de compras y distribución informada por Cenabast, no acreditan continuidad terapéutica individual ni equivalencia clínica. La respuesta no modifica garantías GES ni acceso a moduladores CFTR. Los períodos y productos informados no deben equipararse automáticamente con otros recuentos de solicitudes o despachos.",
+    "implications": "La institución informa contratos de pancreolipasa por 27.950 cajas hasta diciembre de 2026 y 22.500 desde enero de 2027, además de licitación 621-1059-LR26, que corresponde a pancreolipasa 25.000 U.F. Eur. cápsulas (código 100001124, compra 1000023389), no a multivitamínicos ni a factores de coagulación. La ficha consultada el 25/12 registra 600.000 unidades requeridas, estado Cerrada, cierre efectivo 11/12/2026 a las 16:00 y adjudicación referencial 19/02/2027 a las 17:30; no acredita adjudicación ni entrega. Son antecedentes de compras y distribución informada por Cenabast, no acreditan continuidad terapéutica individual ni equivalencia clínica. La respuesta no modifica garantías GES ni acceso a moduladores CFTR. Los períodos y productos informados no deben equipararse automáticamente con otros recuentos de solicitudes o despachos.",
     "url": "https://www.camara.cl/verdoc.aspx?prmID=183593&prmTIPO=OFICIO_FISCALIZACION_RESPUESTA",
     "additional_sources": [
-      "https://www.camara.cl/fiscalizacion/oficios_fiscalizacion/detalle_oficio.aspx?prmIdOficio=345574"
+      "https://www.camara.cl/fiscalizacion/oficios_fiscalizacion/detalle_oficio.aspx?prmIdOficio=345574",
+      "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=621-1059-LR26"
     ],
     "topics": [
       "Fibrosis quística",
@@ -275,7 +276,7 @@
     ]
   },
   {
-    "date": "2026-12-17",
+    "date": "2026-11-24",
     "published": "2026-12-17",
     "category": "legislacion",
     "medication": "",
@@ -284,7 +285,7 @@
     "id": "do-isp-farmacovigilancia-e5889-20261217",
     "authority": "Instituto de Salud Pública",
     "title": "ISP actualiza los plazos y el canal de notificación de reacciones adversas a medicamentos",
-    "summary": "La Resolución Exenta E 5.889 establece para titulares de registros o autorizaciones sanitarias la notificación vía SVI de las sospechas ocurridas en Chile: 15 días corridos desde que el titular conoce el caso si es serio, inesperado o involucra un medicamento introducido hace menos de cinco años; 30 días corridos en los demás casos.",
+    "summary": "La Resolución Exenta E 5.889, dictada el 24/11 y publicada en el Diario Oficial el 17/12, establece para titulares de registros o autorizaciones sanitarias la notificación vía SVI de las sospechas ocurridas en Chile: 15 días corridos desde que el titular conoce el caso si es serio, inesperado o involucra un medicamento introducido hace menos de cinco años; 30 días corridos en los demás casos.",
     "implications": "El informe mensual TRS debe remitirse por SVI en los primeros cinco días hábiles del mes siguiente, incluso con cero casos. Rige una vez cumplidos 30 días corridos desde su publicación. No cambia la cobertura ni la indicación de tratamientos.",
     "topics": [
       "Farmacovigilancia",
@@ -1173,7 +1174,7 @@
     "category": "farmaceutico",
     "authority": "ISP · ANAMED",
     "title": "Resolución E5978: ISP modifica folletos de medicamentos con oxaliplatino",
-    "summary": "El registro oficial del ISP identifica la resolución E5978, de fecha 27 de noviembre, sobre modificación de información para profesionales y pacientes de productos que contienen oxaliplatino. La fecha corresponde al acto informado por el registro.",
+    "summary": "La Resolución Exenta E 5.978, dictada el 27/11 y publicada en el Diario Oficial el 16/12, modifica la información para profesionales y pacientes de productos farmacéuticos que contienen oxaliplatino.",
     "implications": "Relevante para titulares de registros y farmacovigilancia oncológica. Consultar la resolución para las instrucciones específicas.",
     "medication": "Oxaliplatino",
     "topics": [
@@ -1181,11 +1182,15 @@
       "Oncología",
       "Información de medicamentos"
     ],
-    "url": "https://ispch.cl/wp-content/uploads/resoluciones/37330_RES.EXTA.%20OXALIPLATINO.pdf",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/16/44625/01/2914793.pdf",
     "date": "2026-11-27",
-    "published": "2026-11-27",
+    "published": "2026-12-16",
     "status": "Verificado",
-    "source_type": "Fuente oficial"
+    "source_type": "Diario Oficial",
+    "additional_sources": [
+      "https://ispch.cl/wp-content/uploads/resoluciones/37330_RES.EXTA.%20OXALIPLATINO.pdf"
+    ],
+    "cve": "2914793"
   },
   {
     "status": "Verificado",
@@ -1685,11 +1690,11 @@
   {
     "id": "isp-re-e5878-metotrexato-2026-11-24",
     "date": "2026-11-24",
-    "published": "2026-11-24",
+    "published": "2026-12-17",
     "category": "farmaceutico",
     "authority": "Instituto de Salud Pública",
     "title": "ISP instruye actualizar folletos de productos que contienen metotrexato",
-    "summary": "La Resolución Exenta E5878, de 24 de noviembre de 2026, instruye actualizar la información al profesional y al paciente de los medicamentos que contienen metotrexato, según el índice oficial de resoluciones del ISP.",
+    "summary": "La Resolución Exenta E 5.878, dictada el 24/11 y publicada en el Diario Oficial el 17/12, instruye actualizar la información al profesional y al paciente de los medicamentos que contienen metotrexato.",
     "implications": "Los titulares de registro sanitario deben revisar el acto administrativo y sus exigencias específicas. La publicación no acredita cambios de cobertura o financiamiento.",
     "medication": "Metotrexato",
     "topics": [
@@ -1701,8 +1706,12 @@
       "Reumatología"
     ],
     "status": "Verificado",
-    "source_type": "Índice oficial de resoluciones",
-    "url": "https://www.ispch.cl/resoluciones/?%3Bpage=6&%3Bsort=asc&order=field_numero_value&pag=1&sort=asc"
+    "source_type": "Diario Oficial",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/17/44626/01/2917141.pdf",
+    "additional_sources": [
+      "https://www.ispch.cl/resoluciones/?%3Bpage=6&%3Bsort=asc&order=field_numero_value&pag=1&sort=asc"
+    ],
+    "cve": "2917141"
   },
   {
     "id": "isp-ram-esavi-base-2026-11-23",
