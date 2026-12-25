@@ -1,9 +1,9 @@
 {
-  "window_start": "2026-12-18",
-  "window_end": "2026-12-24",
-  "generated_at": "2026-12-24T21:14:38-03:00",
-  "last_monitor_at": "2026-12-25T00:13:38Z",
-  "extra_checked_at": "2026-12-24T21:14:38-03:00",
+  "window_start": "2026-12-19",
+  "window_end": "2026-12-25",
+  "generated_at": "2026-12-25T14:44:23-03:00",
+  "last_monitor_at": "2026-12-25T17:42:56Z",
+  "extra_checked_at": "2026-12-25T14:44:23-03:00",
   "legislative_tracker": {
     "updated": "2026-12-24",
     "projects": [
@@ -176,7 +176,7 @@
       "status": "Verificado",
       "summary": "El artículo 105 de la Ley 21.866, publicada en edición extraordinaria del Diario Oficial, encarga a Minsal definir mediante resolución fundada los criterios técnicos de cálculo de adquisiciones del Programa Nacional de Inmunizaciones (PNI) y procedimientos para registrar, controlar y justificar mermas. La Ley 21.866, publicada en la edición extraordinaria del Diario Oficial, incluye desde el 1 de enero de 2027 el aumento de la asignación por calidad de trato de la Ley 20.645 (artículos 18 y 19), de CLP 24.707.147.000 a CLP 26.507.147.000, y desplaza a 2028 el inicio de su fórmula de reajuste anual. El artículo 57 actualiza para enero-diciembre 2027 los aportes mensuales complementarios de APS municipal del DFL 3/2025 de Hacienda, asociados a cotizaciones de la Ley 21.735: máximo CLP 27.238.963.015 para comunas urbanas y rurales y CLP 239.824.741 para comunas costo fijo.",
       "implications": "La disposición del PNI no fija cantidades, precios, umbrales de mermas, vacunas nuevas ni fecha para la resolución de implementación. No equivale a una licitación, adjudicación o cambio del calendario de vacunación. El siguiente hito verificable será la resolución fundada. La asignación premia mejoras del trato al usuario de establecimientos municipales y se financia en el primer año con cargo a Salud y, si falta, Tesoro Público. Los aportes complementarios se vinculan a nuevas cotizaciones previsionales; no constituyen un nuevo monto del aporte per cápita de APS. Estas disposiciones no modifican la cobertura de medicamentos, GES ni Ley Ricarte Soto. Adicionalmente, el artículo 17 fija remuneraciones mínimas brutas mensuales para las categorías c–f de APS municipal de jornada completa, con reajustes desde 01/12/2026 y 01/09/2027; los artículos 58–59 complementan reglas de pago y financiamiento de los aportes.",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "supersalud-if-548-derechos-beneficios-20261223",
@@ -223,7 +223,7 @@
       "score": 15,
       "status": "Verificado",
       "summary": "En respuesta al oficio 31090, Cenabast informa un mandato de Fonasa de julio de 2025 por 3.000 unidades de DEKAS, distribución de 1.488 frascos entre junio de 2025 y mayo de 2026 y 143 en junio de 2026. Tras incumplimiento del proveedor se puso término al contrato mediante Resolución 2944 del 31 de agosto. Otros procesos no prosperaron por precio, falta de stock o invalidación técnica; el proceso 621-368-SC26 y otro de intermediación estaban en validación técnica según la respuesta.",
-      "implications": "La institución informa contratos de pancreolipasa por 27.950 cajas hasta diciembre de 2026 y 22.500 desde enero de 2027, además de licitación 621-1059-LR26. Son antecedentes de compras y distribución informada por Cenabast, no acreditan continuidad terapéutica individual ni equivalencia clínica. La respuesta no modifica garantías GES ni acceso a moduladores CFTR. Los períodos y productos informados no deben equipararse automáticamente con otros recuentos de solicitudes o despachos.",
+      "implications": "La institución informa contratos de pancreolipasa por 27.950 cajas hasta diciembre de 2026 y 22.500 desde enero de 2027, además de licitación 621-1059-LR26, que corresponde a pancreolipasa 25.000 U.F. Eur. cápsulas (código 100001124, compra 1000023389), no a multivitamínicos ni a factores de coagulación. La ficha consultada el 25/12 registra 600.000 unidades requeridas, estado Cerrada, cierre efectivo 11/12/2026 a las 16:00 y adjudicación referencial 19/02/2027 a las 17:30; no acredita adjudicación ni entrega. Son antecedentes de compras y distribución informada por Cenabast, no acreditan continuidad terapéutica individual ni equivalencia clínica. La respuesta no modifica garantías GES ni acceso a moduladores CFTR. Los períodos y productos informados no deben equipararse automáticamente con otros recuentos de solicitudes o despachos.",
       "new_since_previous": false
     },
     {
@@ -272,7 +272,7 @@
       "status": "Verificado",
       "summary": "El proceso 621-1213-LR26 (compra 1000023514), publicado el 21/12 a las 15:39, consta como Publicada en Mercado Público. Identifica factor VIII humano de 250 UI (100000614), 500 UI (100000615) y 1.000 UI (100000613). Preguntas hasta 31/12 17:30; respuestas 06/01/2027 17:30; cierre 20/01/2027 16:00, apertura prevista 16:01 y adjudicación referencial 20/04/2027 17:30 (hora de Chile).",
       "implications": "Es un llamado de adquisición de factor VIII humano, distinto del proceso de factor VIII recombinante 621-1112-LR26 y del de factor IX 621-1153-LR26. El índice público de licitaciones reporta monto estimado CLP 1.794.195.160; la ficha oficial informa una garantía de seriedad por CLP 17.941.952 equivalente al 1% del monto bruto estimado. No consta adjudicación ni cantidades específicas por presentación en los datos recuperados, ni cambio de cobertura o indicación terapéutica.",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "supersalud-if-545-certificacion-deuda-tfu-20261221",
@@ -305,22 +305,6 @@
       "summary": "La tabla oficial cita una sesión especial de 12:45 a 14:00 del 22 de diciembre, con invitación a las autoridades de Salud, Medio Ambiente, Agricultura, Minería, Obras Públicas y a las superintendencias competentes.",
       "implications": "Es una citación de fiscalización, no una decisión sanitaria ni un resultado de análisis. El Minsal anunció el 19 de diciembre que reforzaría el muestreo de agua, suelos y alimentos en la Región Metropolitana.",
       "new_since_previous": false
-    },
-    {
-      "id": "do-minsal-fonasa-mle-norma-267-20261218",
-      "published": "2026-12-18",
-      "title": "Minsal aprueba nueva norma técnica para aplicar el arancel de Libre Elección de Fonasa",
-      "authority": "Ministerio de Salud · Subsecretaría de Salud Pública",
-      "source_type": "Diario Oficial",
-      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/18/44627/01/2914300.pdf",
-      "topic": "Regulación y Congreso",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 2,
-      "status": "Verificado",
-      "summary": "El Decreto Exento N.º 75 aprueba la Norma Técnica General N.º 267. Reordena en 24 títulos las reglas de funcionamiento para prestadores inscritos, incluida la emisión de bonos, los programas de atención, el cobro y los registros de respaldo.",
-      "implications": "Rige desde el primer día hábil posterior a su publicación. Desde entonces queda sin efecto la Resolución Exenta N.º 277 de 2011. Es una norma sobre la aplicación del arancel de Libre Elección; no es una actualización del decreto GES ni una decisión de cobertura de la Ley Ricarte Soto.",
-      "new_since_previous": false
     }
   ],
   "candidates": [
@@ -348,38 +332,6 @@
       "source_type": "Prensa",
       "url": "https://portalredsalud.cl/2026/12/19/reportaje-emprendedoras-conectan-a-pacientes-con-quimicos-farmaceuticos-para-acompanar-sus-tratamientos",
       "topic": "Prensa especializada",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 0,
-      "status": "Pendiente de revisión",
-      "summary": "",
-      "implications": "",
-      "new_since_previous": false
-    },
-    {
-      "id": "actor-colmed-6e7221370bb8ac57ac",
-      "published": "2026-12-18",
-      "title": "Nuevas normas técnicas para la aplicación del arancel de Fonasa en Modalidad de Libre Elección",
-      "authority": "Colegio Médico de Chile",
-      "source_type": "Comunicado institucional",
-      "url": "https://www.colegiomedico.cl/nuevas-normas-tecnicas-para-la-aplicacion-del-arancel-de-fonasa-en-modalidad-de-libre-eleccion",
-      "topic": "Stakeholders",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 0,
-      "status": "Pendiente de revisión",
-      "summary": "",
-      "implications": "",
-      "new_since_previous": false
-    },
-    {
-      "id": "actor-colmed-b222cf67d941608933",
-      "published": "2026-12-18",
-      "title": "Hospital Clínico Magallanes requiere médicos especialistas",
-      "authority": "Colegio Médico de Chile",
-      "source_type": "Comunicado institucional",
-      "url": "https://www.colegiomedico.cl/hospital-clinico-magallanes-requiere-medicos-especialistas",
-      "topic": "Stakeholders",
       "vote_result": "",
       "vote_totals": "",
       "score": 0,
@@ -505,7 +457,7 @@
       "name": "Cooperativa",
       "url": "https://www.cooperativa.cl/noticias/site/tax/port/all/rss____1.xml",
       "status": "ok",
-      "items_seen": 5,
+      "items_seen": 4,
       "errors": []
     },
     {
@@ -572,13 +524,13 @@
       "url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php",
       "status": "ok",
       "dates_checked": [
+        "2026-12-25",
         "2026-12-24",
         "2026-12-23",
         "2026-12-22",
         "2026-12-21",
         "2026-12-20",
-        "2026-12-19",
-        "2026-12-18"
+        "2026-12-19"
       ],
       "errors": [],
       "items_seen": 0
@@ -636,10 +588,7 @@
     "cenabast-factor-viii-humano-621-1213-lr26",
     "supersalud-if-545-certificacion-deuda-tfu-20261221",
     "senado-sesion-especial-mapocho-alerta-sanitaria-20261222",
-    "do-minsal-fonasa-mle-norma-267-20261218",
     "media-portal-red-salud-f0359afb23c759e203",
-    "media-portal-red-salud-dab1d730a77b01e7f4",
-    "actor-colmed-6e7221370bb8ac57ac",
-    "actor-colmed-b222cf67d941608933"
+    "media-portal-red-salud-dab1d730a77b01e7f4"
   ]
 }
