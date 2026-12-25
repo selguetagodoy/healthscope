@@ -1,129 +1,9 @@
 {
-  "checked_at": "2026-12-24T14:43:35-03:00",
+  "checked_at": "2026-12-24T21:15:21-03:00",
   "source": "Gestor Público · índice de datos de ChileCompra",
   "scope": "Procesos abiertos de Cenabast y del rubro salud e insumos médicos indexados por Gestor Público; no equivale a todas las licitaciones nacionales ni acredita adjudicaciones.",
   "errors": [],
   "rows": [
-    {
-      "code": "1057500-84-L126",
-      "name": "Instrumental de podologia para caif",
-      "buyer": "Servicio de Salud Metropolitano Sur Oriente",
-      "amount": 4000000,
-      "close": "2026-12-24",
-      "close_text": "jue 24 dic · 15:00",
-      "category": "Prensas y herramientas especiales · Suministros e instrumentos para disección patológica · Taladros quirúrgicos de mano, escariadores, instrumentos de punzonar, accesorios y productos relacionados",
-      "url": "https://www.mercadopublico.cl/fichaLicitacion.html?idLicitacion=1057500-84-L126",
-      "source": "https://www.gestorpublico.cl/licitaciones-de/salud-e-insumos-medicos",
-      "snapshot": "2026-12-24"
-    },
-    {
-      "code": "2101-203-L126",
-      "name": "Insumos clinicos bodega 8",
-      "buyer": "Hospital Intercultural Kallvu Llanka.-",
-      "amount": 3780035,
-      "close": "2026-12-24",
-      "close_text": "jue 24 dic · 15:38",
-      "category": "Accesorios, catéteres y cánulas intravenosas y arteriales · Agentes dermatológicos · Agujas clínicas · Bougies quirúrgicos, sondas, obturadores y productos relacionados · Controles e indicadores de esterilización · Productos médicos para vacío y succión · Unidades de electrocardiografía (ECG) y productos relacionados · Vendas, vendajes y productos relacionados",
-      "url": "https://www.mercadopublico.cl/fichaLicitacion.html?idLicitacion=2101-203-L126",
-      "source": "https://www.gestorpublico.cl/licitaciones-de/salud-e-insumos-medicos",
-      "snapshot": "2026-12-24"
-    },
-    {
-      "code": "564162-194-L126",
-      "name": "26-nuevas tabiquerías y pavimentos laboratorio de producción de biomasa, edificio 817, vriic",
-      "buyer": "Universidad de Santiago de Chile",
-      "amount": 7212582,
-      "close": "2026-12-24",
-      "close_text": "jue 24 dic · 15:00",
-      "category": "Controles e indicadores de esterilización",
-      "url": "https://www.mercadopublico.cl/fichaLicitacion.html?idLicitacion=564162-194-L126",
-      "source": "https://www.gestorpublico.cl/licitaciones-de/salud-e-insumos-medicos",
-      "snapshot": "2026-12-24"
-    },
-    {
-      "code": "564162-196-L126",
-      "name": "Solicitud N° 95440 - Reactivos y material de laboratorio CC 112 / PS 1938",
-      "buyer": "Universidad de Santiago de Chile",
-      "amount": 2727123,
-      "close": "2026-12-24",
-      "close_text": "jue 24 dic · 15:00",
-      "category": "Reactivos de analizadores clínicos y diagnósticos · Tubos de ensayo",
-      "url": "https://www.mercadopublico.cl/fichaLicitacion.html?idLicitacion=564162-196-L126",
-      "source": "https://www.gestorpublico.cl/licitaciones-de/salud-e-insumos-medicos",
-      "snapshot": "2026-12-24"
-    },
-    {
-      "code": "621-1125-LR26",
-      "name": "Espironolactona 25 mg cmgg 1000023454",
-      "buyer": "Cenabast",
-      "amount": 4359146303,
-      "close": "2026-12-24",
-      "close_text": "jue 24 dic · 16:00",
-      "category": "Diuréticos",
-      "url": "https://www.mercadopublico.cl/fichaLicitacion.html?idLicitacion=621-1125-LR26",
-      "source": "https://www.gestorpublico.cl/licitaciones-organismo/cenabast",
-      "snapshot": "2026-12-24"
-    },
-    {
-      "code": "621-1126-LR26",
-      "name": "Lactul 65-667g100ml sol.oral fra 1 l. 1000023434",
-      "buyer": "Cenabast",
-      "amount": 2137911976,
-      "close": "2026-12-24",
-      "close_text": "jue 24 dic · 16:00",
-      "category": "Laxantes",
-      "url": "https://www.mercadopublico.cl/fichaLicitacion.html?idLicitacion=621-1126-LR26",
-      "source": "https://www.gestorpublico.cl/licitaciones-organismo/cenabast",
-      "snapshot": "2026-12-24"
-    },
-    {
-      "code": "621-1127-LR26",
-      "name": "Micofenolato 180 mg cm rec. enterico 1000023448",
-      "buyer": "Cenabast",
-      "amount": 978175177,
-      "close": "2026-12-24",
-      "close_text": "jue 24 dic · 16:00",
-      "category": "Inmunodepresores",
-      "url": "https://www.mercadopublico.cl/fichaLicitacion.html?idLicitacion=621-1127-LR26",
-      "source": "https://www.gestorpublico.cl/licitaciones-organismo/cenabast",
-      "snapshot": "2026-12-24"
-    },
-    {
-      "code": "621-1130-LP26",
-      "name": "Aciclovir 3% ungü oftal tupm 3 a 5g 1000023109",
-      "buyer": "Cenabast",
-      "amount": 306465621,
-      "close": "2026-12-24",
-      "close_text": "jue 24 dic · 16:00",
-      "category": "Medicamentos antivirales",
-      "url": "https://www.mercadopublico.cl/fichaLicitacion.html?idLicitacion=621-1130-LP26",
-      "source": "https://www.gestorpublico.cl/licitaciones-organismo/cenabast",
-      "snapshot": "2026-12-24"
-    },
-    {
-      "code": "621-1132-LP26",
-      "name": "Cateter intravenoso 14g x 45 a 57 mm 1000023467",
-      "buyer": "Cenabast",
-      "amount": 255400839,
-      "close": "2026-12-24",
-      "close_text": "jue 24 dic · 16:00",
-      "category": "Accesorios, catéteres y cánulas intravenosas y arteriales",
-      "url": "https://www.mercadopublico.cl/fichaLicitacion.html?idLicitacion=621-1132-LP26",
-      "source": "https://www.gestorpublico.cl/licitaciones-organismo/cenabast",
-      "snapshot": "2026-12-24"
-    },
-    {
-      "code": "621-1135-LE26",
-      "name": "Kit calcetin tobillo 24 a 26 cm 40 mmhg 1000023468",
-      "buyer": "Cenabast",
-      "amount": 61953809,
-      "close": "2026-12-24",
-      "close_text": "jue 24 dic · 16:00",
-      "category": "Vendas, vendajes y productos relacionados",
-      "url": "https://www.mercadopublico.cl/fichaLicitacion.html?idLicitacion=621-1135-LE26",
-      "source": "https://www.gestorpublico.cl/licitaciones-organismo/cenabast",
-      "snapshot": "2026-12-24"
-    },
     {
       "code": "1017312-23-LE26",
       "name": "Servicio de prestaciones médicas de imagenología para el sistema de salud naval en la comuna de san antonio",
@@ -1105,18 +985,6 @@
       "close_text": "lun 28 dic · 17:00",
       "category": "Evaluaciones de salud individuales",
       "url": "https://www.mercadopublico.cl/fichaLicitacion.html?idLicitacion=1523-168-LP26",
-      "source": "https://www.gestorpublico.cl/licitaciones-de/salud-e-insumos-medicos",
-      "snapshot": "2026-12-24"
-    },
-    {
-      "code": "1549-122-LE26",
-      "name": "Servicio de procedimientos litiasis urinaria",
-      "buyer": "Servicio de Salud Metropolitana Norte Hospital San Jose",
-      "amount": null,
-      "close": "2026-12-28",
-      "close_text": "lun 28 dic · 15:01",
-      "category": "Equipo quirúrgico, accesorios y productos relacionados",
-      "url": "https://www.mercadopublico.cl/fichaLicitacion.html?idLicitacion=1549-122-LE26",
       "source": "https://www.gestorpublico.cl/licitaciones-de/salud-e-insumos-medicos",
       "snapshot": "2026-12-24"
     },
@@ -2801,6 +2669,54 @@
       "snapshot": "2026-12-24"
     },
     {
+      "code": "621-1125-LR26",
+      "name": "Espironolactona 25 mg cmgg 1000023454",
+      "buyer": "Cenabast",
+      "amount": 4359146303,
+      "close": "2026-12-29",
+      "close_text": "mar 29 dic · 16:00",
+      "category": "Diuréticos",
+      "url": "https://www.mercadopublico.cl/fichaLicitacion.html?idLicitacion=621-1125-LR26",
+      "source": "https://www.gestorpublico.cl/licitaciones-organismo/cenabast",
+      "snapshot": "2026-12-24"
+    },
+    {
+      "code": "621-1126-LR26",
+      "name": "Lactul 65-667g100ml sol.oral fra 1 l. 1000023434",
+      "buyer": "Cenabast",
+      "amount": 2137911976,
+      "close": "2026-12-29",
+      "close_text": "mar 29 dic · 16:00",
+      "category": "Laxantes",
+      "url": "https://www.mercadopublico.cl/fichaLicitacion.html?idLicitacion=621-1126-LR26",
+      "source": "https://www.gestorpublico.cl/licitaciones-organismo/cenabast",
+      "snapshot": "2026-12-24"
+    },
+    {
+      "code": "621-1130-LP26",
+      "name": "Aciclovir 3% ungü oftal tupm 3 a 5g 1000023109",
+      "buyer": "Cenabast",
+      "amount": 306465621,
+      "close": "2026-12-29",
+      "close_text": "mar 29 dic · 16:00",
+      "category": "Medicamentos antivirales",
+      "url": "https://www.mercadopublico.cl/fichaLicitacion.html?idLicitacion=621-1130-LP26",
+      "source": "https://www.gestorpublico.cl/licitaciones-organismo/cenabast",
+      "snapshot": "2026-12-24"
+    },
+    {
+      "code": "621-1132-LP26",
+      "name": "Cateter intravenoso 14g x 45 a 57 mm 1000023467",
+      "buyer": "Cenabast",
+      "amount": 255400839,
+      "close": "2026-12-29",
+      "close_text": "mar 29 dic · 16:00",
+      "category": "Accesorios, catéteres y cánulas intravenosas y arteriales",
+      "url": "https://www.mercadopublico.cl/fichaLicitacion.html?idLicitacion=621-1132-LP26",
+      "source": "https://www.gestorpublico.cl/licitaciones-organismo/cenabast",
+      "snapshot": "2026-12-24"
+    },
+    {
       "code": "621-1138-LE26",
       "name": "Kit calcetin tobillo 26 a 28 cm 40 mmhg 1000023281",
       "buyer": "Cenabast",
@@ -3265,6 +3181,18 @@
       "close_text": "mié 30 dic · 16:00",
       "category": "Maquinaria para la industria farmacéutica",
       "url": "https://www.mercadopublico.cl/fichaLicitacion.html?idLicitacion=359-140-LP26",
+      "source": "https://www.gestorpublico.cl/licitaciones-de/salud-e-insumos-medicos",
+      "snapshot": "2026-12-24"
+    },
+    {
+      "code": "3996-71-L126",
+      "name": "Monitoreo Ambulatorio de Presión Arterial",
+      "buyer": "I Municipalidad de Coltauco",
+      "amount": 4500000,
+      "close": "2026-12-30",
+      "close_text": "mié 30 dic · 09:01",
+      "category": "Especialidades médicas",
+      "url": "https://www.mercadopublico.cl/fichaLicitacion.html?idLicitacion=3996-71-L126",
       "source": "https://www.gestorpublico.cl/licitaciones-de/salud-e-insumos-medicos",
       "snapshot": "2026-12-24"
     },
@@ -4013,6 +3941,18 @@
       "snapshot": "2026-12-24"
     },
     {
+      "code": "1057544-440-LP26",
+      "name": "Contratación de Servicios de Químicos Farmacéuticos Técnicos y Auxiliares para la Unidad de Farmacia del Hospital Las Higueras",
+      "buyer": "Servicio de Salud de Talcahuano Hospital",
+      "amount": 181000000,
+      "close": "2027-01-04",
+      "close_text": "lun 4 ene · 15:01",
+      "category": "Contratación de personal · Servicios de personal temporal",
+      "url": "https://www.mercadopublico.cl/fichaLicitacion.html?idLicitacion=1057544-440-LP26",
+      "source": "https://www.gestorpublico.cl/licitaciones-de/salud-e-insumos-medicos",
+      "snapshot": "2026-12-24"
+    },
+    {
       "code": "1057547-519-LP26",
       "name": "Convenio y suministro de insumos fijacion externa",
       "buyer": "Servicio de Salud Valdivia Hospital Base",
@@ -4405,6 +4345,18 @@
       "close_text": "lun 4 ene · 15:01",
       "category": "Ventiladores y accesorios de presión mecánica positiva",
       "url": "https://www.mercadopublico.cl/fichaLicitacion.html?idLicitacion=1549-116-LP26",
+      "source": "https://www.gestorpublico.cl/licitaciones-de/salud-e-insumos-medicos",
+      "snapshot": "2026-12-24"
+    },
+    {
+      "code": "1549-122-LE26",
+      "name": "Servicio de procedimientos litiasis urinaria",
+      "buyer": "Servicio de Salud Metropolitana Norte Hospital San Jose",
+      "amount": null,
+      "close": "2027-01-04",
+      "close_text": "lun 4 ene · 15:01",
+      "category": "Equipo quirúrgico, accesorios y productos relacionados",
+      "url": "https://www.mercadopublico.cl/fichaLicitacion.html?idLicitacion=1549-122-LE26",
       "source": "https://www.gestorpublico.cl/licitaciones-de/salud-e-insumos-medicos",
       "snapshot": "2026-12-24"
     },
@@ -4829,6 +4781,18 @@
       "snapshot": "2026-12-24"
     },
     {
+      "code": "2852-82-LE26",
+      "name": "Servicio de monitoreo programa lago sin huella",
+      "buyer": "I Municipalidad de Puerto Varas",
+      "amount": null,
+      "close": "2027-01-04",
+      "close_text": "lun 4 ene · 15:56",
+      "category": "Equipo de toma de muestras",
+      "url": "https://www.mercadopublico.cl/fichaLicitacion.html?idLicitacion=2852-82-LE26",
+      "source": "https://www.gestorpublico.cl/licitaciones-de/salud-e-insumos-medicos",
+      "snapshot": "2026-12-24"
+    },
+    {
       "code": "3191-133-LE26",
       "name": "Le ins3 adquisición de insumos clínicos",
       "buyer": "Direccion de Abastecimiento de la Armada",
@@ -5077,6 +5041,18 @@
       "close_text": "lun 4 ene · 17:00",
       "category": "Sistemas y dispositivos de terapia de entrega de oxígeno",
       "url": "https://www.mercadopublico.cl/fichaLicitacion.html?idLicitacion=5153-34-LE26",
+      "source": "https://www.gestorpublico.cl/licitaciones-de/salud-e-insumos-medicos",
+      "snapshot": "2026-12-24"
+    },
+    {
+      "code": "522-42-LE26",
+      "name": "Adquisición atenciones de enfermería PSCV",
+      "buyer": "Hospital de Litueche",
+      "amount": 18480000,
+      "close": "2027-01-04",
+      "close_text": "lun 4 ene · 15:01",
+      "category": "Prevención y control de enfermedades no contagiosas",
+      "url": "https://www.mercadopublico.cl/fichaLicitacion.html?idLicitacion=522-42-LE26",
       "source": "https://www.gestorpublico.cl/licitaciones-de/salud-e-insumos-medicos",
       "snapshot": "2026-12-24"
     },
@@ -5957,6 +5933,18 @@
       "snapshot": "2026-12-24"
     },
     {
+      "code": "1464-75-LE26",
+      "name": "Servicio de apoyo imagenes diagnosticas rx",
+      "buyer": "Servicio de Salud del Maule Hospital de Parral",
+      "amount": null,
+      "close": "2027-01-06",
+      "close_text": "mié 6 ene · 15:30",
+      "category": "Laboratorios clínicos",
+      "url": "https://www.mercadopublico.cl/fichaLicitacion.html?idLicitacion=1464-75-LE26",
+      "source": "https://www.gestorpublico.cl/licitaciones-de/salud-e-insumos-medicos",
+      "snapshot": "2026-12-24"
+    },
+    {
       "code": "1514-169-LP26",
       "name": "“arriendo de set de motores traumatológicos para el hospital de castro”",
       "buyer": "Servicio de Salud Chiloe",
@@ -6113,6 +6101,18 @@
       "snapshot": "2026-12-24"
     },
     {
+      "code": "363-6-LE26",
+      "name": "Convenio suministro de bajadas de suero y alimenta",
+      "buyer": "Servicio de Salud del Maule Hospital de Molina",
+      "amount": null,
+      "close": "2027-01-06",
+      "close_text": "mié 6 ene · 10:00",
+      "category": "Tuberías, juegos de administración y productos relacionados intravenosos y arteriales",
+      "url": "https://www.mercadopublico.cl/fichaLicitacion.html?idLicitacion=363-6-LE26",
+      "source": "https://www.gestorpublico.cl/licitaciones-de/salud-e-insumos-medicos",
+      "snapshot": "2026-12-24"
+    },
+    {
       "code": "4403-11-LE26",
       "name": "Contrato de suministro para adquirir premios reconocimientos y otros para actividades municipales año 2027",
       "buyer": "I Municipalidad de Dalcahue",
@@ -6121,6 +6121,18 @@
       "close_text": "mié 6 ene · 15:00",
       "category": "Abrigos y chaquetas · Accesorios de música y danza · Accesorios para deportes · Aparatos de baño domésticos · Artículos de baño y cuerpo · Batería de cocina doméstica · Bebidas alcohólicas · Cofres, armarios y baúles para almacenaje · Componentes y accesorios para embarcaciones · Construcciones deportivas y sanitarias · Cristalería de uso doméstico · Cubertería y cuchillería de uso doméstico · Dispositivos de comunicación personal · Distribuidores automáticos de comida y bebida · Electrodomésticos para cocina · Embarcaciones de rescate y salvataje · Enmarcado de cuadro · Equipo de hemodiálisis extracorpórea y suministros · Equipos audiovisuales y de electrónica menor · Equipos de gimnasia · Equipos para deportes de pista · Equipos para deportes de raqueta y pista · Equipos para deportes en cancha · Equipos para educación física · Equipos y accesorios para windsurf y natación · Equipos y juegos de mesa · Equipos y juegos de tiro al blanco · Equipos y suministros para piscinas y spa · Equipos y suministros para seguridad en el mar, lagos, ríos y piscinas · Etiquetado · Fibras · Instrumentos de metal · Jaleas, gelatinas, mermeladas, pastas de untar, dulces y conservas de frutas · Juegos · Maletas · Mantelerías de cocina, de mesa y accesorios · Maquinaria agrícola para preparación del suelo · Máquinas y accesorios para suelos · Materiales de proyecto multicultural y accesorios · Medias, calcetines, pantys y mallas · Otros electrodomésticos · Piezas y accesorios de relojes de pulsera, pared o pie · Piezas y accesorios para equipos de calefacción · Platos, utensilios para servir y recipientes para almacenar · Premios · Prendas de deporte · Productos de caza · Refrigeradores industriales · Relojes de pulsera o bolsillo · Ropa de cama · Seguridad y protección para embalaje · Subproductos de silvicultura · Suministros y accesorios de grabados · Suministros y equipos de odontología cosmética · Tejidos especiales · Vajilla y servicio de mesa · Vehículos a pedal",
       "url": "https://www.mercadopublico.cl/fichaLicitacion.html?idLicitacion=4403-11-LE26",
+      "source": "https://www.gestorpublico.cl/licitaciones-de/salud-e-insumos-medicos",
+      "snapshot": "2026-12-24"
+    },
+    {
+      "code": "539119-111-LE26",
+      "name": "Adquisición dedesfibriladores externos automáticos dea portátiles modo adulto y pediátrico integrado para diferentes comisiones administrativas de la dirección de bienestar de carabineros",
+      "buyer": "Direccion de Logistica de Carabineros",
+      "amount": 38234700,
+      "close": "2027-01-06",
+      "close_text": "mié 6 ene · 16:00",
+      "category": "Productos de resucitación de emergencia",
+      "url": "https://www.mercadopublico.cl/fichaLicitacion.html?idLicitacion=539119-111-LE26",
       "source": "https://www.gestorpublico.cl/licitaciones-de/salud-e-insumos-medicos",
       "snapshot": "2026-12-24"
     },
@@ -6229,6 +6241,18 @@
       "close_text": "jue 7 ene · 17:00",
       "category": "Suministros y equipos para terapia vascular y de compresión",
       "url": "https://www.mercadopublico.cl/fichaLicitacion.html?idLicitacion=1057417-202-LR26",
+      "source": "https://www.gestorpublico.cl/licitaciones-de/salud-e-insumos-medicos",
+      "snapshot": "2026-12-24"
+    },
+    {
+      "code": "1057509-495-LP26",
+      "name": "“ADQUISICIÓN DE TEXTILES Y VESTUARIO PARA LA PUESTA EN MARCHA DEL HOSPITAL REGIONAL DE ÑUBLE” brd",
+      "buyer": "Hospital Clinico Herminda Martin",
+      "amount": 241679183,
+      "close": "2027-01-07",
+      "close_text": "jue 7 ene · 09:00",
+      "category": "Prendas textiles quirúrgicas",
+      "url": "https://www.mercadopublico.cl/fichaLicitacion.html?idLicitacion=1057509-495-LP26",
       "source": "https://www.gestorpublico.cl/licitaciones-de/salud-e-insumos-medicos",
       "snapshot": "2026-12-24"
     },
@@ -7637,6 +7661,18 @@
       "snapshot": "2026-12-24"
     },
     {
+      "code": "1069417-41-LP26",
+      "name": "Insumos para el servicio de urgencias de alta resolución S.A.R. - disamu.",
+      "buyer": "I Municipalidad de Chillan",
+      "amount": 130000000,
+      "close": "2027-01-13",
+      "close_text": "mié 13 ene · 12:00",
+      "category": "Laboratorios clínicos",
+      "url": "https://www.mercadopublico.cl/fichaLicitacion.html?idLicitacion=1069417-41-LP26",
+      "source": "https://www.gestorpublico.cl/licitaciones-de/salud-e-insumos-medicos",
+      "snapshot": "2026-12-24"
+    },
+    {
       "code": "1537592-28-LE26",
       "name": "Metro - licitación pública abierta - adquisición de suministros y equipamiento para mantenimiento y apoyo operacional - 20020163 - 20020164 - 20020165 - otras - cotmlbv027",
       "buyer": "Empresa de Transporte de Pasajeros Metro S a",
@@ -8333,6 +8369,18 @@
       "snapshot": "2026-12-24"
     },
     {
+      "code": "1799-8-LP26",
+      "name": "Servicio atención médica en las áreas de ssmm",
+      "buyer": "Junta Nacional de Auxilio Escolar y Beca",
+      "amount": 281600000,
+      "close": "2027-01-19",
+      "close_text": "mar 19 ene · 15:00",
+      "category": "Ambulatorios",
+      "url": "https://www.mercadopublico.cl/fichaLicitacion.html?idLicitacion=1799-8-LP26",
+      "source": "https://www.gestorpublico.cl/licitaciones-de/salud-e-insumos-medicos",
+      "snapshot": "2026-12-24"
+    },
+    {
       "code": "2490-123-LP26",
       "name": "Programa comunal de prevención del consumo de alcohol y otras sustancias",
       "buyer": "I Municipalidad de Providencia",
@@ -8777,6 +8825,18 @@
       "snapshot": "2026-12-24"
     },
     {
+      "code": "2405-183-LP26",
+      "name": "Ctto Suministros Ayuda Social",
+      "buyer": "I Municipalidad de Iquique",
+      "amount": 120000000,
+      "close": "2027-01-22",
+      "close_text": "vie 22 ene · 09:00",
+      "category": "Artículos de ayuda para desplazamiento de discapacitados · Artículos de ayuda para el baño de discapacitados · Artículos para transporte de paciente · Asientos y taburetes clínicos y productos relacionados · Camas para pacientes y accesorios · Especialidades médicas · Juegos de instrumentos, sistemas y bandejas quirúrgicos · Palanganas y bacinillas de cama y orinales y equipos de ingreso · Productos de entrenamiento para caminar · Productos de terapia y evaluación sensorial, perceptual, cognitiva y de desteridad · Productos ortopédicos blandos para la extremidad inferior · Ropa de hospital",
+      "url": "https://www.mercadopublico.cl/fichaLicitacion.html?idLicitacion=2405-183-LP26",
+      "source": "https://www.gestorpublico.cl/licitaciones-de/salud-e-insumos-medicos",
+      "snapshot": "2026-12-24"
+    },
+    {
       "code": "608-261-LR26",
       "name": "Lpa - adquisicion eritropoyetina alfa 4000 ui jgp",
       "buyer": "Hospital Dr Gustavo Fricke de Vina del Mar",
@@ -8909,6 +8969,18 @@
       "snapshot": "2026-12-24"
     },
     {
+      "code": "1057544-438-LR26",
+      "name": "Compra por Suministro de Insumos Clínicos para terapia ECMO RespiratorioHanta",
+      "buyer": "Servicio de Salud de Talcahuano Hospital",
+      "amount": 590000000,
+      "close": "2027-01-25",
+      "close_text": "lun 25 ene · 15:00",
+      "category": "Accesorios, catéteres y cánulas intravenosas y arteriales · Equipo de perfusión de corazón abierto, monitores, accesorios y productos relacionados · Insertadores, extractores quirúrgicos y productos relacionados",
+      "url": "https://www.mercadopublico.cl/fichaLicitacion.html?idLicitacion=1057544-438-LR26",
+      "source": "https://www.gestorpublico.cl/licitaciones-de/salud-e-insumos-medicos",
+      "snapshot": "2026-12-24"
+    },
+    {
       "code": "1057547-541-LR26",
       "name": "Conv. insumos con comodato equipo análisis orina",
       "buyer": "Servicio de Salud Valdivia Hospital Base",
@@ -8953,6 +9025,18 @@
       "close_text": "lun 25 ene · 15:35",
       "category": "Fármacos anestésicos, complementos relacionados y analépticos · Simpatomiméticos o adrenérgicos",
       "url": "https://www.mercadopublico.cl/fichaLicitacion.html?idLicitacion=2115-43-LP26",
+      "source": "https://www.gestorpublico.cl/licitaciones-de/salud-e-insumos-medicos",
+      "snapshot": "2026-12-24"
+    },
+    {
+      "code": "425-94-LR26",
+      "name": "Servicio de traducción en línea para Tribunales",
+      "buyer": "Corp Administrativa del Poder Judicial",
+      "amount": null,
+      "close": "2027-01-25",
+      "close_text": "lun 25 ene · 16:00",
+      "category": "Productos de transcripción y traducción in vitro",
+      "url": "https://www.mercadopublico.cl/fichaLicitacion.html?idLicitacion=425-94-LR26",
       "source": "https://www.gestorpublico.cl/licitaciones-de/salud-e-insumos-medicos",
       "snapshot": "2026-12-24"
     },
