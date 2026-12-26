@@ -1,9 +1,9 @@
 {
-  "window_start": "2026-12-19",
-  "window_end": "2026-12-25",
-  "generated_at": "2026-12-25T20:59:34-03:00",
-  "last_monitor_at": "2026-12-25T23:58:16Z",
-  "extra_checked_at": "2026-12-25T20:59:34-03:00",
+  "window_start": "2026-12-20",
+  "window_end": "2026-12-26",
+  "generated_at": "2026-12-26T16:28:28-03:00",
+  "last_monitor_at": "2026-12-26T19:27:32Z",
+  "extra_checked_at": "2026-12-26T16:28:28-03:00",
   "legislative_tracker": {
     "updated": "2026-12-24",
     "projects": [
@@ -162,6 +162,22 @@
   },
   "schedule": "Cada 3 horas en jornada hábil; fin de semana, corte diario. Horario aproximado según UTC y estación.",
   "verified": [
+    {
+      "id": "do-minsal-enps-1565-20261226",
+      "published": "2026-12-26",
+      "title": "Minsal aprueba Estrategia Nacional para la Prevención del Suicidio 2026–2035",
+      "authority": "Ministerio de Salud · Subsecretaría de Salud Pública",
+      "source_type": "Diario Oficial",
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/26/44633/01/2922403.pdf",
+      "topic": "Regulación y Congreso",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 2,
+      "status": "Verificado",
+      "summary": "La Resolución Exenta N.º 1.565, publicada el 26 de diciembre, aprueba la estrategia decenal como marco rector de las acciones estatales de prevención. Contempla tres pilares: articulación intersectorial, decisiones informadas por evidencia y equidad e inclusión; seis componentes de intervención y nueve objetivos estratégicos.",
+      "implications": "La estrategia orienta los programas existentes, la prevención comunitaria, la comunicación segura, el apoyo en crisis y la continuidad de cuidados. El acto ordena difundir el anexo íntegro de 111 páginas por medio de DIPRECE; el anexo no figura en el PDF del Diario Oficial y no se recuperó su versión oficial íntegra en este corte. No establece por sí solo una nueva cobertura GES, financiación específica ni obligación de adquisición de medicamentos.",
+      "new_since_previous": true
+    },
     {
       "id": "do-ley-21866-reajuste-salud-aps-20261224",
       "published": "2026-12-24",
@@ -323,22 +339,6 @@
       "summary": "",
       "implications": "",
       "new_since_previous": false
-    },
-    {
-      "id": "media-portal-red-salud-dab1d730a77b01e7f4",
-      "published": "2026-12-19",
-      "title": "Reportaje | Emprendedoras conectan a pacientes con químicos farmacéuticos para acompañar sus tratamientos",
-      "authority": "Portal Red Salud",
-      "source_type": "Prensa",
-      "url": "https://portalredsalud.cl/2026/12/19/reportaje-emprendedoras-conectan-a-pacientes-con-quimicos-farmaceuticos-para-acompanar-sus-tratamientos",
-      "topic": "Prensa especializada",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 0,
-      "status": "Pendiente de revisión",
-      "summary": "",
-      "implications": "",
-      "new_since_previous": false
     }
   ],
   "undated_social": [
@@ -457,7 +457,7 @@
       "name": "Cooperativa",
       "url": "https://www.cooperativa.cl/noticias/site/tax/port/all/rss____1.xml",
       "status": "ok",
-      "items_seen": 2,
+      "items_seen": 1,
       "errors": []
     },
     {
@@ -524,13 +524,13 @@
       "url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php",
       "status": "ok",
       "dates_checked": [
+        "2026-12-26",
         "2026-12-25",
         "2026-12-24",
         "2026-12-23",
         "2026-12-22",
         "2026-12-21",
-        "2026-12-20",
-        "2026-12-19"
+        "2026-12-20"
       ],
       "errors": [],
       "items_seen": 0
@@ -579,6 +579,7 @@
     }
   ],
   "all_ids": [
+    "do-minsal-enps-1565-20261226",
     "do-ley-21866-reajuste-salud-aps-20261224",
     "supersalud-if-548-derechos-beneficios-20261223",
     "do-fonasa-delegacion-mle-1g242-20261223",
@@ -588,7 +589,6 @@
     "cenabast-factor-viii-humano-621-1213-lr26",
     "supersalud-if-545-certificacion-deuda-tfu-20261221",
     "senado-sesion-especial-mapocho-alerta-sanitaria-20261222",
-    "media-portal-red-salud-f0359afb23c759e203",
-    "media-portal-red-salud-dab1d730a77b01e7f4"
+    "media-portal-red-salud-f0359afb23c759e203"
   ]
 }
