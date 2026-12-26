@@ -1,51 +1,5 @@
 [
   {
-    "id": "isp-e6200-catalogo-prestaciones-20261214",
-    "date": "2026-12-14",
-    "category": "legislacion",
-    "authority": "Instituto de Salud Pública",
-    "title": "ISP modifica su catálogo de autorizaciones, aranceles y prestaciones de laboratorio",
-    "summary": "La Resolución Exenta E 6200, firmada el 14/12, incorpora cinco prestaciones ANDIM: registro de kits de diagnóstico in vitro treponémicos y no treponémicos, renovación de certificados y autorización o actualización de uso provisional de dispositivos en investigación clínica. En ANAMED sustituye el componente variable de capital por aranceles fijos para autorización de farmacias, droguerías, depósitos y almacenes farmacéuticos.",
-    "implications": "Para farmacias y droguerías/depósitos medianos y grandes fija CLP 1.595.668 + IVA; para micro y pequeñas empresas fija CLP 504.340 + IVA con acreditación de categoría en SAFIS; para almacenes farmacéuticos CLP 274.740 + IVA. El laboratorio cambia métodos de determinación de IgE total, subclases IgG y factor reumatoideo a turbidimetría, y crea ensayo de aptitud PCR respiratorio por CLP 364.492 + IVA (arancel 2027). No cambia cobertura, precio ni indicación de medicamentos o inmunoglobulinas. El acto ordena publicación íntegra en Diario Oficial e ISP; publicación en DO y vigencia específica no acreditadas al corte.",
-    "url": "https://www.ispch.cl/wp-content/uploads/resoluciones/37418_6200-2026.pdf",
-    "additional_sources": [
-      "https://www.ispch.cl/resoluciones/"
-    ],
-    "topics": [
-      "ANAMED",
-      "ANDIM",
-      "Autorizaciones",
-      "Aranceles ISP",
-      "Dispositivos médicos",
-      "Laboratorio"
-    ],
-    "status": "Verificado",
-    "source_type": "Resolución ISP (fecha de firma; fecha de publicación no confirmada)",
-    "medication": ""
-  },
-  {
-    "id": "isp-e6280-guia-muestras-exantematicos-20261217",
-    "date": "2026-12-17",
-    "category": "legislacion",
-    "authority": "Instituto de Salud Pública · Laboratorio Biomédico Nacional y de Referencia",
-    "title": "ISP aprueba guía de recomendaciones para muestras clínicas de virus exantemáticos",
-    "summary": "La Resolución Exenta E 6280 del 17/12 aprueba recomendaciones técnicas sobre muestras respiratorias, suero, orina y lesiones para métodos de detección de virus exantemáticos. La consulta pública se desarrolló entre el 21/10 y el 21/11 de 2026, sin observaciones según el acto.",
-    "implications": "Instrumento de orientación microbiológica para toma, manejo y transporte de muestras; no es una guía clínica de tratamiento, una nueva garantía GES o una decisión de adquisición. Fecha del acto según índice oficial y PDF; no se confirmó fecha de publicación posterior.",
-    "url": "https://www.ispch.cl/wp-content/uploads/resoluciones/37426_6280-2026.pdf",
-    "additional_sources": [
-      "https://www.ispch.cl/resoluciones/"
-    ],
-    "topics": [
-      "Vigilancia epidemiológica",
-      "Diagnóstico",
-      "Laboratorio",
-      "Guías técnicas"
-    ],
-    "status": "Verificado",
-    "source_type": "Resolución ISP (fecha del acto)",
-    "medication": ""
-  },
-  {
     "id": "do-minsal-enps-1565-20261226",
     "date": "2026-12-16",
     "published": "2026-12-26",
