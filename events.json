@@ -1,5 +1,29 @@
 [
   {
+    "id": "do-minsal-enps-1565-20261226",
+    "date": "2026-12-16",
+    "published": "2026-12-26",
+    "category": "legislacion",
+    "authority": "Ministerio de Salud · Subsecretaría de Salud Pública",
+    "title": "Minsal aprueba Estrategia Nacional para la Prevención del Suicidio 2026–2035",
+    "summary": "La Resolución Exenta N.º 1.565, publicada el 26 de diciembre, aprueba la estrategia decenal como marco rector de las acciones estatales de prevención. Contempla tres pilares: articulación intersectorial, decisiones informadas por evidencia y equidad e inclusión; seis componentes de intervención y nueve objetivos estratégicos.",
+    "implications": "La estrategia orienta los programas existentes, la prevención comunitaria, la comunicación segura, el apoyo en crisis y la continuidad de cuidados. El acto ordena difundir el anexo íntegro de 111 páginas por medio de DIPRECE; el anexo no figura en el PDF del Diario Oficial y no se recuperó su versión oficial íntegra en este corte. No establece por sí solo una nueva cobertura GES, financiación específica ni obligación de adquisición de medicamentos.",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/26/44633/01/2922403.pdf",
+    "additional_sources": [
+      "https://www.minsal.cl/salud-y-educacion-sellan-compromiso-con-casas-de-estudio-para-sumarse-activamente-a-la-estrategia-para-la-prevencion-del-suicidio/"
+    ],
+    "topics": [
+      "Salud mental",
+      "Prevención",
+      "DIPRECE",
+      "Política sanitaria"
+    ],
+    "status": "Verificado",
+    "source_type": "Diario Oficial",
+    "medication": "",
+    "cve": "2922403"
+  },
+  {
     "id": "do-ley-21866-reajuste-salud-aps-20261224",
     "date": "2026-12-24",
     "published": "2026-12-24",
