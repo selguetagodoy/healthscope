@@ -1,5 +1,20 @@
 [
   {
+    "authority": "Portal Red Salud",
+    "captured_at": "2026-12-25T20:58:16-03:00",
+    "category": "prensa",
+    "date": "2026-12-25",
+    "id": "media-portal-red-salud-63860b60b7c613bfed",
+    "medication": "",
+    "published": "2026-12-25",
+    "source_id": "media-portal-red-salud",
+    "source_type": "Prensa",
+    "status": "Pendiente de revisión",
+    "summary": "",
+    "title": "Salud prohíbe vender lechugas regadas por surcos con agua del Mapocho: qué lechugas comprar y qué hacer",
+    "url": "https://portalredsalud.cl/2026/12/25/lechugas-regadas-agua-mapocho-minsal"
+  },
+  {
     "authority": "Cooperativa",
     "captured_at": "2026-12-25T14:42:56-03:00",
     "category": "prensa",
@@ -16,6 +31,21 @@
   },
   {
     "authority": "Cooperativa",
+    "captured_at": "2026-12-25T20:58:16-03:00",
+    "category": "prensa",
+    "date": "2026-12-25",
+    "id": "media-cooperativa-68f956d0d08ed2f11a",
+    "medication": "",
+    "published": "2026-12-25",
+    "source_id": "media-cooperativa",
+    "source_type": "Prensa",
+    "status": "Pendiente de revisión",
+    "summary": "",
+    "title": "Fragata portuguesa: decretan prohibición de baño en 17 playas de seis comunas del Biobío",
+    "url": "https://www.cooperativa.cl/noticias/pais/region-del-biobio/fragata-portuguesa-decretan-prohibicion-de-bano-en-17-playas-de-seis/2026-12-25/190350.html"
+  },
+  {
+    "authority": "Cooperativa",
     "captured_at": "2026-12-25T14:42:56-03:00",
     "category": "prensa",
     "date": "2026-12-25",
@@ -28,6 +58,21 @@
     "summary": "",
     "title": "Messi dedicó su saludo navideño al club que compró en España",
     "url": "https://www.cooperativa.cl/noticias/deportes/futbol/lionel-messi/messi-dedico-su-saludo-navideno-al-club-que-compro-en-espana/2026-12-25/121619.html"
+  },
+  {
+    "authority": "Cooperativa",
+    "captured_at": "2026-12-25T20:58:16-03:00",
+    "category": "prensa",
+    "date": "2026-12-25",
+    "id": "media-cooperativa-60c700d54cd1c72fbf",
+    "medication": "",
+    "published": "2026-12-25",
+    "source_id": "media-cooperativa",
+    "source_type": "Prensa",
+    "status": "Pendiente de revisión",
+    "summary": "",
+    "title": "Cardenal Chomali pidió \"maxima diligencia\" a Anglo American y criticó el modelo extractivo",
+    "url": "https://www.cooperativa.cl/noticias/pais/religiones/iglesia-catolica/cardenal-chomali-pidio-maxima-diligencia-a-anglo-american-y-critico-el/2026-12-25/175013.html"
   },
   {
     "authority": "Cooperativa",
