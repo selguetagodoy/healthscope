@@ -547,3 +547,7 @@ body[data-view] .budget-track{border-radius:0;height:16px}
 
 /* Keep semantic module H1 visually identical to the original section heading. */
 body[data-view] .section-heading h1{max-width:none;margin:5px 0 0}
+
+/* Monthly archive: a hidden month must remain hidden despite the card display rule. */
+#monthly [data-month][hidden] { display: none !important; }
+#monthly .policy-card { min-width: 0; overflow-wrap: anywhere; }
