@@ -1,5 +1,293 @@
 [
   {
+    "id": "rmedica-ges-oncologia-gradiente-casen-20261221",
+    "date": "2026-12-21",
+    "published": "2026-12-21",
+    "category": "investigacion",
+    "authority": "Revista Médica de Chile",
+    "title": "Estudio CASEN 2022 identifica gradiente socioeconómico en la utilización del GES oncológico",
+    "summary": "El artículo de S. Zuniga-Jara publicado el 21/12 sintetiza microdatos CASEN 2022 de personas que declararon tratamiento por cánceres GES. Entre quienes respondieron sobre cobertura, el uso ponderado fue 86,1% y la no utilización 13,9%; esta última fue 6,2% en el quintil inferior y 36,1% en el superior.",
+    "implications": "Estudio transversal y autodeclarado de 2022, no medición de 2026 ni exclusión demostrada. El patrón puede reflejar segmentación en las modalidades de cuidado. No mide acceso individual a un medicamento ni cambios GES.",
+    "url": "https://revistamedicadechile.cl/index.php/rmedica/article/view/11864",
+    "topics": [
+      "Oncología",
+      "GES",
+      "CASEN",
+      "Equidad"
+    ],
+    "status": "Verificado",
+    "source_type": "Artículo científico",
+    "medication": ""
+  },
+  {
+    "id": "frontiers-carga-oncologica-vph-chile-20261221",
+    "date": "2026-12-21",
+    "published": "2026-12-21",
+    "category": "investigacion",
+    "authority": "Frontiers in Public Health · autores afiliados a MSD Brazil y Precision Data",
+    "title": "Estudio estima la carga de cáncer atribuible al VPH en Chile durante 2024",
+    "summary": "A partir de registros nacionales de egresos y defunciones, el estudio calcula que 3.155 de 4.335 hospitalizaciones asociadas al VPH y 811 de 1.135 fallecimientos serían atribuibles al virus, con 20.708 años de vida perdidos. El cáncer cervicouterino concentró la mayor carga femenina.",
+    "implications": "Las cifras atribuibles son estimaciones mediante fracciones publicadas, no confirmaciones virológicas individuales; egresos son episodios, no personas únicas. Los autores se desempeñan en empresas privadas de Brasil. No introduce cambios al calendario de vacunación ni al GES.",
+    "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.2042384/full",
+    "topics": [
+      "VPH",
+      "Oncología",
+      "Epidemiología",
+      "Prevención"
+    ],
+    "status": "Verificado",
+    "source_type": "Artículo científico",
+    "medication": ""
+  },
+  {
+    "id": "uv-proyectos-ia-priorizacion-oncologica-20261224",
+    "date": "2026-12-24",
+    "published": "2026-12-24",
+    "category": "investigacion",
+    "authority": "Universidad de Valparaíso",
+    "title": "Universidad de Valparaíso anuncia dos proyectos de investigación sobre diagnóstico y priorización oncológica",
+    "summary": "La UV comunica que dos académicos se adjudicaron fondos internos de investigación: Rodrigo Salas estudiará IA explicable para diagnóstico asistido de cáncer; Erik Schulze desarrollará un modelo multicriterio de priorización de pacientes oncológicos basado en juicios expertos y simulación.",
+    "implications": "Se trata de financiamiento académico y proyectos por ejecutar, no de algoritmos validados, herramientas implementadas, modificación de las garantías de oportunidad o criterios clínicos vigentes.",
+    "url": "https://ingenieria.uv.cl/academicos-rodrigo-salas-y-erik-schulze-se-adjudican-fondos-de-investigacion?print=pdf",
+    "topics": [
+      "Oncología",
+      "Inteligencia artificial",
+      "Garantías de oportunidad",
+      "Investigación"
+    ],
+    "status": "Verificado",
+    "source_type": "Comunicado universitario",
+    "medication": ""
+  },
+  {
+    "id": "uc-uchile-oncovigia-20261214",
+    "date": "2026-12-14",
+    "published": "2026-12-14",
+    "category": "investigacion",
+    "authority": "UC · Universidad de Chile · CECAN · Hospital Dr. Sótero del Río",
+    "title": "OncovigIA detecta oportunidades diagnósticas de cáncer pulmonar sin resolver en hospital público",
+    "summary": "Carta científica publicada en Archivos de Bronconeumología. Se analizaron retrospectivamente 7.751 informes de tomografía, de los cuales el sistema marcó 630. Tras revisión clínica, 66 pacientes fueron derivados por oportunidades diagnósticas omitidas; a 14 meses se confirmó malignidad en siete y se inició tratamiento en todos ellos; en 15 persistía manejo inadecuado.",
+    "implications": "Serie de un único centro con revisión limitada a informes marcados, sin validación externa de falsos negativos ni evaluación de sobrevida o costo-efectividad. La herramienta revela barreras de continuidad pero no sustituye capacidad asistencial, no establece un programa nacional de tamizaje ni una nueva cobertura.",
+    "url": "https://archbronconeumol.org/es-oncovigia-artificial-intelligence-surveillance-as-articulo-S0300289626004515",
+    "topics": [
+      "Oncología",
+      "Cáncer pulmonar",
+      "IA",
+      "Oportunidad diagnóstica"
+    ],
+    "status": "Verificado",
+    "source_type": "Carta científica",
+    "medication": ""
+  },
+  {
+    "id": "uc-cecan-ovario-brechas-20261127",
+    "date": "2026-11-27",
+    "published": "2026-11-27",
+    "category": "investigacion",
+    "authority": "Pontificia Universidad Católica de Chile · CECAN · colaboradores",
+    "title": "Cohorte chilena encuentra diferencias en cirugía y pruebas moleculares en cáncer de ovario",
+    "summary": "Artículo aceptado y publicado anticipadamente en BMC Cancer sobre 447 pacientes atendidas en dos centros. La ausencia de cirugía fue 50,5% en el hospital público frente a 29,7% en el centro privado, la citorreducción óptima 25% frente a 70,1%, y las pruebas BRCA/HRD 10,8% frente a 60,9%.",
+    "implications": "Cohorte retrospectiva de dos instituciones. En modelos exploratorios de operadas con datos completos, al ajustar por estadio y variables quirúrgicas el tipo de institución dejó de asociarse de manera independiente a supervivencia. No demuestra causalidad ni cambia acceso legal a tratamientos.",
+    "url": "https://link.springer.com/article/10.1186/s12885-026-17491-0",
+    "topics": [
+      "Cáncer de ovario",
+      "Oncología",
+      "Brechas de acceso",
+      "Diagnóstico molecular"
+    ],
+    "status": "Verificado",
+    "source_type": "Artículo científico",
+    "medication": ""
+  },
+  {
+    "id": "udd-cips-gasto-ges-cancer-20261022",
+    "date": "2026-10-22",
+    "published": "2026-10-22",
+    "category": "investigacion",
+    "authority": "Universidad del Desarrollo · CIPS",
+    "title": "Estudio de CIPS UDD constata crecimiento desigual del financiamiento y prestaciones GES-Cáncer",
+    "summary": "El análisis institucional presentado en octubre identifica que el financiamiento real de 16 cánceres GES pasó de CLP 185.472 millones a CLP 350.778 millones a precios de 2026 entre 2018 y 2024 (+89,1%), mientras las prestaciones aumentaron 38%, utilizando información de los 29 Servicios de Salud.",
+    "implications": "Antecedente recuperado, no publicación de diciembre. El incremento de gasto y prestaciones no mide directamente sobrevida, acceso oportuno ni eficiencia clínica. El estudio no introduce cambios normativos.",
+    "url": "https://gobierno.udd.cl/cips/2026/10/22/evolucion-del-gasto-ges-cancer-recursos-aumentaron-89-pero-las-prestaciones-crecieron-menos-de-la-mitad-entre-2018-y-2024",
+    "topics": [
+      "Oncología",
+      "GES",
+      "Financiamiento",
+      "Prestaciones"
+    ],
+    "status": "Verificado",
+    "source_type": "Estudio universitario",
+    "medication": "",
+    "additional_sources": [
+      "https://gobierno.udd.cl/cips/2026/10/23/seminario-cips-udd-analiza-de-que-manera-esta-chile-resolviendo-el-cancer/"
+    ]
+  },
+  {
+    "id": "udd-confluencia-colon-mortalidad-20261221",
+    "date": "2026-12-21",
+    "published": "2026-12-21",
+    "category": "investigacion",
+    "authority": "Revista Confluencia · Universidad del Desarrollo",
+    "title": "Estudio descriptivo actualiza mortalidad por cáncer de colon en Chile 2016–2025",
+    "summary": "La publicación de 21/12 analiza 23.256 defunciones registradas en DEIS durante 2016–2025. Informa tasa general de 16,63 por 100.000 habitantes; la menor tasa anual fue 13,31 en 2016 y la mayor 19,55 en 2024.",
+    "implications": "Estudio observacional y descriptivo, no evaluación causal de programas, tamizaje ni tratamientos. La mortalidad no equivale a incidencia, y no se acredita nuevo cambio de cobertura.",
+    "url": "https://revistas.udd.cl/index.php/confluencia/es/article/view/1939",
+    "topics": [
+      "Cáncer de colon",
+      "Oncología",
+      "Mortalidad",
+      "DEIS"
+    ],
+    "status": "Verificado",
+    "source_type": "Artículo científico",
+    "medication": ""
+  },
+  {
+    "id": "uchile-difusion-helicobacter-vesiculas-20261203",
+    "date": "2026-12-03",
+    "published": "2026-12-03",
+    "category": "investigacion",
+    "authority": "Universidad de Chile · ICBM · CEMC · ACCDiS",
+    "title": "Universidad de Chile difunde evidencia sobre huellas de Helicobacter pylori en suero humano",
+    "summary": "El comunicado de 03/12 presenta un artículo publicado originalmente en septiembre de 2026 (DOI 10.3389/fcimb.2026.1893888). En 30 pacientes de Curicó y Puerto Montt con síntomas gastrointestinales, el equipo identificó vesículas extracelulares bacterianas en suero, línea de investigación pertinente al principal factor de riesgo de cáncer gástrico.",
+    "implications": "Es divulgación de investigación previamente publicada y con muestra pequeña. El método experimental requiere validar reproducibilidad, distinguir infección activa de pasada y demostrar utilidad diagnóstica. No se trata de prueba aprobada, diagnóstico de cáncer ni cambio GES.",
+    "url": "https://uchile.cl/noticias/248161/detectan-en-la-sangre-huellas-de-bacteria-causante-de-cancer-gastrico",
+    "topics": [
+      "Cáncer gástrico",
+      "Helicobacter pylori",
+      "Biomarcadores"
+    ],
+    "status": "Verificado",
+    "source_type": "Comunicado universitario y artículo científico",
+    "medication": "",
+    "additional_sources": [
+      "https://www.frontiersin.org/journals/cellular-and-infection-microbiology/articles/10.3389/fcimb.2026.1893888/full"
+    ]
+  },
+  {
+    "id": "udec-reconocimiento-cancer-oral-20261201",
+    "date": "2026-12-01",
+    "published": "2026-12-01",
+    "category": "investigacion",
+    "authority": "Universidad de Concepción",
+    "title": "UdeC informa reconocimiento a investigación experimental sobre microbiota y cáncer oral",
+    "summary": "El 01/12 la universidad destacó el reconocimiento obtenido por una investigación dirigida desde su Facultad de Farmacia. El artículo original de enero de 2025 estudió proteínas en biopsias y modelos experimentales, identificando mecanismos por los cuales Fusobacterium nucleatum podría contribuir a la progresión tumoral.",
+    "implications": "Es reconocimiento de trabajo publicado en 2025, no un nuevo ensayo ni una terapia demostrada. No permite inferir resultados clínicos ni cambio de cobertura.",
+    "url": "https://noticias.udec.cl/reconocimiento-internacional-destaca-estudio-sobre-bacterias-y-progresion-del-cancer-oral-desarrollado-en-la-udec/",
+    "topics": [
+      "Cáncer oral",
+      "Investigación experimental",
+      "Microbiota"
+    ],
+    "status": "Verificado",
+    "source_type": "Comunicado universitario y artículo científico",
+    "medication": "",
+    "additional_sources": [
+      "https://www.nature.com/articles/s41368-024-00326-8"
+    ]
+  },
+  {
+    "id": "pjud-rancagua-seguro-cancer-mama-20261203",
+    "date": "2026-12-03",
+    "published": "2026-12-03",
+    "category": "acceso",
+    "authority": "Corte de Apelaciones de Rancagua · Poder Judicial",
+    "title": "Corte de Rancagua ordena cobertura contractual de gastos por cáncer de mama",
+    "summary": "El Poder Judicial informó el 03/12 que la Corte acogió una acción de protección contra la aseguradora y dejó sin efecto una negativa basada en preexistencia. Consideró insuficiente que se hubiesen realizado exámenes preventivos antes de la contratación, sin demostrarse conocimiento de una enfermedad previa.",
+    "implications": "El pronunciamiento obliga a otorgar cobertura conforme a las condiciones y límites de una póliza individual. No ordena cobertura GES, LRS, Fonasa ni una nueva prestación general. No consta en la nota el estado de apelación ni el rol.",
+    "url": "https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/150778",
+    "topics": [
+      "Cáncer de mama",
+      "Judicialización",
+      "Seguro privado",
+      "Cobertura"
+    ],
+    "status": "Verificado",
+    "source_type": "Comunicado oficial judicial",
+    "medication": ""
+  },
+  {
+    "id": "pjud-suprema-sindrome-good-20260217",
+    "date": "2026-02-17",
+    "published": "2026-02-17",
+    "category": "acceso",
+    "authority": "Corte Suprema · Primera Sala · Poder Judicial",
+    "title": "Corte Suprema ordena mantener la cobertura contractual de medicamento en síndrome de Good",
+    "summary": "El Poder Judicial publicó el 17/02 que la Primera Sala ordenó a una clínica continuar otorgando cobertura de Sandostatin LAR conforme al seguro individual hasta la edad límite contractual, al revisar la aplicación práctica de sus cláusulas. El expediente arbitral de origen es A-5516-2023.",
+    "implications": "Antecedente jurisprudencial de febrero, no nueva sentencia de diciembre. El fallo concierne a una obligación contractual individual, no a incorporación de medicamentos a LRS o GES ni a cobertura universal de inmunoglobulinas.",
+    "url": "https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/141952",
+    "topics": [
+      "Enfermedades poco frecuentes",
+      "Judicialización",
+      "Seguro privado",
+      "Alto costo"
+    ],
+    "status": "Verificado",
+    "source_type": "Comunicado oficial judicial",
+    "medication": "Octreótido de depósito"
+  },
+  {
+    "id": "camara-fonasa-respuesta-29601-20261221",
+    "date": "2026-12-21",
+    "published": "2026-12-21",
+    "category": "acceso",
+    "authority": "Fonasa · Cámara de Diputadas y Diputados",
+    "title": "Cámara registra respuesta de Fonasa a oficio sobre vías de acceso a dabrafenib y trametinib",
+    "summary": "La ficha del oficio 29.601, enviado el 02/12, consigna respuesta del Fonasa el 21/12, relativa a acceso y financiamiento de los medicamentos en un caso individual. El documento de respuesta número interno 183555 no se publica por protección de datos personales.",
+    "implications": "Solo se acredita el estado de respuesta, no su contenido, cobertura, aprobación, negativa o financiación. No extrapolar a otros pacientes ni interpretar como modificación de GES, Ley Ricarte Soto o Fondo Nacional del Cáncer.",
+    "url": "https://www.camara.cl/fiscalizacion/oficios_fiscalizacion/detalle_oficio.aspx?prmIdOficio=344085",
+    "topics": [
+      "Oncología",
+      "Fonasa",
+      "Oficio parlamentario",
+      "Acceso"
+    ],
+    "status": "Verificado",
+    "source_type": "Registro oficial de respuesta",
+    "medication": "Dabrafenib / trametinib"
+  },
+  {
+    "id": "camara-minsal-cp31856-abastecimiento-20261222",
+    "date": "2026-12-21",
+    "published": "2026-12-22",
+    "category": "compras",
+    "authority": "Ministerio de Salud · Servicio de Salud Metropolitano Sur Oriente",
+    "title": "Minsal responde a oficio sobre bajas de medicamentos en Hospital Eloísa Díaz",
+    "summary": "El CP 31.856, del 21/12, responde oficio Cámara 25.343 de octubre y adjunta ordinarios del servicio y hospital. El hospital informa 93% de intermediación de compras de medicamentos con Cenabast, gestión de vencimientos por segregación y bajas, e instrucción de sumarios asociada a resoluciones de baja. El cuadro reporta CLP 307,7 millones (2023), 227,3 millones (2024) y 308,4 millones (2025) en bajas por año de referencia.",
+    "implications": "Los montos se imputan según períodos de distintas resoluciones y no representan tasas anuales comparables de pérdida por vencimiento. El hospital informa medidas de trazabilidad, salidas FEFO y planes de interoperabilidad con Cenabast; no acredita por sí solo robo, responsabilidad administrativa firme ni eliminación de todos los riesgos de stock.",
+    "url": "https://www.camara.cl/verDoc.aspx?prmID=183648&prmNUMERO=31856&prmRTE=0&prmTIPO=OFICIOFISCALIZACIONRESPUESTA",
+    "topics": [
+      "Cenabast",
+      "Abastecimiento hospitalario",
+      "Bajas",
+      "Oficio parlamentario"
+    ],
+    "status": "Verificado",
+    "source_type": "Respuesta oficial a oficio",
+    "medication": ""
+  },
+  {
+    "id": "camara-fne-ord2665-mercado-farmaceutico-20261222",
+    "date": "2026-12-22",
+    "published": "2026-12-22",
+    "category": "legislacion",
+    "authority": "Fiscalía Nacional Económica · Cámara de Diputadas y Diputados",
+    "title": "FNE responde al Congreso sobre competencia farmacéutica y calendario del Estudio de Mercado II",
+    "summary": "El Ord. 2665, respuesta al oficio Cámara 20.263 del 31/07, confirma que el estudio EM11-2026 sigue en curso y abarcará medicamentos bajo patente, biológicos y biosimilares, además de recomendaciones previas. Prevé informe preliminar en marzo 2027, consulta pública posterior e informe final en mayo. También informa vigentes las investigaciones 2698-22 y 2758-24, esta última sobre bases tipo Cenabast.",
+    "implications": "No constituye un nuevo requerimiento, condena, regulación de precios ni informe de resultados final. La FNE declara que seis denuncias sobre cadenas de farmacias desde 2023 se desestimaron por insuficiencia de antecedentes; distingue vigilancia de competencia de la fiscalización permanente de precios.",
+    "url": "https://www.camara.cl/verDoc.aspx?prmID=183666&prmNUMERO=2665&prmRTE=0&prmTIPO=OFICIOFISCALIZACIONRESPUESTA",
+    "topics": [
+      "Competencia",
+      "Mercado farmacéutico",
+      "Cenabast",
+      "Biológicos y biosimilares",
+      "Oficio parlamentario"
+    ],
+    "status": "Verificado",
+    "source_type": "Respuesta oficial a oficio",
+    "medication": ""
+  },
+  {
     "id": "supersalud-inf340-ges-oportunidad-octubre-20261222",
     "date": "2026-11-23",
     "published": "2026-12-22",
@@ -604,7 +892,7 @@
     "authority": "Senado · Comisión de Salud",
     "title": "Comisión de Salud aprueba en general la reforma de la Ley Ricarte Soto por 4–0",
     "summary": "La Comisión de Salud aprobó la idea de legislar sobre los boletines refundidos 15.047-11 y 17.567-11 por cuatro votos a favor, sin votos en contra ni abstenciones. La iniciativa pasó a la Sala del Senado para su discusión y votación en general.",
-    "implications": "La comisión no votó indicaciones ni modificó la cobertura de Trikafta. Si la Sala aprueba la idea de legislar, seguirá la discusión en particular. El informe del 16 de diciembre propone adecuar la normativa y traspasar tecnologías de la Ley Ricarte Soto al GES en seis meses desde la publicación de una eventual ley. No identifica tecnologías para el traspaso.",
+    "implications": "La comisión no votó indicaciones ni modificó la cobertura de Trikafta. Si la Sala aprueba la idea de legislar, seguirá la discusión en particular. El informe del 16 de diciembre propone adecuar la normativa y traspasar tecnologías de la Ley Ricarte Soto al GES en seis meses desde la publicación de una eventual ley. No identifica tecnologías para el traspaso. El informe firmado el 16/12 recoge lo informado por Cenabast durante la discusión: administra seis contratos (Zolgensma, Trikafta, pembrolizumab, nivolumab, benralizumab y vacuna neumocócica), cuatro en distribución y dos en tramitación. El informe no identifica cuáles integran cada grupo; no acredita inicio de distribución de un fármaco específico ni ampliación de su cobertura.",
     "medication": "",
     "topics": [
       "Ley Ricarte Soto",
@@ -613,7 +901,10 @@
     ],
     "status": "Verificado",
     "source_type": "Fuente oficial",
-    "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=getDocto&mo=documentos&proyid=28446&tipo=2#page=65"
+    "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=getDocto&mo=documentos&proyid=28446&tipo=2#page=65",
+    "additional_sources": [
+      "https://www.camara.cl/verDoc.aspx?prmID=28446&prmTIPO=INFORMEPLEY#page=23"
+    ]
   },
   {
     "id": "mop-hospital-salvador-geriatria-2026-12-15",
