@@ -12,7 +12,7 @@ from urllib.parse import urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 DEST = ROOT / "dist"
 BASE = "https://selguetagodoy.github.io/healthscope/"
-MODULES = {"buscar":("global-results","Búsqueda transversal"),"semana":("weekly","La semana en salud"),"compras-farmaceuticas":("bulk-procurement","Compras farmacéuticas"),"presupuesto":("bulk-budget","Presupuesto sanitario histórico"),"ensayos-clinicos":("bulk-trials","Estudios clínicos en Chile"),"patentes":("bulk-patents","Patentes farmacéuticas"),"medicamentos":("registro-isp","Registro sanitario de medicamentos"),"enfermedades-raras":("epof","Enfermedades poco frecuentes · ORPHA"),"stakeholders":("stakeholders","Stakeholders sanitarios"),"prensa":("prensa","Prensa, redes y comunicados"),"cobertura":("cobertura","Catálogo GES y Ley Ricarte Soto"),"normativa":("normativa","Leyes y proyectos prioritarios"),"actualidad":("actualidad","Actualidad sanitaria"),"radar":("radar","Radar de decisiones"),"farmaceutico":("pharma","Vigilancia farmacéutica"),"compras":("compras","Compras públicas"),"acceso":("acceso","Acceso y cobertura"),"datos":("datos","Datos y presupuesto"),"instituciones":("ecosistema","Instituciones"),"biblioteca":("investigacion","Biblioteca documental"),"fuentes":("fuentes","Fuentes y actualización")}
+MODULES = {"buscar":("global-results","Búsqueda transversal"),"semana":("weekly","La semana en salud"),"mes":("monthly","El mes en salud"),"compras-farmaceuticas":("bulk-procurement","Compras farmacéuticas"),"presupuesto":("bulk-budget","Presupuesto sanitario histórico"),"ensayos-clinicos":("bulk-trials","Estudios clínicos en Chile"),"patentes":("bulk-patents","Patentes farmacéuticas"),"medicamentos":("registro-isp","Registro sanitario de medicamentos"),"enfermedades-raras":("epof","Enfermedades poco frecuentes · ORPHA"),"stakeholders":("stakeholders","Stakeholders sanitarios"),"prensa":("prensa","Prensa, redes y comunicados"),"cobertura":("cobertura","Catálogo GES y Ley Ricarte Soto"),"normativa":("normativa","Leyes y proyectos prioritarios"),"actualidad":("actualidad","Actualidad sanitaria"),"radar":("radar","Radar de decisiones"),"farmaceutico":("pharma","Vigilancia farmacéutica"),"compras":("compras","Compras públicas"),"acceso":("acceso","Acceso y cobertura"),"datos":("datos","Datos y presupuesto"),"instituciones":("ecosistema","Instituciones"),"biblioteca":("investigacion","Biblioteca documental"),"fuentes":("fuentes","Fuentes y actualización")}
 EDITORIAL_CONTEXT = json.loads("{\"medicamentos\":[\"¿Dónde consultar el registro sanitario de medicamentos en Chile?\",\"El registro del ISP permite comprobar autorizaciones sanitarias de productos farmacéuticos. HealthScope facilita la búsqueda y consulta de información pública, pero el estado de cada producto debe confirmarse en la fuente oficial.\",\"El registro sanitario no acredita por sí solo disponibilidad comercial, compra pública ni cobertura financiera. Verificar principio activo, presentación y estado de la autorización.\",[[\"Registro sanitario ISP\",\"https://www.ispch.gob.cl/anamed/medicamentos/registro-sanitario-de-productos-farmaceuticos/\"]]],\"cobertura\":[\"¿Cómo consultar GES y Ley Ricarte Soto?\",\"La cobertura mediante GES y la Ley Ricarte Soto debe distinguirse de la autorización sanitaria y de las decisiones de compra. El observatorio organiza información documental sobre estos mecanismos.\",\"Consultar los decretos y protocolos vigentes y las condiciones de acceso de cada prestación; una propuesta de incorporación no garantiza cobertura individual.\",[[\"Ministerio de Salud\",\"https://www.minsal.cl/\"],[\"Ley Chile\",\"https://www.bcn.cl/leychile/\"]]],\"compras-farmaceuticas\":[\"¿Dónde consultar las compras públicas de medicamentos en Chile?\",\"Este módulo organiza datos públicos relacionados con adquisición y abastecimiento de medicamentos. La publicación de una licitación, una adjudicación y una entrega efectiva corresponden a etapas distintas.\",\"Comparar montos y precios solo cuando coincidan concentración, presentación, unidad, período y modalidad. Una adjudicación no demuestra disponibilidad efectiva para pacientes.\",[[\"Cenabast\",\"https://www.cenabast.cl/institucion/quienes-somos/\"],[\"Mercado Público\",\"https://www.mercadopublico.cl/\"]]],\"enfermedades-raras\":[\"¿Dónde consultar información sobre enfermedades poco frecuentes en Chile?\",\"El observatorio integra nomenclatura de enfermedades poco frecuentes y fuentes sanitarias para facilitar la consulta documental. Una clasificación no equivale a diagnóstico ni a reconocimiento de una cobertura.\",\"Contrastar nomenclatura y protocolos con sus fuentes originales; para acceso a tratamientos verificar el mecanismo de financiamiento aplicable.\",[[\"DIPRECE\",\"https://diprece.minsal.cl/\"],[\"Orphanet\",\"https://www.orpha.net/\"]]],\"presupuesto\":[\"¿Cómo interpretar el presupuesto sanitario de Chile?\",\"Las series presupuestarias permiten seguir los recursos asignados a políticas y programas sanitarios. Deben distinguirse presupuesto inicial, vigente y ejecución.\",\"Comparar cifras con el mismo período, moneda y perímetro institucional. No confundir una asignación presupuestaria con gasto ejecutado ni con resultados de acceso.\",[[\"Dirección de Presupuestos\",\"https://www.dipres.gob.cl/\"]]],\"ensayos-clinicos\":[\"¿Dónde consultar estudios clínicos en Chile?\",\"El módulo facilita la consulta de información pública sobre estudios clínicos. Los registros describen protocolos y estados reportados por los responsables.\",\"La existencia de un estudio no demuestra eficacia, aprobación comercial ni disponibilidad del tratamiento. Confirmar el estado y los criterios en el registro original.\",[[\"Instituto de Salud Pública\",\"https://www.ispch.gob.cl/\"],[\"ClinicalTrials.gov\",\"https://clinicaltrials.gov/\"]]],\"normativa\":[\"¿Cómo seguir la regulación sanitaria chilena?\",\"HealthScope reúne registros documentales de decisiones y proyectos de interés sanitario. Distingue agenda legislativa, normas vigentes, actos administrativos y comunicación institucional.\",\"Verificar la autoridad competente, fecha, publicación original y estado de tramitación. La inclusión de un asunto en agenda no demuestra aprobación.\",[[\"Ley Chile\",\"https://www.bcn.cl/leychile/\"],[\"Ministerio de Salud\",\"https://www.minsal.cl/\"]]],\"farmaceutico\":[\"¿Cómo consultar alertas y vigilancia farmacéutica en Chile?\",\"El observatorio facilita la revisión de alertas sanitarias y decisiones farmacéuticas de interés público. Las notificaciones de sospecha no acreditan causalidad clínica.\",\"Identificar producto, presentación, lotes cuando corresponda y fecha del acto. Consultar la alerta oficial para las medidas aplicables.\",[[\"Alertas ANAMED\",\"https://www.ispch.gob.cl/categorias-alertas/anamed/\"]]]}")
 def editorial_context(page, route):
     if route not in EDITORIAL_CONTEXT:
@@ -106,6 +106,53 @@ def build_dataset_catalog(folder):
         home.write_text(content.replace("</main>",'<section id="dataset-catalog-link"><p><a href="'+base+'">Catálogo de datos y archivos descargables</a></p></section></main>',1),encoding="utf-8")
     return urls
 
+def render_monthly(page, records, now):
+    """Calendar month archive from the same verified editorial data as the radar."""
+    from datetime import date
+    from collections import Counter, defaultdict
+    months = ("enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre")
+    labels = {"legislacion":"Regulación y Congreso","actualidad":"Actualidad sanitaria","farmaceutico":"Vigilancia farmacéutica","compras":"Compras y abastecimiento","acceso":"Acceso y cobertura","datos":"Datos e indicadores","investigacion":"Investigación"}
+    groups = defaultdict(list)
+    current = now.strftime("%Y-%m")
+    groups[current] = []
+    for item in records:
+        if item.get("status") != "Verificado":
+            continue
+        try:
+            published = date.fromisoformat(item.get("published", ""))
+        except (ValueError, TypeError):
+            continue
+        if published > now.date():
+            continue
+        groups[published.strftime("%Y-%m")].append(item)
+    def month_label(key):
+        year, month = key.split("-")
+        return months[int(month)-1].capitalize()+" "+year
+    keys = sorted(groups, reverse=True)
+    chunks = ['<p class="section-deck">Mes calendario según fecha de publicación del registro. Las cifras cuentan fichas verificadas, no decisiones nuevas ni actos vigentes. El mes actual es parcial al '+esc(now.strftime("%d/%m/%Y"))+'.</p>',
+              '<div class="filter-row"><label for="monthlySelect">Selecciona un mes</label><select id="monthlySelect">']
+    for key in keys:
+        chunks.append('<option value="'+esc(key)+'"'+(' selected' if key == current else '')+'>'+esc(month_label(key))+' ('+str(len(groups[key]))+')</option>')
+    chunks.append('</select></div>')
+    total = 0
+    for key in keys:
+        rows = sorted(groups[key], key=lambda item: (item.get("published",""),item.get("date",""),item.get("id","")), reverse=True)
+        total += len(rows)
+        counts = Counter(item.get("category","") for item in rows)
+        chunks.append('<details class="policy-card" data-month="'+esc(key)+'"'+(' open' if key == current else '')+'><summary><strong>'+esc(month_label(key))+'</strong> · '+str(len(rows))+' fichas verificadas</summary>')
+        chunks.append('<p class="detail-meta">'+esc(" · ".join(labels.get(cat,cat)+": "+str(count) for cat,count in sorted(counts.items())))+'</p>')
+        if not rows:
+            chunks.append('<p>Sin registros verificados publicados en este mes.</p>')
+        else:
+            chunks.append('<div class="policy-grid">')
+            for item in rows:
+                chunks.append('<article class="policy-card"><small>'+esc(item.get("published"))+' · '+esc(labels.get(item.get("category"),item.get("category")))+ '</small><h3>'+esc(item.get("title"))+'</h3><p class="detail-meta">'+esc(item.get("authority"))+' · Fecha del hecho: '+esc(item.get("date"))+'</p><p>'+esc(item.get("summary"))+'</p><p><a class="text-link" href="./fichas/'+esc(item.get("id"))+'/">Leer ficha →</a> · <a href="'+esc(item.get("url"))+'" target="_blank" rel="noopener noreferrer">Fuente original ↗</a></p></article>')
+            chunks.append('</div>')
+        chunks.append('</details>')
+    chunks.append('<p class="section-deck">'+str(total)+' registros verificados en el archivo mensual. El listado se genera automáticamente en cada publicación a partir de events.json.</p>')
+    chunks.append('<script>(function(){const s=document.getElementById("monthlySelect");if(!s)return;const rows=Array.from(document.querySelectorAll("[data-month]"));function apply(){rows.forEach(d=>{d.open=d.dataset.month===s.value;d.hidden=d.dataset.month!==s.value})}s.addEventListener("change",apply);apply()})();</script>')
+    return page.replace("<!--MONTHLY_CONTENT-->", "\n".join(chunks), 1)
+
 def main():
     if DEST.exists(): shutil.rmtree(DEST)
     DEST.mkdir(parents=True)
@@ -169,7 +216,7 @@ def main():
     template=template.replace("</head>", '<link rel="describedby" type="text/plain" href="'+BASE+'llms.txt"></head>', 1)
     from render_weekly import render
     # Retain only the visible top-level sections and the scripts they use.
-    specialized={"weekly":"weekly","global-results":"search","registro-isp":"isp-registry","epof":"epof","cobertura":"coverage","stakeholders":"intelligence","prensa":"intelligence","bulk-procurement":"bulk","bulk-budget":"bulk","bulk-trials":"bulk","bulk-patents":"bulk"}
+    specialized={"weekly":"weekly","monthly":"monthly","global-results":"search","registro-isp":"isp-registry","epof":"epof","cobertura":"coverage","stakeholders":"intelligence","prensa":"intelligence","bulk-procurement":"bulk","bulk-budget":"bulk","bulk-trials":"bulk","bulk-patents":"bulk"}
     def prune(page, sections, scripts):
         main=re.search(r'<main id="contenido"[^>]*>.*?</main>',page,re.S)
         if not main:raise ValueError("Main content missing")
@@ -194,6 +241,8 @@ def main():
         page=page.replace('href="#contenido"','href="./'+route+'/#contenido"',1)
         if section=="weekly":
             page=render(page,brief,full=True).replace('href="./semana/">Abrir briefing completo →','href="./">Volver al resumen →')
+        if section=="monthly":
+            page=render_monthly(page,json.loads((ROOT/"events.json").read_text(encoding="utf-8")),datetime.now(TZ))
         page=prune(page,{section},{specialized.get(section,"app"),"pharma-search"})
         # Promote the existing visible module title, preserving its id and aria references.
         def ensure_module_heading(match):
