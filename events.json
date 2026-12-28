@@ -1,5 +1,143 @@
 [
   {
+    "id": "superdesalud-if549-plazos-continuos-20261228",
+    "date": "2026-12-28",
+    "published": "2026-12-28",
+    "category": "legislacion",
+    "authority": "Superintendencia de Salud",
+    "title": "Circular IF 549 impide reiniciar o suspender los plazos de cobertura contractual de Isapres",
+    "summary": "La IF 549 modifica el Compendio de Beneficios para impedir que las Isapres reinicien, prorroguen o suspendan los plazos de cobertura al solicitar antecedentes adicionales. En PAM o mecanismo equivalente se computa desde la presentación inicial; exige trazabilidad de gestiones, devoluciones y reingresos. Los plazos contractuales máximos preexistentes son 60 días corridos para PAM y 30 días hábiles para reembolsos.",
+    "implications": "Entra en vigor un mes después de la notificación, para las solicitudes desde entonces; no consta la fecha de notificación. La introducción reconoce la excepción general de fuerza mayor o caso fortuito probado. No amplía prestaciones ni cobertura GES, CAEC o LRS; regula oportunidad y proceso de bonificación.",
+    "url": "https://www.superdesalud.gob.cl/app/uploads/2026/12/circular-if-n-549-2026.pdf",
+    "topics": [
+      "Isapres",
+      "Cobertura",
+      "Fiscalización",
+      "Plazos"
+    ],
+    "status": "Verificado",
+    "source_type": "Circular oficial",
+    "medication": "",
+    "additional_sources": [
+      "https://www.superdesalud.gob.cl/normativa/circular-if-n549-emision-28-12-2026/"
+    ]
+  },
+  {
+    "id": "minsal-plan-una-salud-mapocho-20261228",
+    "date": "2026-12-28",
+    "published": "2026-12-28",
+    "category": "actualidad",
+    "authority": "Ministerio de Salud",
+    "title": "Minsal anuncia Plan Una Salud para la cuenca del Mapocho",
+    "summary": "La ministra anunció una estrategia de mediano y largo plazo, en el marco del convenio interministerial de noviembre entre Salud, Agricultura y Medio Ambiente. Sus cuatro ejes son diagnóstico científico, coordinación institucional, revisión normativa y soluciones sostenibles.",
+    "implications": "Anuncio de hoja de ruta, no publicación de nuevas normas, financiamiento o metas ejecutadas. La alerta sanitaria y obligaciones ambientales no quedan levantadas por el anuncio. Seguir documentos operativos, responsables, presupuesto y evaluación.",
+    "url": "https://www.minsal.cl/ministra-chomali-anuncia-plan-para-la-cuenca-del-mapocho-con-enfoque-intersectorial-para-proteger-la-salud-la-seguridad-de-los-alimentos-y-el-medio-ambiente/",
+    "topics": [
+      "Mapocho",
+      "Una Salud",
+      "Salud ambiental",
+      "Vigilancia"
+    ],
+    "status": "Verificado",
+    "source_type": "Comunicado oficial",
+    "medication": "",
+    "additional_sources": []
+  },
+  {
+    "id": "presupuesto-2027-fonasa-glosa09-oncologia-20261219",
+    "date": "2026-12-19",
+    "published": "2026-12-19",
+    "category": "acceso",
+    "authority": "DIPRES · Fonasa",
+    "title": "Presupuesto 2027 fija techo para drogas oncológicas no GES y fiscalización de acceso",
+    "summary": "La glosa 09 de Fonasa (16/02/01) permite destinar hasta CLP 93.851.314.000 a drogas oncológicas no GES, incluidas de alto costo. La selección de medicamentos se hará por resolución conjunta Subsecretaría de Salud Pública/Fonasa, con propuesta de la Comisión Técnica; la selección de beneficiarios corresponde a comités hospitalarios. Compra vía Cenabast.",
+    "implications": "Fonasa debe informar trimestralmente ejecución, pacientes por Servicio y sexo, neoplasias y tiempo entre solicitud e inicio. En Araucanía Norte y Sur debe detallar disponibilidad GES/no GES, cáncer de mama, quiebres, pendientes e interrupciones y continuidad. Tope no es ejecución ni nueva lista de medicamentos. Ley 21.864 vigente desde 01/01/2027.",
+    "url": "https://www.dipres.gob.cl/597/articles-440977_doc_pdf.pdf?ts=1797952429#page=5",
+    "topics": [
+      "Oncología",
+      "GES",
+      "Presupuesto 2027",
+      "Cenabast"
+    ],
+    "status": "Verificado",
+    "source_type": "Ley de Presupuestos",
+    "medication": "",
+    "additional_sources": [
+      "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/19/44628/01/2922171.pdf"
+    ]
+  },
+  {
+    "id": "presupuesto-2027-fonasa-glosa10-sentencias-lrs-20261219",
+    "date": "2026-12-19",
+    "published": "2026-12-19",
+    "category": "acceso",
+    "authority": "DIPRES · Fonasa · Minsal",
+    "title": "Presupuesto exige informar sentencias de alto costo fuera de Ley Ricarte Soto",
+    "summary": "Glosa 10 Fonasa: informe trimestral 30 días después de cada trimestre debe identificar sentencias fuera de Ley 20.850 por patología y región, gasto Fonasa/Cenabast y casos pendientes, además de ejecución y restricciones de acceso. Antes del 31/03/2027 Minsal debe informar avance del siguiente decreto, tecnologías y problemas evaluados, costos, impacto de la rebaja y estudios de sostenibilidad.",
+    "implications": "Antes del 30/06/2027 Fonasa y Subsecretaría de Salud Pública informarán evaluación de adrenalina autoinyectable. La asignación pasa de CLP 189.695.752 miles en 2026 a 166.951.281 miles, no equivale al aporte global al Fondo. No fecha de publicación del decreto ni ampliación de cobertura. Ley 21.864 vigente desde 01/01/2027.",
+    "url": "https://www.dipres.gob.cl/597/articles-440977_doc_pdf.pdf?ts=1797952429#page=6",
+    "topics": [
+      "Ley Ricarte Soto",
+      "Tratamientos de alto costo",
+      "Judicialización",
+      "Presupuesto 2027"
+    ],
+    "status": "Verificado",
+    "source_type": "Ley de Presupuestos",
+    "medication": "",
+    "additional_sources": [
+      "https://www.dipres.gob.cl/597/articles-440977_doc_pdf.pdf?ts=1797952429#page=7",
+      "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/19/44628/01/2922171.pdf"
+    ]
+  },
+  {
+    "id": "presupuesto-2027-salud-publica-glosa32-ges-oncologia-20261219",
+    "date": "2026-12-19",
+    "published": "2026-12-19",
+    "category": "acceso",
+    "authority": "DIPRES · Subsecretaría de Salud Pública",
+    "title": "Presupuesto 2027 exige hoja de ruta para incorporar cánceres sin garantías GES",
+    "summary": "Glosa 32 de la Subsecretaría de Salud Pública (16/09/01) obliga a presentar antes del 30/06/2027 una hoja de ruta sobre cánceres sin garantías para el decreto GES 2028–2031: cartera propuesta, calendario, criterios, costos, estudio de verificación, capacidad por Servicio de Salud y oportunidad, particularmente en zonas extremas.",
+    "implications": "Incluye incidencia de cáncer de aparición temprana (15–49 años), acceso de adolescentes 15–19 años y evaluación de ampliar la garantía de cáncer en menores de 15 o crear una específica para adolescentes y adultos jóvenes. No incorpora automáticamente diagnósticos ni medicamentos; el decreto y su financiamiento deben tramitarse. Ley 21.864 vigente desde 01/01/2027.",
+    "url": "https://www.dipres.gob.cl/597/articles-440983_doc_pdf.pdf?ts=1797952439#page=10",
+    "topics": [
+      "Oncología",
+      "GES",
+      "Presupuesto 2027",
+      "Adolescentes"
+    ],
+    "status": "Verificado",
+    "source_type": "Ley de Presupuestos",
+    "medication": "",
+    "additional_sources": [
+      "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/19/44628/01/2922171.pdf"
+    ]
+  },
+  {
+    "id": "presupuesto-2027-salud-publica-glosas-politica-cancer-20261219",
+    "date": "2026-12-19",
+    "published": "2026-12-19",
+    "category": "legislacion",
+    "authority": "DIPRES · Subsecretaría de Salud Pública",
+    "title": "Presupuesto 2027 establece recursos y obligaciones de información para política nacional de cáncer",
+    "summary": "Glosa 04 autoriza hasta CLP 298.518.000 para contratar hasta 17 personas destinadas a la implementación de la Agencia Nacional de Prevención y Control del Cáncer y Unidad de Coordinación de Drogas de Alto Costo. Glosa 33 exige informe en marzo de metas, recursos y evaluación de la Política Nacional del Cáncer 2027; glosa 34 exige informar implementación de Ley 21.258 antes del 25/03/2027.",
+    "implications": "Son autorizaciones y deberes de informar a instancias parlamentarias, no acreditan contratación efectiva, aprobación de un nuevo plan o expansión de cobertura. La glosa 33 también establece periodicidad trimestral para partes de glosa 28 común. Ley 21.864 vigente desde 01/01/2027.",
+    "url": "https://www.dipres.gob.cl/597/articles-440983_doc_pdf.pdf?ts=1797952439#page=11",
+    "topics": [
+      "Política Nacional del Cáncer",
+      "Ley 21.258",
+      "Presupuesto 2027",
+      "Drogas de alto costo"
+    ],
+    "status": "Verificado",
+    "source_type": "Ley de Presupuestos",
+    "medication": "",
+    "additional_sources": [
+      "https://www.dipres.gob.cl/597/articles-440983_doc_pdf.pdf?ts=1797952439#page=4",
+      "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/19/44628/01/2922171.pdf"
+    ]
+  },
+  {
     "id": "rmedica-ges-oncologia-gradiente-casen-20261221",
     "date": "2026-12-21",
     "published": "2026-12-21",
