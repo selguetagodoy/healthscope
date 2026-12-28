@@ -1,5 +1,177 @@
 [
   {
+    "id": "supersalud-inf340-ges-oportunidad-octubre-20261222",
+    "date": "2026-11-23",
+    "published": "2026-12-22",
+    "category": "datos",
+    "authority": "Superintendencia de Salud",
+    "title": "Informe de fiscalización registra 69.124 garantías GES retrasadas al cierre de octubre",
+    "summary": "El informe 340, emitido el 23/11 y publicado el 22/12 según el índice institucional, analizó el registro SIGGES al 31/10: 426.209 garantías de oportunidad abiertas, 357.085 vigentes y 69.124 retrasadas (16,22%). Se redujeron 3,88% frente a septiembre. En cáncer, 17.893 de 65.188 garantías abiertas estaban retrasadas (27,45%).",
+    "implications": "Son garantías, no personas únicas. La Superintendencia instruye mensualmente a Fonasa elaborar planes de acción y reportar avances; el informe señala cumplimiento de los plazos de reporte. No acredita resolución de todos los retrasos, ni debe compararse directamente con glosas de listas de espera sin armonizar cortes y universos. No introduce nueva cobertura GES.",
+    "url": "https://www.superdesalud.gob.cl/app/uploads/2026/12/inf-fb-reg-340.pdf",
+    "topics": [
+      "GES",
+      "Garantía de oportunidad",
+      "Oncología",
+      "Fonasa",
+      "SIGGES"
+    ],
+    "status": "Verificado",
+    "source_type": "Informe oficial",
+    "medication": "",
+    "additional_sources": [
+      "https://www.superdesalud.gob.cl/tax-fiscalizacion/resultados-de-la-fiscalizacion-3031/informes-de-fiscalizacion-3218/",
+      "https://www.superdesalud.gob.cl/fiscalizacion/monitoreo-garantias-de-oportunidad-sector-publico-con-enfoque-de-genero-reporte-al-31-de-octubre-de-2026/"
+    ]
+  },
+  {
+    "id": "supersalud-inf347-cobertura-minima-20261222",
+    "date": "2026-11-27",
+    "published": "2026-12-22",
+    "category": "acceso",
+    "authority": "Superintendencia de Salud",
+    "title": "Fiscalización de Isapres detecta subbonificación en 40 de 100 prestaciones ambulatorias revisadas",
+    "summary": "El informe 347, emitido el 27/11 y publicado el 22/12, revisó 100 prestaciones de diez Isapres del período abril de 2025 a febrero de 2026, incluyendo salud mental, rehabilitación y tratamientos oncológicos. En 40 casos se identificó cobertura inferior a la correspondiente, por errores de cálculo, topes, aranceles o incumplimiento de cobertura del plan.",
+    "implications": "La muestra fue seleccionada por diferencias potenciales de cobertura; el 40% no representa una tasa nacional general. Se instruye revisar criterios de cobertura mínima, topes y aplicación de planes, no se anuncia ampliación de prestaciones ni una nueva obligación de financiación farmacéutica.",
+    "url": "https://www.superdesalud.gob.cl/app/uploads/2026/12/inf-fb-reg-347.pdf",
+    "topics": [
+      "Isapres",
+      "Cobertura mínima",
+      "Oncología",
+      "Fiscalización"
+    ],
+    "status": "Verificado",
+    "source_type": "Informe oficial",
+    "medication": "",
+    "additional_sources": [
+      "https://www.superdesalud.gob.cl/tax-fiscalizacion/resultados-de-la-fiscalizacion-3031/informes-de-fiscalizacion-3218/",
+      "https://www.superdesalud.gob.cl/fiscalizacion/informe-analisis-de-resultados-de-fiscalizacion-otorgamiento-de-beneficios-ambulatorios-cobertura-minima/"
+    ]
+  },
+  {
+    "id": "supersalud-inf348-negativa-cobertura-20261222",
+    "date": "2026-11-30",
+    "published": "2026-12-22",
+    "category": "acceso",
+    "authority": "Superintendencia de Salud",
+    "title": "Informe de fiscalización detecta deficiencias en 46 negativas de cobertura de Isapres",
+    "summary": "El informe 348, de 30/11 publicado el 22/12, evaluó 179 casos de negativas de cobertura informadas durante el primer semestre de 2026 por nueve Isapres. Identificó observaciones sustantivas en 46 (26%), notificación fuera de plazo en 21 y omisión de información sobre derecho a reclamar en 97.",
+    "implications": "Los resultados corresponden a la muestra de negativas, no a todas las solicitudes de cobertura. La fiscalización evalúa causales, evidencia, fundamentación y plazos de normas vigentes; prevé medidas correctivas según el caso. No son nuevas causales de denegación ni modificaciones a la cobertura GES.",
+    "url": "https://www.superdesalud.gob.cl/app/uploads/2026/12/inf-fb-reg-348.pdf",
+    "topics": [
+      "Isapres",
+      "Negativas de cobertura",
+      "Fiscalización",
+      "Derechos de pacientes"
+    ],
+    "status": "Verificado",
+    "source_type": "Informe oficial",
+    "medication": "",
+    "additional_sources": [
+      "https://www.superdesalud.gob.cl/tax-fiscalizacion/resultados-de-la-fiscalizacion-3031/informes-de-fiscalizacion-3218/",
+      "https://www.superdesalud.gob.cl/fiscalizacion/informe-analisis-de-resultados-de-fiscalizacion-negativa-de-cobertura/"
+    ]
+  },
+  {
+    "id": "minsal-plan-inversiones-2026-2030-20261218",
+    "date": "2026-12-18",
+    "published": "2026-12-18",
+    "category": "actualidad",
+    "authority": "Ministerio de Salud",
+    "title": "Minsal presenta Plan Nacional de Inversiones 2026–2030 con foco en capacidad resolutiva",
+    "summary": "El anuncio plantea priorizar necesidades territoriales, optimización de recintos existentes y equipamiento. Contempla continuidad de 56 CESFAM con término de obras entre marzo 2026 y marzo 2030 y 44 en ejecución al cierre del período; 15 nuevas iniciativas oncológicas junto a 10 en ejecución; 50 COSAM y continuidad financiera de 35 proyectos hospitalarios. Anuncia USD 5 millones anuales por cuatro años para diagnóstico en 23 recintos.",
+    "implications": "Es una hoja de ruta y no una adjudicación ni gasto ejecutado. El Minsal señala una cartera histórica de 1.464 proyectos con requerimiento referencial superior a CLP 19,9 billones sólo para infraestructura; no equivale al presupuesto del plan. Se debe verificar financiamiento, licitaciones y avance de proyectos específicos. No aumenta por sí misma prestaciones GES ni coberturas de fármacos.",
+    "url": "https://www.minsal.cl/plan-de-inversiones-2026-2030-minsal-presenta-nuevo-modelo-para-la-asignacion-de-recursos-y-gestion-de-la-infraestructura-sanitaria/",
+    "topics": [
+      "Inversión hospitalaria",
+      "APS",
+      "Oncología",
+      "Salud mental",
+      "Política sanitaria"
+    ],
+    "status": "Verificado",
+    "source_type": "Comunicado oficial",
+    "medication": ""
+  },
+  {
+    "id": "cenabast-clonazepam-621-1232-lr26",
+    "date": "2026-12-23",
+    "published": "2026-12-23",
+    "category": "compras",
+    "authority": "Cenabast · Mercado Público",
+    "title": "Cenabast publica licitación LR de clonazepam 0,5 mg por 46,5 millones de unidades solicitadas",
+    "summary": "El proceso 621-1232-LR26, compra 1000023330, fue publicado el 23/12 a las 10:14. La ficha solicita 46.474.996 comprimidos de clonazepam 0,5 mg no bucodispersable ni dispersable (código interno 100003290). Consta como Publicada, cierre 22/01/2027 a las 16:00 y adjudicación referencial 22/04/2027 a las 17:30.",
+    "implications": "Es un llamado de compra de gran magnitud, no una adjudicación. Preguntas hasta el 04/01 y respuestas el 11/01. La ficha indica toma de razón; el volumen requerido no acredita suministro, adjudicación, consumo efectivo ni cobertura clínica.",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=621-1232-LR26",
+    "topics": [
+      "Cenabast",
+      "Compras públicas",
+      "Salud mental",
+      "Medicamentos"
+    ],
+    "status": "Verificado",
+    "source_type": "Mercado Público",
+    "medication": "Clonazepam"
+  },
+  {
+    "id": "cenabast-buprenorfina-621-843-lr26-adjudicacion",
+    "date": "2026-12-16",
+    "published": "2026-12-16",
+    "category": "compras",
+    "authority": "Cenabast · Mercado Público",
+    "title": "Mercado Público registra adjudicación de proceso Cenabast de buprenorfina transdérmica",
+    "summary": "La ficha 621-843-LR26, compra 1000022925, registra estado Adjudicada y fecha efectiva de adjudicación 16/12/2026 a las 17:24:38. La licitación solicitaba 120.000 unidades de sistema transdérmico 10 mcg/h (código 100005282).",
+    "implications": "Antecedente recuperado en el corte del 28/12; no es una adjudicación de esa fecha. La ficha confirma estado y fecha, no se recuperó acta detallada de proveedor, monto adjudicado o entrega. La cantidad es la originalmente requerida, no la cantidad acreditada como adjudicada ni despachada.",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=j%2FrpELWvBOlQr5R9S4kHgw%3D%3D",
+    "topics": [
+      "Cenabast",
+      "Adjudicación",
+      "Medicamentos"
+    ],
+    "status": "Verificado",
+    "source_type": "Mercado Público",
+    "medication": "Buprenorfina"
+  },
+  {
+    "id": "cenabast-oligoelementos-621-881-lp26-adjudicacion",
+    "date": "2026-12-18",
+    "published": "2026-12-18",
+    "category": "compras",
+    "authority": "Cenabast · Mercado Público",
+    "title": "Mercado Público registra adjudicación de proceso Cenabast de oligoelementos inyectables",
+    "summary": "La ficha 621-881-LP26, compra 1000022738, registra estado Adjudicada y fecha efectiva de adjudicación 18/12/2026 a las 15:29:31. El proceso solicitaba 69.825 unidades de oligoelementos en solución inyectable ampolla 2 mL (código 100001101).",
+    "implications": "Antecedente recuperado en el corte del 28/12, no una adjudicación de ese día. No se recuperó acta detallada con monto, proveedor o cantidades definitivas. La cantidad solicitada no demuestra entrega ni disponibilidad efectiva.",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=+8%2FYaOUM2Lcpd4QpNx2z8w%3D%3D",
+    "topics": [
+      "Cenabast",
+      "Adjudicación",
+      "Nutrición parenteral"
+    ],
+    "status": "Verificado",
+    "source_type": "Mercado Público",
+    "medication": "Oligoelementos"
+  },
+  {
+    "id": "cenabast-jeringas-insulina-621-757-lr26-desierta",
+    "date": "2026-12-09",
+    "published": "2026-12-09",
+    "category": "compras",
+    "authority": "Cenabast · Mercado Público",
+    "title": "Proceso de gran volumen de jeringas para insulina figura desierto",
+    "summary": "La licitación 621-757-LR26, compra 1000023041, muestra estado Desierta y fecha de resultado 09/12 a las 09:08:32. El llamado solicitaba 222.300.000 jeringas de 1 mL, 100 UI, aguja fija 29–31G x 6 mm (código 100004535).",
+    "implications": "Antecedente de diciembre recuperado el 28/12. No se acredita causa específica de la declaración sin recuperar la resolución, ni un quiebre de stock o falta de tratamiento. Corresponde a un proceso específico y no a las existencias nacionales de jeringas.",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=COhgpwi4O7rYYZuV6299dQ%3D%3D",
+    "topics": [
+      "Cenabast",
+      "Diabetes",
+      "Insumos",
+      "Licitación desierta"
+    ],
+    "status": "Verificado",
+    "source_type": "Mercado Público",
+    "medication": ""
+  },
+  {
     "id": "minsal-compin-pdi-convenio-licencias-medicas-20261228",
     "date": "2026-12-28",
     "published": "2026-12-28",
