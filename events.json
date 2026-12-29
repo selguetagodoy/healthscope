@@ -1,5 +1,86 @@
 [
   {
+    "id": "isp-e6425-anticoagulantes-orales-20261224",
+    "date": "2026-12-24",
+    "published": "2026-12-24",
+    "category": "legislacion",
+    "authority": "Instituto de Salud Pública · ANAMED",
+    "title": "ISP dicta REX E6425 para actualizar folletos de seis anticoagulantes orales",
+    "summary": "La REX E6425, firmada el 24/12, exige a titulares de registros de dabigatrán, rivaroxabán, apixabán, edoxabán, acenocumarol y warfarina, en todas las presentaciones, modificar folletos al profesional y al paciente sobre sangrado vaginal anormal, menstruaciones intensas o prolongadas y rotura esplénica atraumática. El informe técnico de seguridad citado registra 29 eventos asociados a sangrado y ningún caso de rotura esplénica atraumática. Detectada en índice público el 29/12; se conserva fecha de dictación.",
+    "implications": "Los registros posteriores a publicación deben adecuarse también. Ordena publicación institucional y texto íntegro en Diario Oficial. Disponible en el índice ISP al 29/12; la fecha exacta de publicación web y la publicación en DO no se verificaron, ni se indica plazo expreso de adecuación. No es retiro de mercado ni modificación de cobertura; reportes de sospechas no acreditan causalidad individual.",
+    "url": "https://www.ispch.gob.cl/wp-content/uploads/resoluciones/37428_REx-ACO-ORAL-rotura-y-sangrado.pdf",
+    "topics": [
+      "Farmacovigilancia",
+      "Anticoagulantes",
+      "Folletos",
+      "Registros sanitarios"
+    ],
+    "status": "Verificado",
+    "source_type": "Resolución exenta ISP",
+    "medication": "Anticoagulantes orales",
+    "additional_sources": [
+      "https://www.ispch.gob.cl/resoluciones/?pag=1"
+    ]
+  },
+  {
+    "id": "isp-tiopurinas-colestasis-embarazo-20261228",
+    "date": "2026-12-28",
+    "published": "2026-12-28",
+    "category": "farmaceutico",
+    "authority": "Instituto de Salud Pública · ANAMED",
+    "title": "ISP alerta sobre riesgo de colestasis intrahepática del embarazo asociado a tiopurinas",
+    "summary": "El 28/12 el índice ANAMED publica una nota informativa de farmacovigilancia sobre azatioprina, 6-mercaptopurina y 6-tioguanina y riesgo de colestasis intrahepática del embarazo.",
+    "implications": "Publicación informativa; no se ha recuperado el documento adjunto, por lo que no se afirma frecuencia, modificación de ficha técnica ni nueva decisión de registro sanitario. No implica retiro ni indicación individual.",
+    "url": "https://www.ispch.gob.cl/alerta/nota-informativa-de-farmacovigilancia-tiopurinas-azatioprina-6-mercaptopurina-y-6-tioguanina-y-riesgo-de-colestasis-intrahepatica-del-embarazo/",
+    "topics": [
+      "Farmacovigilancia",
+      "Inmunosupresores",
+      "Oncohematología",
+      "Embarazo"
+    ],
+    "status": "Verificado",
+    "source_type": "Ficha oficial de farmacovigilancia",
+    "medication": "Azatioprina, 6-mercaptopurina y 6-tioguanina"
+  },
+  {
+    "id": "isp-alerta45-26-omeprazol-20261228",
+    "date": "2026-12-28",
+    "published": "2026-12-28",
+    "category": "farmaceutico",
+    "authority": "Instituto de Salud Pública · ANAMED",
+    "title": "ISP publica alerta de retiro 45/26 de omeprazol inyectable de BPH",
+    "summary": "ANAMED publicó el retiro 45/26 de omeprazol liofilizado para solución inyectable 40 mg de BPH SpA.",
+    "implications": "No se ha recuperado el documento adjunto para comprobar lotes, causa, alcance exacto o instrucciones. No extrapolar a todos los omeprazoles ni a otras presentaciones o proveedores. Consultar el documento oficial para identificar partidas afectadas.",
+    "url": "https://www.ispch.gob.cl/alerta/alerta-de-retiro-del-mercado-n-45-26-del-producto-farmaceutico-omeprazol-liofilizado-para-solucion-inyectable-40-mg-de-bph-spa/",
+    "topics": [
+      "Retiro de mercado",
+      "Medicamentos inyectables",
+      "Farmacovigilancia"
+    ],
+    "status": "Verificado",
+    "source_type": "Ficha oficial de alerta ISP",
+    "medication": "Omeprazol"
+  },
+  {
+    "id": "isp-alerta43-26-propofol-20261228",
+    "date": "2026-12-28",
+    "published": "2026-12-28",
+    "category": "farmaceutico",
+    "authority": "Instituto de Salud Pública · ANAMED",
+    "title": "ISP publica alerta de retiro 43/26 de propofol inyectable de Neoethicals",
+    "summary": "ANAMED publicó la alerta 43/26 de propofol emulsión inyectable 200 mg/20 mL de Neoethicals Chile S.P.A.",
+    "implications": "No se ha recuperado el documento adjunto para comprobar lotes, causa, alcance exacto o instrucciones. No extrapolar a todo propofol ni a proveedores no nombrados. Consultar documento oficial para identificar partidas afectadas.",
+    "url": "https://www.ispch.gob.cl/alerta/alerta-de-retiro-del-mercado-n-43-26-del-producto-farmaceutico-propofol-emulsion-inyectable-200-mg-20-ml-de-neoethicals-chile-s-p-a/",
+    "topics": [
+      "Retiro de mercado",
+      "Medicamentos inyectables",
+      "Farmacovigilancia"
+    ],
+    "status": "Verificado",
+    "source_type": "Ficha oficial de alerta ISP",
+    "medication": "Propofol"
+  },
+  {
     "id": "do-seremi-araucania-fragata-portuguesa-cp29878-20261229",
     "date": "2026-12-15",
     "published": "2026-12-29",
