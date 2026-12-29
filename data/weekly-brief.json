@@ -1,9 +1,9 @@
 {
   "window_start": "2026-12-23",
   "window_end": "2026-12-29",
-  "generated_at": "2026-12-29T01:40:22-03:00",
-  "last_monitor_at": "2026-12-29T04:38:44Z",
-  "extra_checked_at": "2026-12-29T01:40:22-03:00",
+  "generated_at": "2026-12-29T15:50:09-03:00",
+  "last_monitor_at": "2026-12-29T18:49:35Z",
+  "extra_checked_at": "2026-12-29T15:50:09-03:00",
   "legislative_tracker": {
     "updated": "2026-12-24",
     "projects": [
@@ -162,6 +162,70 @@
   },
   "schedule": "Cada 3 horas en jornada hábil; fin de semana, corte diario. Horario aproximado según UTC y estación.",
   "verified": [
+    {
+      "id": "do-seremi-araucania-fragata-portuguesa-cp29878-20261229",
+      "published": "2026-12-29",
+      "title": "Araucanía publica prohibición temporal de baño y recreación en cinco sectores costeros por fragata portuguesa",
+      "authority": "Seremi de Salud de La Araucanía",
+      "source_type": "Diario Oficial",
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/29/44635/01/2923110.pdf",
+      "topic": "Regulación y Congreso",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 2,
+      "status": "Verificado",
+      "summary": "Resolución Exenta CP 29.878, dictada el 15/12 y publicada el 29/12 (CVE 2923110). Declara zona de riesgo sanitario en las playas Porma, Puyehue, Peleco y Rucacura (Teodoro Schmidt) y Nigue Sur (Toltén). Prohíbe el baño y las actividades recreativas en las zonas marítimas y terrestres afectadas.",
+      "implications": "Rige desde su dictación sin esperar publicación, mientras se detecte Physalia physalis. Permite exclusivamente actividades extractivas y productivas con elementos de protección. Encomienda al Servicio de Salud Araucanía Sur difundir el protocolo clínico y dispone vigilancia y retiro coordinados. No se ha verificado levantamiento posterior; no constituye prohibición general del borde costero ni modifica cobertura de tratamientos.",
+      "new_since_previous": true
+    },
+    {
+      "id": "isp-alerta45-26-omeprazol-20261228",
+      "published": "2026-12-28",
+      "title": "ISP publica alerta de retiro 45/26 de omeprazol inyectable de BPH",
+      "authority": "Instituto de Salud Pública · ANAMED",
+      "source_type": "Ficha oficial de alerta ISP",
+      "url": "https://www.ispch.gob.cl/alerta/alerta-de-retiro-del-mercado-n-45-26-del-producto-farmaceutico-omeprazol-liofilizado-para-solucion-inyectable-40-mg-de-bph-spa/",
+      "topic": "Medicamentos y seguridad",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 7,
+      "status": "Verificado",
+      "summary": "ANAMED publicó el retiro 45/26 de omeprazol liofilizado para solución inyectable 40 mg de BPH SpA.",
+      "implications": "No se ha recuperado el documento adjunto para comprobar lotes, causa, alcance exacto o instrucciones. No extrapolar a todos los omeprazoles ni a otras presentaciones o proveedores. Consultar el documento oficial para identificar partidas afectadas.",
+      "new_since_previous": true
+    },
+    {
+      "id": "isp-alerta43-26-propofol-20261228",
+      "published": "2026-12-28",
+      "title": "ISP publica alerta de retiro 43/26 de propofol inyectable de Neoethicals",
+      "authority": "Instituto de Salud Pública · ANAMED",
+      "source_type": "Ficha oficial de alerta ISP",
+      "url": "https://www.ispch.gob.cl/alerta/alerta-de-retiro-del-mercado-n-43-26-del-producto-farmaceutico-propofol-emulsion-inyectable-200-mg-20-ml-de-neoethicals-chile-s-p-a/",
+      "topic": "Medicamentos y seguridad",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 7,
+      "status": "Verificado",
+      "summary": "ANAMED publicó la alerta 43/26 de propofol emulsión inyectable 200 mg/20 mL de Neoethicals Chile S.P.A.",
+      "implications": "No se ha recuperado el documento adjunto para comprobar lotes, causa, alcance exacto o instrucciones. No extrapolar a todo propofol ni a proveedores no nombrados. Consultar documento oficial para identificar partidas afectadas.",
+      "new_since_previous": true
+    },
+    {
+      "id": "isp-tiopurinas-colestasis-embarazo-20261228",
+      "published": "2026-12-28",
+      "title": "ISP alerta sobre riesgo de colestasis intrahepática del embarazo asociado a tiopurinas",
+      "authority": "Instituto de Salud Pública · ANAMED",
+      "source_type": "Ficha oficial de farmacovigilancia",
+      "url": "https://www.ispch.gob.cl/alerta/nota-informativa-de-farmacovigilancia-tiopurinas-azatioprina-6-mercaptopurina-y-6-tioguanina-y-riesgo-de-colestasis-intrahepatica-del-embarazo/",
+      "topic": "Medicamentos y seguridad",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 4,
+      "status": "Verificado",
+      "summary": "El 28/12 el índice ANAMED publica una nota informativa de farmacovigilancia sobre azatioprina, 6-mercaptopurina y 6-tioguanina y riesgo de colestasis intrahepática del embarazo.",
+      "implications": "Publicación informativa; no se ha recuperado el documento adjunto, por lo que no se afirma frecuencia, modificación de ficha técnica ni nueva decisión de registro sanitario. No implica retiro ni indicación individual.",
+      "new_since_previous": true
+    },
     {
       "id": "do-mma-7285-sustancias-peligrosas-industriales-20261228",
       "published": "2026-12-28",
@@ -341,6 +405,22 @@
   ],
   "candidates": [
     {
+      "id": "media-portal-red-salud-1675e802e858afa59f",
+      "published": "2026-12-29",
+      "title": "Internacional | Medicamento cubano NeuralCIM obtiene registro sanitario para tratar el Alzheimer",
+      "authority": "Portal Red Salud",
+      "source_type": "Prensa",
+      "url": "https://portalredsalud.cl/2026/12/29/internacional-medicamento-cubano-neuralcim-obtiene-registro-sanitario-para-tratar-el-alzheimer",
+      "topic": "Prensa especializada",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 3,
+      "status": "Pendiente de revisión",
+      "summary": "",
+      "implications": "",
+      "new_since_previous": true
+    },
+    {
       "id": "media-portal-red-salud-4805e637005fc5a6b6",
       "published": "2026-12-28",
       "title": "España: la farmacia, un aliado para cortar las cadenas de transmisión de las ITS",
@@ -354,7 +434,7 @@
       "status": "Pendiente de revisión",
       "summary": "",
       "implications": "",
-      "new_since_previous": true
+      "new_since_previous": false
     }
   ],
   "undated_social": [
@@ -595,6 +675,10 @@
     }
   ],
   "all_ids": [
+    "do-seremi-araucania-fragata-portuguesa-cp29878-20261229",
+    "isp-alerta45-26-omeprazol-20261228",
+    "isp-alerta43-26-propofol-20261228",
+    "isp-tiopurinas-colestasis-embarazo-20261228",
     "do-mma-7285-sustancias-peligrosas-industriales-20261228",
     "superdesalud-if549-plazos-continuos-20261228",
     "minsal-plan-una-salud-mapocho-20261228",
@@ -606,6 +690,7 @@
     "cenabast-clonazepam-621-1232-lr26",
     "do-fonasa-delegacion-mle-1g242-20261223",
     "fonasa-redes-acuerdos-gestion-2027-20261222",
+    "media-portal-red-salud-1675e802e858afa59f",
     "media-portal-red-salud-4805e637005fc5a6b6"
   ]
 }
