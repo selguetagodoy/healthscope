@@ -1,28 +1,5 @@
 [
   {
-    "id": "isp-e6425-anticoagulantes-orales-20261224",
-    "date": "2026-12-24",
-    "published": "2026-12-24",
-    "category": "legislacion",
-    "authority": "Instituto de Salud Pública · ANAMED",
-    "title": "ISP dicta REX E6425 para actualizar folletos de seis anticoagulantes orales",
-    "summary": "La REX E6425, firmada el 24/12, exige a titulares de registros de dabigatrán, rivaroxabán, apixabán, edoxabán, acenocumarol y warfarina, en todas las presentaciones, modificar folletos al profesional y al paciente sobre sangrado vaginal anormal, menstruaciones intensas o prolongadas y rotura esplénica atraumática. El informe técnico de seguridad citado registra 29 eventos asociados a sangrado y ningún caso de rotura esplénica atraumática. Detectada en índice público el 29/12; se conserva fecha de dictación.",
-    "implications": "Los registros posteriores a publicación deben adecuarse también. Ordena publicación institucional y texto íntegro en Diario Oficial. Disponible en el índice ISP al 29/12; la fecha exacta de publicación web y la publicación en DO no se verificaron, ni se indica plazo expreso de adecuación. No es retiro de mercado ni modificación de cobertura; reportes de sospechas no acreditan causalidad individual.",
-    "url": "https://www.ispch.gob.cl/wp-content/uploads/resoluciones/37428_REx-ACO-ORAL-rotura-y-sangrado.pdf",
-    "topics": [
-      "Farmacovigilancia",
-      "Anticoagulantes",
-      "Folletos",
-      "Registros sanitarios"
-    ],
-    "status": "Verificado",
-    "source_type": "Resolución exenta ISP",
-    "medication": "Anticoagulantes orales",
-    "additional_sources": [
-      "https://www.ispch.gob.cl/resoluciones/?pag=1"
-    ]
-  },
-  {
     "id": "isp-tiopurinas-colestasis-embarazo-20261228",
     "date": "2026-12-28",
     "published": "2026-12-28",
