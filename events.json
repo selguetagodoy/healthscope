@@ -19,30 +19,6 @@
     "medication": ""
   },
   {
-    "id": "minsal-glosa06-ges-no-ges-iii-trimestre-20261203",
-    "date": "2026-12-03",
-    "published": "2026-12-03",
-    "category": "acceso",
-    "authority": "Ministerio de Salud · Subsecretaría de Redes Asistenciales",
-    "title": "Informe trimestral de listas de espera: 65.447 garantías GES retrasadas a septiembre de 2026",
-    "summary": "El oficio CP 30128, del 3 de diciembre, remite el informe Glosa 06 al tercer trimestre. Al 30/09 se registraban 65.447 garantías retrasadas (1,74%); 63.786 personas únicas y mediana de retraso de 65 días. Las personas con garantía retrasada incluyen 4.132 por cáncer colorrectal, 2.967 por cáncer de mama, 479 por linfoma adulto y 86 por leucemia adulta (tabla 4).",
-    "implications": "El 97,75% informado como cumplimiento incluye garantías resueltas fuera de plazo y exceptuadas; no equivale a atenciones oportunas. No confundir número de personas con registros ni comparar automáticamente con el corte de octubre de otras fuentes. La fecha corresponde al oficio, no a la fecha de publicación web. Informe de acceso efectivo, sin cambios de cobertura GES.",
-    "url": "https://www.minsal.cl/wp-content/uploads/2026/12/Glosa-06-LE-III-trimestre-2026-oficio-e-informe.pdf#page=9",
-    "additional_sources": [
-      "https://www.minsal.cl/wp-content/uploads/2026/12/Glosa-06-LE-III-trimestre-2026-oficio-e-informe.pdf#page=11"
-    ],
-    "topics": [
-      "Listas de espera",
-      "GES",
-      "Oncología",
-      "Acceso",
-      "Glosa 06"
-    ],
-    "status": "Verificado",
-    "source_type": "Informe oficial Minsal al Congreso",
-    "medication": ""
-  },
-  {
     "id": "isp-anticoagulantes-rex-e6425-20261224",
     "date": "2026-12-24",
     "published": "2026-12-24",
@@ -1563,22 +1539,28 @@
   },
   {
     "id": "minsal-glosa6-20261202",
+    "date": "2026-12-03",
+    "published": "2026-12-03",
     "category": "datos",
-    "authority": "MINSAL · cifras reportadas por La Tercera",
-    "title": "Balance sanitario a septiembre: disminuyen retrasos GES y crece espera quirúrgica",
-    "summary": "Según el informe de Glosa 6 reportado el 2 de diciembre, las garantías GES retrasadas pasaron de 80.022 a 65.447 entre septiembre de 2025 y septiembre de 2026 (-18,2%). La espera quirúrgica aumentó 16,3% y su mediana pasó de 264 a 301 días.",
-    "implications": "Resultados de gestión dispares; cifras atribuidas a prensa que accedió al informe, pendiente contrastar archivo primario. No implica nuevas coberturas GES.",
-    "topics": [
-      "GES",
-      "Listas de espera",
-      "Gestión sanitaria"
+    "authority": "Ministerio de Salud · Subsecretaría de Redes Asistenciales",
+    "title": "Informe trimestral de listas de espera: 65.447 garantías GES retrasadas a septiembre de 2026",
+    "summary": "El oficio CP 30128, del 3 de diciembre, remite el informe Glosa 06 al tercer trimestre. Al 30/09 se registraban 65.447 garantías retrasadas (1,74%); 63.786 personas únicas y mediana de retraso de 65 días. Las personas con garantía retrasada incluyen 4.132 por cáncer colorrectal, 2.967 por cáncer de mama, 479 por linfoma adulto y 86 por leucemia adulta (tabla 4). La comparación interanual muestra 80.022 garantías retrasadas en septiembre de 2025.",
+    "implications": "El 97,75% informado como cumplimiento incluye garantías resueltas fuera de plazo y exceptuadas; no equivale a atenciones oportunas. No confundir número de personas con registros ni comparar automáticamente con el corte de octubre de otras fuentes. La fecha corresponde al oficio, no a la fecha de publicación web. Informe de acceso efectivo, sin cambios de cobertura GES. Antecedente de prensa del 02/12, reemplazado por contraste del oficio oficial (03/12).",
+    "url": "https://www.minsal.cl/wp-content/uploads/2026/12/Glosa-06-LE-III-trimestre-2026-oficio-e-informe.pdf#page=9",
+    "additional_sources": [
+      "https://www.minsal.cl/wp-content/uploads/2026/12/Glosa-06-LE-III-trimestre-2026-oficio-e-informe.pdf#page=11",
+      "https://www.latercera.com/nacional/noticia/luces-y-sombras-del-ultimo-balance-del-minsal-en-listas-de-espera-aumenta-la-productividad-y-crecen-las-cirugias-atrasadas/"
     ],
-    "medication": "",
-    "url": "https://www.latercera.com/nacional/noticia/luces-y-sombras-del-ultimo-balance-del-minsal-en-listas-de-espera-aumenta-la-productividad-y-crecen-las-cirugias-atrasadas/",
-    "date": "2026-12-02",
-    "published": "2026-12-02",
+    "topics": [
+      "Listas de espera",
+      "GES",
+      "Oncología",
+      "Acceso",
+      "Glosa 06"
+    ],
     "status": "Verificado",
-    "source_type": "Prensa atribuida"
+    "source_type": "Informe oficial Minsal al Congreso",
+    "medication": ""
   },
   {
     "id": "senado-18930-11-pagares-20261201",
