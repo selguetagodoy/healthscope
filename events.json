@@ -1,5 +1,26 @@
 [
   {
+    "id": "do-seremi-araucania-fragata-portuguesa-cp29878-20261229",
+    "date": "2026-12-15",
+    "published": "2026-12-29",
+    "category": "legislacion",
+    "authority": "Seremi de Salud de La Araucanía",
+    "title": "Araucanía publica prohibición temporal de baño y recreación en cinco sectores costeros por fragata portuguesa",
+    "summary": "Resolución Exenta CP 29.878, dictada el 15/12 y publicada el 29/12 (CVE 2923110). Declara zona de riesgo sanitario en las playas Porma, Puyehue, Peleco y Rucacura (Teodoro Schmidt) y Nigue Sur (Toltén). Prohíbe el baño y las actividades recreativas en las zonas marítimas y terrestres afectadas.",
+    "implications": "Rige desde su dictación sin esperar publicación, mientras se detecte Physalia physalis. Permite exclusivamente actividades extractivas y productivas con elementos de protección. Encomienda al Servicio de Salud Araucanía Sur difundir el protocolo clínico y dispone vigilancia y retiro coordinados. No se ha verificado levantamiento posterior; no constituye prohibición general del borde costero ni modifica cobertura de tratamientos.",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/29/44635/01/2923110.pdf",
+    "topics": [
+      "Salud ambiental",
+      "Riesgo sanitario",
+      "Araucanía",
+      "Fragata portuguesa"
+    ],
+    "status": "Verificado",
+    "source_type": "Diario Oficial",
+    "medication": "",
+    "cve": "2923110"
+  },
+  {
     "id": "superdesalud-if549-plazos-continuos-20261228",
     "date": "2026-12-28",
     "published": "2026-12-28",
