@@ -1,5 +1,70 @@
 [
   {
+    "id": "isp-guia-vigilancia-auditiva-e6419-20261224",
+    "date": "2026-12-24",
+    "published": "2026-12-24",
+    "category": "legislacion",
+    "authority": "Instituto de Salud Pública · Salud Ocupacional",
+    "title": "ISP aprueba guía técnica de vigilancia auditiva para trabajadores expuestos a ruido",
+    "summary": "La REX E6419, de 24 de diciembre, aprueba una guía técnica para evaluación auditiva de trabajadores con exposición ocupacional a ruido y deja sin efecto resoluciones que indica, según el registro oficial.",
+    "implications": "No se ha recuperado el texto íntegro de la guía ni las resoluciones reemplazadas, por lo que no se precisan requisitos técnicos, plazos o condiciones de vigencia. No es una modificación GES.",
+    "url": "https://ispch.cl/resoluciones/",
+    "topics": [
+      "Salud ocupacional",
+      "Guía técnica",
+      "Vigilancia auditiva"
+    ],
+    "status": "Verificado",
+    "source_type": "Índice oficial ISP; resolución adjunta no recuperada",
+    "medication": ""
+  },
+  {
+    "id": "minsal-glosa06-ges-no-ges-iii-trimestre-20261203",
+    "date": "2026-12-03",
+    "published": "2026-12-03",
+    "category": "acceso",
+    "authority": "Ministerio de Salud · Subsecretaría de Redes Asistenciales",
+    "title": "Informe trimestral de listas de espera: 65.447 garantías GES retrasadas a septiembre de 2026",
+    "summary": "El oficio CP 30128, del 3 de diciembre, remite el informe Glosa 06 al tercer trimestre. Al 30/09 se registraban 65.447 garantías retrasadas (1,74%); 63.786 personas únicas y mediana de retraso de 65 días. Las personas con garantía retrasada incluyen 4.132 por cáncer colorrectal, 2.967 por cáncer de mama, 479 por linfoma adulto y 86 por leucemia adulta (tabla 4).",
+    "implications": "El 97,75% informado como cumplimiento incluye garantías resueltas fuera de plazo y exceptuadas; no equivale a atenciones oportunas. No confundir número de personas con registros ni comparar automáticamente con el corte de octubre de otras fuentes. La fecha corresponde al oficio, no a la fecha de publicación web. Informe de acceso efectivo, sin cambios de cobertura GES.",
+    "url": "https://www.minsal.cl/wp-content/uploads/2026/12/Glosa-06-LE-III-trimestre-2026-oficio-e-informe.pdf#page=9",
+    "additional_sources": [
+      "https://www.minsal.cl/wp-content/uploads/2026/12/Glosa-06-LE-III-trimestre-2026-oficio-e-informe.pdf#page=11"
+    ],
+    "topics": [
+      "Listas de espera",
+      "GES",
+      "Oncología",
+      "Acceso",
+      "Glosa 06"
+    ],
+    "status": "Verificado",
+    "source_type": "Informe oficial Minsal al Congreso",
+    "medication": ""
+  },
+  {
+    "id": "isp-anticoagulantes-rex-e6425-20261224",
+    "date": "2026-12-24",
+    "published": "2026-12-24",
+    "category": "farmaceutico",
+    "authority": "Instituto de Salud Pública",
+    "title": "ISP modifica los folletos de información de seis anticoagulantes orales",
+    "summary": "La REX E6425, fechada el 24 de diciembre, figura en el índice oficial de medicamentos. Abarca dabigatrán, rivaroxabán, apixabán, edoxabán, acenocumarol y warfarina.",
+    "implications": "El documento adjunto no fue recuperado; no se afirma el contenido específico de los cambios, plazo de implementación ni relación jurídica con la nota informativa del 30/11. No supone retiro del mercado, modificación de cobertura o instrucción individual.",
+    "url": "https://www.ispch.cl/resoluciones/?pag=1&tipo=Medicamentos",
+    "additional_sources": [
+      "https://www.ispch.cl/wp-content/uploads/resoluciones/37428_REx-ACO-ORAL-rotura-y-sangrado.pdf"
+    ],
+    "topics": [
+      "Farmacovigilancia",
+      "Anticoagulantes",
+      "Información de medicamentos"
+    ],
+    "status": "Verificado",
+    "source_type": "Índice oficial ISP; resolución adjunta no recuperada",
+    "medication": "Dabigatrán, rivaroxabán, apixabán, edoxabán, acenocumarol y warfarina"
+  },
+  {
     "id": "isp-tiopurinas-colestasis-embarazo-20261228",
     "date": "2026-12-28",
     "published": "2026-12-28",
@@ -988,7 +1053,7 @@
     "authority": "Ministerio de Salud · Subsecretaría de Salud Pública",
     "title": "Minsal aprueba nueva norma técnica para aplicar el arancel de Libre Elección de Fonasa",
     "summary": "El Decreto Exento N.º 75 aprueba la Norma Técnica General N.º 267. Reordena en 24 títulos las reglas de funcionamiento para prestadores inscritos, incluida la emisión de bonos, los programas de atención, el cobro y los registros de respaldo.",
-    "implications": "Rige desde el primer día hábil posterior a su publicación. Desde entonces queda sin efecto la Resolución Exenta N.º 277 de 2011. Es una norma sobre la aplicación del arancel de Libre Elección; no es una actualización del decreto GES ni una decisión de cobertura de la Ley Ricarte Soto.",
+    "implications": "Rige desde el primer día hábil posterior a su publicación. Desde entonces queda sin efecto la Resolución Exenta N.º 277 de 2011. Es una norma sobre la aplicación del arancel de Libre Elección; no es una actualización del decreto GES ni una decisión de cobertura de la Ley Ricarte Soto. En el Título XXIII, Grupo 29, letras c/f (p. 81), la NTG remite a REX 1.099/2024 y sus actualizaciones; el Minsal identifica como listado DAC vigente la REX conjunta N.º 351 de 03/03/2026. Es una referencia anterior que conviene aclarar, no una nueva cobertura ni una conclusión sobre facturación.",
     "topics": [
       "Fonasa",
       "Modalidad de Libre Elección",
@@ -996,7 +1061,11 @@
       "Diario Oficial"
     ],
     "cve": "2914300",
-    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/18/44627/01/2914300.pdf"
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/18/44627/01/2914300.pdf",
+    "additional_sources": [
+      "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/18/44627/01/2914300.pdf#page=81",
+      "https://www.minsal.cl/drogas-oncologicas-de-alto-costo-dac/"
+    ]
   },
   {
     "date": "2026-12-17",
