@@ -1,5 +1,46 @@
 [
   {
+    "id": "isp-vincristina-rex-e6467-20261229",
+    "date": "2026-12-29",
+    "published": "2026-12-29",
+    "category": "farmaceutico",
+    "authority": "Instituto de Salud Pública · ANAMED",
+    "title": "ISP ordena actualizar folletos de vincristina por interacción con antifúngicos azólicos",
+    "summary": "La REX E6467 (ID 1175772) instruye a titulares de registros con vincristina incorporar advertencias sobre la asociación con azólicos sistémicos y ketoconazol, que puede aumentar concentraciones plasmáticas y gravedad de neurotoxicidad y otras reacciones adversas graves. El informe técnico recoge 154 sospechas de RAM con vincristina entre 11/01/2013 y 12/10/2026, siete con uso concomitante de azólicos.",
+    "implications": "Titulares con folletos no conformes deben someter cambios al ISP dentro de 90 días hábiles desde publicación; nuevas solicitudes o registros concedidos después deben cumplir. El acto ordena publicación institucional y texto íntegro en Diario Oficial. Fecha 29/12 según registro ISP, no se confirma fecha DO ni se calcula vencimiento. Las notificaciones de sospechas no equivalen a incidencia ni causalidad acreditada. No modifica acceso ni cobertura.",
+    "url": "https://www.ispch.cl/wp-content/uploads/resoluciones/37430_RESOLUCION-VINCRISTINA-Y-ANTIFUNGICOS-AZOLICOS%20(2).pdf",
+    "topics": [
+      "Farmacovigilancia",
+      "Oncohematología",
+      "Interacciones medicamentosas"
+    ],
+    "status": "Verificado",
+    "source_type": "Resolución exenta ISP E6467",
+    "medication": "Vincristina",
+    "additional_sources": [
+      "https://www.ispch.cl/resoluciones/"
+    ]
+  },
+  {
+    "id": "chilecompra-cm-insumos-dispositivos-2239-8-lr26",
+    "date": "2026-12-03",
+    "published": "2026-12-03",
+    "category": "acceso",
+    "authority": "ChileCompra",
+    "title": "ChileCompra abre convenio marco de insumos y dispositivos médicos",
+    "summary": "La licitación 2239-8-LR26, publicada el 03/12, contempla cinco grupos de insumos y dispositivos médicos y un período contractual de 36 meses. Al 30/12 se mantiene abierta: respuestas previstas 12/01/2027 23:59; recepción de ofertas hasta 26/01 15:15; adjudicación referencial 23/03 23:59.",
+    "implications": "Es un proceso abierto de adquisición por convenio marco, no adjudicación. Las fechas son referenciales conforme a ficha oficial. El alcance comprende insumos y dispositivos, no medicamentos ni tratamientos de alto costo; las exigencias de registro y trazabilidad dependen del producto.",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2239-8-LR26",
+    "topics": [
+      "Compras públicas",
+      "Dispositivos médicos",
+      "Convenio marco"
+    ],
+    "status": "Verificado",
+    "source_type": "Ficha oficial Mercado Público",
+    "medication": ""
+  },
+  {
     "id": "hph-biologicos-ambulatorios-20261228",
     "date": "2026-12-28",
     "published": "2026-12-28",
@@ -67,9 +108,9 @@
     "published": "2026-12-28",
     "category": "farmaceutico",
     "authority": "Instituto de Salud Pública · ANAMED",
-    "title": "ISP alerta sobre riesgo de colestasis intrahepática del embarazo asociado a tiopurinas",
-    "summary": "El 28/12 el índice ANAMED publica una nota informativa de farmacovigilancia sobre azatioprina, 6-mercaptopurina y 6-tioguanina y riesgo de colestasis intrahepática del embarazo.",
-    "implications": "Publicación informativa; no se ha recuperado el documento adjunto, por lo que no se afirma frecuencia, modificación de ficha técnica ni nueva decisión de registro sanitario. No implica retiro ni indicación individual.",
+    "title": "ISP alerta sobre colestasis intrahepática del embarazo y ordena actualizar folletos de tiopurinas",
+    "summary": "El 28/12 el índice ANAMED publica una nota informativa de farmacovigilancia sobre azatioprina, 6-mercaptopurina y 6-tioguanina y riesgo de colestasis intrahepática del embarazo. La REX E6466 de 29/12 (ID 1175763) instruye a los titulares actualizar advertencias de embarazo y reacciones adversas de azatioprina, 6-mercaptopurina y 6-tioguanina en todas sus presentaciones. El informe técnico cita 191 notificaciones de sospechas de RAM con azatioprina y 21 con mercaptopurina entre 2013 y 06/10/2026, sin casos identificados de colestasis intrahepática del embarazo.",
+    "implications": "Los folletos no conformes deben someter su modificación a aprobación del ISP en un máximo de 90 días hábiles desde la publicación de la resolución; nuevas solicitudes o registros concedidos después de esa publicación deben cumplir. La resolución manda publicar en sitio institucional y texto completo en Diario Oficial; el índice indica 29/12, aún no se confirma fecha DO ni se calcula vencimiento. No implica retiro ni cambio de cobertura.",
     "url": "https://www.ispch.gob.cl/alerta/nota-informativa-de-farmacovigilancia-tiopurinas-azatioprina-6-mercaptopurina-y-6-tioguanina-y-riesgo-de-colestasis-intrahepatica-del-embarazo/",
     "topics": [
       "Farmacovigilancia",
@@ -78,8 +119,12 @@
       "Embarazo"
     ],
     "status": "Verificado",
-    "source_type": "Ficha oficial de farmacovigilancia",
-    "medication": "Azatioprina, 6-mercaptopurina y 6-tioguanina"
+    "source_type": "Nota oficial de farmacovigilancia y REX ISP E6466 del 29/12",
+    "medication": "Azatioprina, 6-mercaptopurina y 6-tioguanina",
+    "additional_sources": [
+      "https://www.ispch.cl/wp-content/uploads/resoluciones/37431_ID-1175763-RESOLUCION-TIOPURINAS%20(2).pdf",
+      "https://www.ispch.cl/resoluciones/"
+    ]
   },
   {
     "id": "isp-alerta45-26-omeprazol-20261228",
@@ -184,7 +229,8 @@
     "medication": "",
     "additional_sources": [
       "https://www.minsal.cl/minsal-habilita-plataforma-de-datos-intersectoriales-estandarizados-con-la-calidad-del-agua-del-rio-mapocho/",
-      "https://www.gob.cl/reportemapocho/"
+      "https://www.gob.cl/reportemapocho/",
+      "https://repositoriodeis.minsal.cl/Publicaciones/vigilancia_calidad_de_aguas.html"
     ]
   },
   {
