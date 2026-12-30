@@ -1,9 +1,9 @@
 {
   "window_start": "2026-12-23",
   "window_end": "2026-12-29",
-  "generated_at": "2026-12-29T15:50:09-03:00",
-  "last_monitor_at": "2026-12-29T18:49:35Z",
-  "extra_checked_at": "2026-12-29T15:50:09-03:00",
+  "generated_at": "2026-12-29T22:21:21-03:00",
+  "last_monitor_at": "2026-12-30T01:19:56Z",
+  "extra_checked_at": "2026-12-29T22:21:21-03:00",
   "legislative_tracker": {
     "updated": "2026-12-24",
     "projects": [
@@ -176,7 +176,7 @@
       "status": "Verificado",
       "summary": "Resolución Exenta CP 29.878, dictada el 15/12 y publicada el 29/12 (CVE 2923110). Declara zona de riesgo sanitario en las playas Porma, Puyehue, Peleco y Rucacura (Teodoro Schmidt) y Nigue Sur (Toltén). Prohíbe el baño y las actividades recreativas en las zonas marítimas y terrestres afectadas.",
       "implications": "Rige desde su dictación sin esperar publicación, mientras se detecte Physalia physalis. Permite exclusivamente actividades extractivas y productivas con elementos de protección. Encomienda al Servicio de Salud Araucanía Sur difundir el protocolo clínico y dispone vigilancia y retiro coordinados. No se ha verificado levantamiento posterior; no constituye prohibición general del borde costero ni modifica cobertura de tratamientos.",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "isp-alerta45-26-omeprazol-20261228",
@@ -192,7 +192,7 @@
       "status": "Verificado",
       "summary": "ANAMED publicó el retiro 45/26 de omeprazol liofilizado para solución inyectable 40 mg de BPH SpA.",
       "implications": "No se ha recuperado el documento adjunto para comprobar lotes, causa, alcance exacto o instrucciones. No extrapolar a todos los omeprazoles ni a otras presentaciones o proveedores. Consultar el documento oficial para identificar partidas afectadas.",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "isp-alerta43-26-propofol-20261228",
@@ -208,7 +208,7 @@
       "status": "Verificado",
       "summary": "ANAMED publicó la alerta 43/26 de propofol emulsión inyectable 200 mg/20 mL de Neoethicals Chile S.P.A.",
       "implications": "No se ha recuperado el documento adjunto para comprobar lotes, causa, alcance exacto o instrucciones. No extrapolar a todo propofol ni a proveedores no nombrados. Consultar documento oficial para identificar partidas afectadas.",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "isp-tiopurinas-colestasis-embarazo-20261228",
@@ -224,7 +224,7 @@
       "status": "Verificado",
       "summary": "El 28/12 el índice ANAMED publica una nota informativa de farmacovigilancia sobre azatioprina, 6-mercaptopurina y 6-tioguanina y riesgo de colestasis intrahepática del embarazo.",
       "implications": "Publicación informativa; no se ha recuperado el documento adjunto, por lo que no se afirma frecuencia, modificación de ficha técnica ni nueva decisión de registro sanitario. No implica retiro ni indicación individual.",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "do-mma-7285-sustancias-peligrosas-industriales-20261228",
@@ -307,6 +307,22 @@
       "new_since_previous": false
     },
     {
+      "id": "isp-anticoagulantes-rex-e6425-20261224",
+      "published": "2026-12-24",
+      "title": "ISP modifica los folletos de información de seis anticoagulantes orales",
+      "authority": "Instituto de Salud Pública",
+      "source_type": "Índice oficial ISP; resolución adjunta no recuperada",
+      "url": "https://www.ispch.cl/wp-content/uploads/resoluciones/37428_REx-ACO-ORAL-rotura-y-sangrado.pdf",
+      "topic": "Medicamentos y seguridad",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 7,
+      "status": "Verificado",
+      "summary": "La REX E6425, fechada el 24 de diciembre, figura en el índice oficial de medicamentos. Abarca dabigatrán, rivaroxabán, apixabán, edoxabán, acenocumarol y warfarina.",
+      "implications": "El documento adjunto no fue recuperado; no se afirma el contenido específico de los cambios, plazo de implementación ni relación jurídica con la nota informativa del 30/11. No supone retiro del mercado, modificación de cobertura o instrucción individual.",
+      "new_since_previous": true
+    },
+    {
       "id": "do-ley-21866-reajuste-salud-aps-20261224",
       "published": "2026-12-24",
       "title": "Ley de reajuste encarga a Minsal definir criterios de compra del PNI y actualiza el financiamiento de APS municipal",
@@ -321,6 +337,22 @@
       "summary": "El artículo 105 de la Ley 21.866, publicada en edición extraordinaria del Diario Oficial, encarga a Minsal definir mediante resolución fundada los criterios técnicos de cálculo de adquisiciones del Programa Nacional de Inmunizaciones (PNI) y procedimientos para registrar, controlar y justificar mermas. La Ley 21.866, publicada en la edición extraordinaria del Diario Oficial, incluye desde el 1 de enero de 2027 el aumento de la asignación por calidad de trato de la Ley 20.645 (artículos 18 y 19), de CLP 24.707.147.000 a CLP 26.507.147.000, y desplaza a 2028 el inicio de su fórmula de reajuste anual. El artículo 57 actualiza para enero-diciembre 2027 los aportes mensuales complementarios de APS municipal del DFL 3/2025 de Hacienda, asociados a cotizaciones de la Ley 21.735: máximo CLP 27.238.963.015 para comunas urbanas y rurales y CLP 239.824.741 para comunas costo fijo.",
       "implications": "La disposición del PNI no fija cantidades, precios, umbrales de mermas, vacunas nuevas ni fecha para la resolución de implementación. No equivale a una licitación, adjudicación o cambio del calendario de vacunación. El siguiente hito verificable será la resolución fundada. La asignación premia mejoras del trato al usuario de establecimientos municipales y se financia en el primer año con cargo a Salud y, si falta, Tesoro Público. Los aportes complementarios se vinculan a nuevas cotizaciones previsionales; no constituyen un nuevo monto del aporte per cápita de APS. Estas disposiciones no modifican la cobertura de medicamentos, GES ni Ley Ricarte Soto. Adicionalmente, el artículo 17 fija remuneraciones mínimas brutas mensuales para las categorías c–f de APS municipal de jornada completa, con reajustes desde 01/12/2026 y 01/09/2027; los artículos 58–59 complementan reglas de pago y financiamiento de los aportes.",
       "new_since_previous": false
+    },
+    {
+      "id": "isp-guia-vigilancia-auditiva-e6419-20261224",
+      "published": "2026-12-24",
+      "title": "ISP aprueba guía técnica de vigilancia auditiva para trabajadores expuestos a ruido",
+      "authority": "Instituto de Salud Pública · Salud Ocupacional",
+      "source_type": "Índice oficial ISP; resolución adjunta no recuperada",
+      "url": "https://ispch.cl/resoluciones/",
+      "topic": "Regulación y Congreso",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 2,
+      "status": "Verificado",
+      "summary": "La REX E6419, de 24 de diciembre, aprueba una guía técnica para evaluación auditiva de trabajadores con exposición ocupacional a ruido y deja sin efecto resoluciones que indica, según el registro oficial.",
+      "implications": "No se ha recuperado el texto íntegro de la guía ni las resoluciones reemplazadas, por lo que no se precisan requisitos técnicos, plazos o condiciones de vigencia. No es una modificación GES.",
+      "new_since_previous": true
     },
     {
       "id": "uv-proyectos-ia-priorizacion-oncologica-20261224",
@@ -418,7 +450,7 @@
       "status": "Pendiente de revisión",
       "summary": "",
       "implications": "",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "media-portal-red-salud-4805e637005fc5a6b6",
@@ -553,14 +585,14 @@
       "name": "Cooperativa",
       "url": "https://www.cooperativa.cl/noticias/site/tax/port/all/rss____1.xml",
       "status": "ok",
-      "items_seen": 0,
+      "items_seen": 1,
       "errors": []
     },
     {
       "name": "Diario El Día",
       "url": "https://www.diarioeldia.cl/rss/salud/",
       "status": "ok",
-      "items_seen": 17,
+      "items_seen": 19,
       "errors": []
     },
     {
@@ -684,7 +716,9 @@
     "minsal-plan-una-salud-mapocho-20261228",
     "minsal-compin-pdi-convenio-licencias-medicas-20261228",
     "do-minsal-enps-1565-20261226",
+    "isp-anticoagulantes-rex-e6425-20261224",
     "do-ley-21866-reajuste-salud-aps-20261224",
+    "isp-guia-vigilancia-auditiva-e6419-20261224",
     "uv-proyectos-ia-priorizacion-oncologica-20261224",
     "supersalud-if-548-derechos-beneficios-20261223",
     "cenabast-clonazepam-621-1232-lr26",

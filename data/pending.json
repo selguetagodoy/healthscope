@@ -1,6 +1,21 @@
 [
   {
     "authority": "Ministerio de Salud",
+    "captured_at": "2026-12-29T22:19:56-03:00",
+    "category": "actualidad",
+    "date": "2026-12-29",
+    "id": "minsal-noticias-6b00cba5c47f3d588b",
+    "medication": "",
+    "published": "2026-12-29",
+    "source_id": "minsal-noticias",
+    "source_type": "Fuente oficial",
+    "status": "Pendiente de revisión",
+    "summary": "El Ministerio de Salud, con el objetivo de resguardar la salud de la población, informa de una Alerta Alimentaria Internacional por la posible presencia de semillas de Abrus precatorius en pimienta importada marca Chiquilín. Esta alerta se origina tras la notificación del Sistema de Alerta Rápida para Alimentos y Piensos (RASFF), que informó la distribución […] La entrada MINSAL informa Alerta Alimentaria Internacional por presencia de semilla tóxica (Abrus precatorius) en pimienta marca Chiquilín se publicó primero en Ministerio de Salud de Chile .",
+    "title": "MINSAL informa Alerta Alimentaria Internacional por presencia de semilla tóxica (Abrus precatorius) en pimienta marca Chiquilín",
+    "url": "https://www.minsal.cl/minsal-informa-alerta-alimentaria-internacional-por-presencia-de-semilla-toxica-abrus-precatorius-en-pimienta-marca-chiquilin"
+  },
+  {
+    "authority": "Ministerio de Salud",
     "captured_at": "2026-12-29T15:49:35-03:00",
     "category": "actualidad",
     "date": "2026-12-29",
@@ -163,6 +178,51 @@
     "summary": "",
     "title": "Internacional | Medicamento cubano NeuralCIM obtiene registro sanitario para tratar el Alzheimer",
     "url": "https://portalredsalud.cl/2026/12/29/internacional-medicamento-cubano-neuralcim-obtiene-registro-sanitario-para-tratar-el-alzheimer"
+  },
+  {
+    "authority": "Diario El Día",
+    "captured_at": "2026-12-29T22:19:56-03:00",
+    "category": "prensa",
+    "date": "2026-12-29",
+    "id": "media-diarioeldia-4ef7918b01a394a60b",
+    "medication": "",
+    "published": "2026-12-29",
+    "source_id": "media-diarioeldia",
+    "source_type": "Prensa",
+    "status": "Pendiente de revisión",
+    "summary": "",
+    "title": "Concluyen obras estructurales de CESFAM El Palqui: capacidad de atención se triplicará",
+    "url": "https://www.diarioeldia.cl/articulo/concluyen-obras-estructurales-de-cesfam-el-palqui-capacidad-de-atencion-se-triplicara-ch-3c0d5573fe0a1f23"
+  },
+  {
+    "authority": "Diario El Día",
+    "captured_at": "2026-12-29T22:19:56-03:00",
+    "category": "prensa",
+    "date": "2026-12-29",
+    "id": "media-diarioeldia-3300c698c19497e1c1",
+    "medication": "",
+    "published": "2026-12-29",
+    "source_id": "media-diarioeldia",
+    "source_type": "Prensa",
+    "status": "Pendiente de revisión",
+    "summary": "",
+    "title": "Autoridad sanitaria descarta contaminación en el mar por crecida de ríos",
+    "url": "https://www.diarioeldia.cl/articulo/autoridad-sanitaria-descarta-contaminacion-en-el-mar-por-crecida-de-rios-ch-9760f978771b871e"
+  },
+  {
+    "authority": "Cooperativa",
+    "captured_at": "2026-12-29T22:19:56-03:00",
+    "category": "prensa",
+    "date": "2026-12-29",
+    "id": "media-cooperativa-ff35c7bbf09abf17b9",
+    "medication": "",
+    "published": "2026-12-29",
+    "source_id": "media-cooperativa",
+    "source_type": "Prensa",
+    "status": "Pendiente de revisión",
+    "summary": "",
+    "title": "Gobierno llamó a prevenir incendios para Año Nuevo ante pronóstico de altas temperaturas",
+    "url": "https://www.cooperativa.cl/noticias/pais/tiempo/gobierno-llamo-a-prevenir-incendios-para-ano-nuevo-ante-pronostico-de/2026-12-29/214755.html"
   },
   {
     "authority": "Portal Red Salud",
