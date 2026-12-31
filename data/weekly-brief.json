@@ -1,9 +1,9 @@
 {
   "window_start": "2026-12-24",
   "window_end": "2026-12-30",
-  "generated_at": "2026-12-30T15:27:41-03:00",
-  "last_monitor_at": "2026-12-30T18:26:21Z",
-  "extra_checked_at": "2026-12-30T15:27:41-03:00",
+  "generated_at": "2026-12-30T22:03:03-03:00",
+  "last_monitor_at": "2026-12-31T01:01:34Z",
+  "extra_checked_at": "2026-12-30T22:03:03-03:00",
   "legislative_tracker": {
     "updated": "2026-12-24",
     "projects": [
@@ -163,6 +163,22 @@
   "schedule": "Cada 3 horas en jornada hábil; fin de semana, corte diario. Horario aproximado según UTC y estación.",
   "verified": [
     {
+      "id": "isp-vincristina-rex-e6467-20261229",
+      "published": "2026-12-29",
+      "title": "ISP ordena actualizar folletos de vincristina por interacción con antifúngicos azólicos",
+      "authority": "Instituto de Salud Pública · ANAMED",
+      "source_type": "Resolución exenta ISP E6467",
+      "url": "https://www.ispch.cl/wp-content/uploads/resoluciones/37430_RESOLUCION-VINCRISTINA-Y-ANTIFUNGICOS-AZOLICOS%20(2).pdf",
+      "topic": "Medicamentos y seguridad",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 7,
+      "status": "Verificado",
+      "summary": "La REX E6467 (ID 1175772) instruye a titulares de registros con vincristina incorporar advertencias sobre la asociación con azólicos sistémicos y ketoconazol, que puede aumentar concentraciones plasmáticas y gravedad de neurotoxicidad y otras reacciones adversas graves. El informe técnico recoge 154 sospechas de RAM con vincristina entre 11/01/2013 y 12/10/2026, siete con uso concomitante de azólicos.",
+      "implications": "Titulares con folletos no conformes deben someter cambios al ISP dentro de 90 días hábiles desde publicación; nuevas solicitudes o registros concedidos después deben cumplir. El acto ordena publicación institucional y texto íntegro en Diario Oficial. Fecha 29/12 según registro ISP, no se confirma fecha DO ni se calcula vencimiento. Las notificaciones de sospechas no equivalen a incidencia ni causalidad acreditada. No modifica acceso ni cobertura.",
+      "new_since_previous": true
+    },
+    {
       "id": "do-seremi-araucania-fragata-portuguesa-cp29878-20261229",
       "published": "2026-12-29",
       "title": "Araucanía publica prohibición temporal de baño y recreación en cinco sectores costeros por fragata portuguesa",
@@ -192,7 +208,7 @@
       "status": "Verificado",
       "summary": "El establecimiento informó el 28/12 que durante el segundo semestre de 2026 comenzó a aplicar un protocolo para administrar determinados tratamientos biológicos de manera ambulatoria y bajo supervisión clínica, sin hospitalización. Informó 455 pacientes con artritis reumatoide bajo control GES, 134 con lupus, 73 pacientes reumatológicos incorporados a Ley Ricarte Soto y aproximadamente 2.000 pacientes reumatológicos bajo control.",
       "implications": "La medida permite reducir la dependencia de camas de UTI para algunas terapias según la institución, sin resultados cuantificados ni medicamentos específicos identificados. Es una implementación asistencial local, no una ampliación nacional de cobertura GES o Ley Ricarte Soto ni confirmación de uso de inmunoglobulinas.",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "isp-alerta45-26-omeprazol-20261228",
@@ -229,17 +245,17 @@
     {
       "id": "isp-tiopurinas-colestasis-embarazo-20261228",
       "published": "2026-12-28",
-      "title": "ISP alerta sobre riesgo de colestasis intrahepática del embarazo asociado a tiopurinas",
+      "title": "ISP alerta sobre colestasis intrahepática del embarazo y ordena actualizar folletos de tiopurinas",
       "authority": "Instituto de Salud Pública · ANAMED",
-      "source_type": "Ficha oficial de farmacovigilancia",
+      "source_type": "Nota oficial de farmacovigilancia y REX ISP E6466 del 29/12",
       "url": "https://www.ispch.gob.cl/alerta/nota-informativa-de-farmacovigilancia-tiopurinas-azatioprina-6-mercaptopurina-y-6-tioguanina-y-riesgo-de-colestasis-intrahepatica-del-embarazo/",
       "topic": "Medicamentos y seguridad",
       "vote_result": "",
       "vote_totals": "",
       "score": 4,
       "status": "Verificado",
-      "summary": "El 28/12 el índice ANAMED publica una nota informativa de farmacovigilancia sobre azatioprina, 6-mercaptopurina y 6-tioguanina y riesgo de colestasis intrahepática del embarazo.",
-      "implications": "Publicación informativa; no se ha recuperado el documento adjunto, por lo que no se afirma frecuencia, modificación de ficha técnica ni nueva decisión de registro sanitario. No implica retiro ni indicación individual.",
+      "summary": "El 28/12 el índice ANAMED publica una nota informativa de farmacovigilancia sobre azatioprina, 6-mercaptopurina y 6-tioguanina y riesgo de colestasis intrahepática del embarazo. La REX E6466 de 29/12 (ID 1175763) instruye a los titulares actualizar advertencias de embarazo y reacciones adversas de azatioprina, 6-mercaptopurina y 6-tioguanina en todas sus presentaciones. El informe técnico cita 191 notificaciones de sospechas de RAM con azatioprina y 21 con mercaptopurina entre 2013 y 06/10/2026, sin casos identificados de colestasis intrahepática del embarazo.",
+      "implications": "Los folletos no conformes deben someter su modificación a aprobación del ISP en un máximo de 90 días hábiles desde la publicación de la resolución; nuevas solicitudes o registros concedidos después de esa publicación deben cumplir. La resolución manda publicar en sitio institucional y texto completo en Diario Oficial; el índice indica 29/12, aún no se confirma fecha DO ni se calcula vencimiento. No implica retiro ni cambio de cobertura.",
       "new_since_previous": false
     },
     {
@@ -418,7 +434,7 @@
       "status": "Pendiente de revisión",
       "summary": "",
       "implications": "",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "media-portal-red-salud-a33be2e370f6309728",
@@ -434,7 +450,7 @@
       "status": "Pendiente de revisión",
       "summary": "",
       "implications": "",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "media-portal-red-salud-4805e637005fc5a6b6",
@@ -569,7 +585,7 @@
       "name": "Cooperativa",
       "url": "https://www.cooperativa.cl/noticias/site/tax/port/all/rss____1.xml",
       "status": "ok",
-      "items_seen": 1,
+      "items_seen": 2,
       "errors": []
     },
     {
@@ -691,6 +707,7 @@
     }
   ],
   "all_ids": [
+    "isp-vincristina-rex-e6467-20261229",
     "do-seremi-araucania-fragata-portuguesa-cp29878-20261229",
     "hph-biologicos-ambulatorios-20261228",
     "isp-alerta45-26-omeprazol-20261228",
