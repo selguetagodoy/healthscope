@@ -1,9 +1,9 @@
 {
-  "window_start": "2026-12-24",
-  "window_end": "2026-12-30",
-  "generated_at": "2026-12-30T22:03:03-03:00",
-  "last_monitor_at": "2026-12-31T01:01:34Z",
-  "extra_checked_at": "2026-12-30T22:03:03-03:00",
+  "window_start": "2026-12-25",
+  "window_end": "2026-12-31",
+  "generated_at": "2026-12-31T15:44:03-03:00",
+  "last_monitor_at": "2026-12-31T18:42:42Z",
+  "extra_checked_at": "2026-12-31T15:44:03-03:00",
   "legislative_tracker": {
     "updated": "2026-12-24",
     "projects": [
@@ -163,6 +163,22 @@
   "schedule": "Cada 3 horas en jornada hábil; fin de semana, corte diario. Horario aproximado según UTC y estación.",
   "verified": [
     {
+      "id": "superdesalud-if-15169-contratos-electronicos-20261230",
+      "published": "2026-12-30",
+      "title": "Isapres: se posterga al 3 de mayo de 2027 la aplicación de las nuevas reglas de contratación y desafiliación electrónica",
+      "authority": "Superintendencia de Salud · Intendencia de Fondos y Seguros Previsionales de Salud",
+      "source_type": "Resolución exenta",
+      "url": "https://www.superdesalud.gob.cl/normativa/resolucion-exenta-if-n15169-emision-30-12-2026/",
+      "topic": "Regulación y Congreso",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 2,
+      "status": "Verificado",
+      "summary": "La Resolución Exenta IF 15.169 acogió parcialmente los recursos de cinco isapres contra la Circular IF 532, prevista para el 1 de enero. Solo si no logran validar la identidad al recibir una solicitud de desafiliación podrán diferir su respuesta hasta el día hábil siguiente. Deberán registrar las gestiones y respetar la fecha original de recepción para el desahucio.",
+      "implications": "En la contratación electrónica, las verificaciones alternativas de identidad o renta podrán acreditarse mediante registros íntegros y suficientes por al menos cinco años. De lo contrario se exigirá conservar la documentación correspondiente. Los recursos jerárquicos subsidiarios se remitieron al superintendente. La resolución no modifica la cobertura de prestaciones.",
+      "new_since_previous": true
+    },
+    {
       "id": "isp-vincristina-rex-e6467-20261229",
       "published": "2026-12-29",
       "title": "ISP ordena actualizar folletos de vincristina por interacción con antifúngicos azólicos",
@@ -176,7 +192,7 @@
       "status": "Verificado",
       "summary": "La REX E6467 (ID 1175772) instruye a titulares de registros con vincristina incorporar advertencias sobre la asociación con azólicos sistémicos y ketoconazol, que puede aumentar concentraciones plasmáticas y gravedad de neurotoxicidad y otras reacciones adversas graves. El informe técnico recoge 154 sospechas de RAM con vincristina entre 11/01/2013 y 12/10/2026, siete con uso concomitante de azólicos.",
       "implications": "Titulares con folletos no conformes deben someter cambios al ISP dentro de 90 días hábiles desde publicación; nuevas solicitudes o registros concedidos después deben cumplir. El acto ordena publicación institucional y texto íntegro en Diario Oficial. Fecha 29/12 según registro ISP, no se confirma fecha DO ni se calcula vencimiento. Las notificaciones de sospechas no equivalen a incidencia ni causalidad acreditada. No modifica acceso ni cobertura.",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "do-seremi-araucania-fragata-portuguesa-cp29878-20261229",
@@ -302,7 +318,7 @@
       "vote_totals": "",
       "score": 0,
       "status": "Verificado",
-      "summary": "La ministra anunció una estrategia de mediano y largo plazo, en el marco del convenio interministerial de noviembre entre Salud, Agricultura y Medio Ambiente. Sus cuatro ejes son diagnóstico científico, coordinación institucional, revisión normativa y soluciones sostenibles. El 29/12 Minsal anunció la habilitación de una plataforma pública con datos estandarizados e históricos de calidad de agua de la cuenca, coordinada por la División de Emergencias Sanitarias. Se inició con datos de la Seremi Metropolitana y la DGA; las demás fuentes se incorporarán gradualmente.",
+      "summary": "La ministra anunció una estrategia de mediano y largo plazo, en el marco del convenio interministerial de noviembre entre Salud, Agricultura y Medio Ambiente. Sus cuatro ejes son diagnóstico científico, coordinación institucional, revisión normativa y soluciones sostenibles. El 29/12 Minsal anunció la habilitación de una plataforma pública con datos estandarizados e históricos de calidad de agua de la cuenca, coordinada por la División de Emergencias Sanitarias. Se inició con datos de la Seremi Metropolitana y la DGA; las demás fuentes se incorporarán gradualmente. En el balance del 30 de diciembre, el Gobierno informó que las 19 bocatomas de riego seguían operativas. La medición de manganeso de las 07:00 en la bocatoma San Enrique fue de 0,485 mg/L, por cuarto día bajo el límite para la captación. El dato corresponde al agua antes de su potabilización, no a la red domiciliaria ni a toda la cuenca.",
       "implications": "Anuncio de hoja de ruta, no publicación de nuevas normas, financiamiento o metas ejecutadas. La alerta sanitaria y obligaciones ambientales no quedan levantadas por el anuncio. Seguir documentos operativos, responsables, presupuesto y evaluación. La publicación de la plataforma es un avance operativo, no evidencia de que todos los registros se encuentren integrados ni de que la emergencia haya terminado.",
       "new_since_previous": false
     },
@@ -336,70 +352,6 @@
       "status": "Verificado",
       "summary": "La Resolución Exenta N.º 1.565, publicada el 26 de diciembre, aprueba la estrategia decenal como marco rector de las acciones estatales de prevención. Contempla tres pilares: articulación intersectorial, decisiones informadas por evidencia y equidad e inclusión; seis componentes de intervención y nueve objetivos estratégicos.",
       "implications": "La estrategia orienta los programas existentes, la prevención comunitaria, la comunicación segura, el apoyo en crisis y la continuidad de cuidados. El acto ordena difundir el anexo íntegro de 111 páginas por medio de DIPRECE; el anexo no figura en el PDF del Diario Oficial y no se recuperó su versión oficial íntegra en este corte. No establece por sí solo una nueva cobertura GES, financiación específica ni obligación de adquisición de medicamentos.",
-      "new_since_previous": false
-    },
-    {
-      "id": "isp-anticoagulantes-rex-e6425-20261224",
-      "published": "2026-12-24",
-      "title": "ISP modifica los folletos de información de seis anticoagulantes orales",
-      "authority": "Instituto de Salud Pública",
-      "source_type": "Índice oficial ISP; resolución adjunta no recuperada",
-      "url": "https://www.ispch.cl/wp-content/uploads/resoluciones/37428_REx-ACO-ORAL-rotura-y-sangrado.pdf",
-      "topic": "Medicamentos y seguridad",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 7,
-      "status": "Verificado",
-      "summary": "La REX E6425, fechada el 24 de diciembre, figura en el índice oficial de medicamentos. Abarca dabigatrán, rivaroxabán, apixabán, edoxabán, acenocumarol y warfarina.",
-      "implications": "El documento adjunto no fue recuperado; no se afirma el contenido específico de los cambios, plazo de implementación ni relación jurídica con la nota informativa del 30/11. No supone retiro del mercado, modificación de cobertura o instrucción individual.",
-      "new_since_previous": false
-    },
-    {
-      "id": "do-ley-21866-reajuste-salud-aps-20261224",
-      "published": "2026-12-24",
-      "title": "Ley de reajuste encarga a Minsal definir criterios de compra del PNI y actualiza el financiamiento de APS municipal",
-      "authority": "Ministerio de Hacienda",
-      "source_type": "Diario Oficial",
-      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/24/44632-B/01/2924757.pdf#page=8",
-      "topic": "Regulación y Congreso",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 2,
-      "status": "Verificado",
-      "summary": "El artículo 105 de la Ley 21.866, publicada en edición extraordinaria del Diario Oficial, encarga a Minsal definir mediante resolución fundada los criterios técnicos de cálculo de adquisiciones del Programa Nacional de Inmunizaciones (PNI) y procedimientos para registrar, controlar y justificar mermas. La Ley 21.866, publicada en la edición extraordinaria del Diario Oficial, incluye desde el 1 de enero de 2027 el aumento de la asignación por calidad de trato de la Ley 20.645 (artículos 18 y 19), de CLP 24.707.147.000 a CLP 26.507.147.000, y desplaza a 2028 el inicio de su fórmula de reajuste anual. El artículo 57 actualiza para enero-diciembre 2027 los aportes mensuales complementarios de APS municipal del DFL 3/2025 de Hacienda, asociados a cotizaciones de la Ley 21.735: máximo CLP 27.238.963.015 para comunas urbanas y rurales y CLP 239.824.741 para comunas costo fijo.",
-      "implications": "La disposición del PNI no fija cantidades, precios, umbrales de mermas, vacunas nuevas ni fecha para la resolución de implementación. No equivale a una licitación, adjudicación o cambio del calendario de vacunación. El siguiente hito verificable será la resolución fundada. La asignación premia mejoras del trato al usuario de establecimientos municipales y se financia en el primer año con cargo a Salud y, si falta, Tesoro Público. Los aportes complementarios se vinculan a nuevas cotizaciones previsionales; no constituyen un nuevo monto del aporte per cápita de APS. Estas disposiciones no modifican la cobertura de medicamentos, GES ni Ley Ricarte Soto. Adicionalmente, el artículo 17 fija remuneraciones mínimas brutas mensuales para las categorías c–f de APS municipal de jornada completa, con reajustes desde 01/12/2026 y 01/09/2027; los artículos 58–59 complementan reglas de pago y financiamiento de los aportes.",
-      "new_since_previous": false
-    },
-    {
-      "id": "isp-guia-vigilancia-auditiva-e6419-20261224",
-      "published": "2026-12-24",
-      "title": "ISP aprueba guía técnica de vigilancia auditiva para trabajadores expuestos a ruido",
-      "authority": "Instituto de Salud Pública · Salud Ocupacional",
-      "source_type": "Índice oficial ISP; resolución adjunta no recuperada",
-      "url": "https://ispch.cl/resoluciones/",
-      "topic": "Regulación y Congreso",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 2,
-      "status": "Verificado",
-      "summary": "La REX E6419, de 24 de diciembre, aprueba una guía técnica para evaluación auditiva de trabajadores con exposición ocupacional a ruido y deja sin efecto resoluciones que indica, según el registro oficial.",
-      "implications": "No se ha recuperado el texto íntegro de la guía ni las resoluciones reemplazadas, por lo que no se precisan requisitos técnicos, plazos o condiciones de vigencia. No es una modificación GES.",
-      "new_since_previous": false
-    },
-    {
-      "id": "uv-proyectos-ia-priorizacion-oncologica-20261224",
-      "published": "2026-12-24",
-      "title": "Universidad de Valparaíso anuncia dos proyectos de investigación sobre diagnóstico y priorización oncológica",
-      "authority": "Universidad de Valparaíso",
-      "source_type": "Comunicado universitario",
-      "url": "https://ingenieria.uv.cl/academicos-rodrigo-salas-y-erik-schulze-se-adjudican-fondos-de-investigacion?print=pdf",
-      "topic": "Medicamentos y seguridad",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 0,
-      "status": "Verificado",
-      "summary": "La UV comunica que dos académicos se adjudicaron fondos internos de investigación: Rodrigo Salas estudiará IA explicable para diagnóstico asistido de cáncer; Erik Schulze desarrollará un modelo multicriterio de priorización de pacientes oncológicos basado en juicios expertos y simulación.",
-      "implications": "Se trata de financiamiento académico y proyectos por ejecutar, no de algoritmos validados, herramientas implementadas, modificación de las garantías de oportunidad o criterios clínicos vigentes.",
       "new_since_previous": false
     }
   ],
@@ -585,7 +537,7 @@
       "name": "Cooperativa",
       "url": "https://www.cooperativa.cl/noticias/site/tax/port/all/rss____1.xml",
       "status": "ok",
-      "items_seen": 2,
+      "items_seen": 3,
       "errors": []
     },
     {
@@ -652,13 +604,13 @@
       "url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php",
       "status": "ok",
       "dates_checked": [
+        "2026-12-31",
         "2026-12-30",
         "2026-12-29",
         "2026-12-28",
         "2026-12-27",
         "2026-12-26",
-        "2026-12-25",
-        "2026-12-24"
+        "2026-12-25"
       ],
       "errors": [],
       "items_seen": 0
@@ -707,6 +659,7 @@
     }
   ],
   "all_ids": [
+    "superdesalud-if-15169-contratos-electronicos-20261230",
     "isp-vincristina-rex-e6467-20261229",
     "do-seremi-araucania-fragata-portuguesa-cp29878-20261229",
     "hph-biologicos-ambulatorios-20261228",
@@ -718,10 +671,6 @@
     "minsal-plan-una-salud-mapocho-20261228",
     "minsal-compin-pdi-convenio-licencias-medicas-20261228",
     "do-minsal-enps-1565-20261226",
-    "isp-anticoagulantes-rex-e6425-20261224",
-    "do-ley-21866-reajuste-salud-aps-20261224",
-    "isp-guia-vigilancia-auditiva-e6419-20261224",
-    "uv-proyectos-ia-priorizacion-oncologica-20261224",
     "media-portal-red-salud-1675e802e858afa59f",
     "actor-colmed-81843b0686846ae3d6",
     "media-portal-red-salud-a33be2e370f6309728",
