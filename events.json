@@ -22,6 +22,28 @@
     "medication": ""
   },
   {
+    "id": "camara-sanna-acompanamiento-18803-13-20261230",
+    "date": "2026-12-30",
+    "published": "2026-12-30",
+    "category": "legislacion",
+    "authority": "Cámara de Diputadas y Diputados · Comisión de Trabajo",
+    "title": "Comisión de Trabajo aprueba en general ampliar el permiso de acompañamiento SANNA",
+    "summary": "La Cámara informó el 30 de diciembre que el proyecto 18.803-13 avanzó en general en comisión. Propone incluir a menores de 20 años en casos de cáncer, trasplante o fase terminal, y elevar de menores de 5 a menores de 15 años el límite para enfermedades graves con hospitalización en UCI o UTI.",
+    "implications": "El seguro permite ausentarse del trabajo y recibir un subsidio durante el acompañamiento. La propuesta aún no está vigente y no modifica la cobertura de los tratamientos.",
+    "url": "https://www.camara.cl/cms/2026/12/30/trabajo-legislara-para-ampliar-la-cobertura-de-la-ley-sanna/",
+    "additional_sources": [
+      "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19486&prmBOLETIN=18803-13"
+    ],
+    "topics": [
+      "Oncología",
+      "Trasplantes",
+      "SANNA"
+    ],
+    "source_type": "Comunicado de la Cámara",
+    "status": "Verificado",
+    "medication": ""
+  },
+  {
     "id": "isp-vincristina-rex-e6467-20261229",
     "date": "2026-12-29",
     "published": "2026-12-29",
@@ -517,6 +539,27 @@
     ],
     "status": "Verificado",
     "source_type": "Comunicado oficial judicial",
+    "medication": ""
+  },
+  {
+    "id": "isp-3955-folletos-profesionales-20260806",
+    "date": "2026-08-06",
+    "published": "2026-08-06",
+    "category": "legislacion",
+    "authority": "Instituto de Salud Pública",
+    "title": "ISP exige remitir los folletos profesionales autorizados y sus actualizaciones",
+    "summary": "La Resolución Exenta E 3.955/26, firmada el 6 de agosto, fijó el 31 de diciembre de 2026 como plazo de recepción de los folletos de registros vigentes o con suspensión voluntaria de distribución. Exige un correo por registro, con las versiones limpias en Word y PDF.",
+    "implications": "Tras la publicación inicial en el sitio del ISP, los titulares deben remitir las modificaciones autorizadas por el mismo procedimiento. La publicación es progresiva y no implica un cambio en las indicaciones ni en el financiamiento.",
+    "url": "https://www.ispch.cl/wp-content/uploads/resoluciones/37037_3955-2026.pdf#page=4",
+    "additional_sources": [
+      "https://www.ispch.cl/informacion-al-profesional-v2/"
+    ],
+    "topics": [
+      "Registro sanitario",
+      "Información al profesional"
+    ],
+    "source_type": "Resolución ISP · fecha de firma",
+    "status": "Verificado",
     "medication": ""
   },
   {
