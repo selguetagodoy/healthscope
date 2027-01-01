@@ -1,9 +1,9 @@
 {
   "window_start": "2026-12-25",
   "window_end": "2026-12-31",
-  "generated_at": "2026-12-31T15:44:03-03:00",
-  "last_monitor_at": "2026-12-31T18:42:42Z",
-  "extra_checked_at": "2026-12-31T15:44:03-03:00",
+  "generated_at": "2026-12-31T22:24:04-03:00",
+  "last_monitor_at": "2027-01-01T01:23:32Z",
+  "extra_checked_at": "2026-12-31T22:24:04-03:00",
   "legislative_tracker": {
     "updated": "2026-12-24",
     "projects": [
@@ -176,6 +176,22 @@
       "status": "Verificado",
       "summary": "La Resolución Exenta IF 15.169 acogió parcialmente los recursos de cinco isapres contra la Circular IF 532, prevista para el 1 de enero. Solo si no logran validar la identidad al recibir una solicitud de desafiliación podrán diferir su respuesta hasta el día hábil siguiente. Deberán registrar las gestiones y respetar la fecha original de recepción para el desahucio.",
       "implications": "En la contratación electrónica, las verificaciones alternativas de identidad o renta podrán acreditarse mediante registros íntegros y suficientes por al menos cinco años. De lo contrario se exigirá conservar la documentación correspondiente. Los recursos jerárquicos subsidiarios se remitieron al superintendente. La resolución no modifica la cobertura de prestaciones.",
+      "new_since_previous": false
+    },
+    {
+      "id": "camara-sanna-acompanamiento-18803-13-20261230",
+      "published": "2026-12-30",
+      "title": "Comisión de Trabajo aprueba en general ampliar el permiso de acompañamiento SANNA",
+      "authority": "Cámara de Diputadas y Diputados · Comisión de Trabajo",
+      "source_type": "Comunicado de la Cámara",
+      "url": "https://www.camara.cl/cms/2026/12/30/trabajo-legislara-para-ampliar-la-cobertura-de-la-ley-sanna/",
+      "topic": "Regulación y Congreso",
+      "vote_result": "",
+      "vote_totals": "",
+      "score": 2,
+      "status": "Verificado",
+      "summary": "La Cámara informó el 30 de diciembre que el proyecto 18.803-13 avanzó en general en comisión. Propone incluir a menores de 20 años en casos de cáncer, trasplante o fase terminal, y elevar de menores de 5 a menores de 15 años el límite para enfermedades graves con hospitalización en UCI o UTI.",
+      "implications": "El seguro permite ausentarse del trabajo y recibir un subsidio durante el acompañamiento. La propuesta aún no está vigente y no modifica la cobertura de los tratamientos.",
       "new_since_previous": true
     },
     {
@@ -537,7 +553,7 @@
       "name": "Cooperativa",
       "url": "https://www.cooperativa.cl/noticias/site/tax/port/all/rss____1.xml",
       "status": "ok",
-      "items_seen": 3,
+      "items_seen": 1,
       "errors": []
     },
     {
@@ -660,6 +676,7 @@
   ],
   "all_ids": [
     "superdesalud-if-15169-contratos-electronicos-20261230",
+    "camara-sanna-acompanamiento-18803-13-20261230",
     "isp-vincristina-rex-e6467-20261229",
     "do-seremi-araucania-fragata-portuguesa-cp29878-20261229",
     "hph-biologicos-ambulatorios-20261228",

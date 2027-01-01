@@ -46,6 +46,21 @@
   },
   {
     "authority": "Portal Red Salud",
+    "captured_at": "2026-12-31T22:23:32-03:00",
+    "category": "prensa",
+    "date": "2026-12-31",
+    "id": "media-portal-red-salud-627e5d57479e65d185",
+    "medication": "",
+    "published": "2026-12-31",
+    "source_id": "media-portal-red-salud",
+    "source_type": "Prensa",
+    "status": "Pendiente de revisión",
+    "summary": "",
+    "title": "Columna de opinión: ¿Felicidad por obligación?",
+    "url": "https://portalredsalud.cl/2026/12/31/columna-felicidad-por-obligacion-ano-nuevo"
+  },
+  {
+    "authority": "Portal Red Salud",
     "captured_at": "2026-12-31T15:42:42-03:00",
     "category": "prensa",
     "date": "2026-12-31",
@@ -103,6 +118,21 @@
     "summary": "",
     "title": "Schalper anunció 150 millones de dólares en inversión pública para enfrentar el desempleo",
     "url": "https://www.cooperativa.cl/noticias/pais/trabajo/proyectos/schalper-anuncio-150-millones-de-dolares-en-inversion-publica-para/2026-12-31/150049.html"
+  },
+  {
+    "authority": "Cooperativa",
+    "captured_at": "2026-12-31T22:23:32-03:00",
+    "category": "prensa",
+    "date": "2026-12-31",
+    "id": "media-cooperativa-388b8a4b280e798821",
+    "medication": "",
+    "published": "2026-12-31",
+    "source_id": "media-cooperativa",
+    "source_type": "Prensa",
+    "status": "Pendiente de revisión",
+    "summary": "",
+    "title": "Qué esperar de EE.UU. en 2027: Carrera presidencial, más poder demócrata y ofensiva en Cuba",
+    "url": "https://www.cooperativa.cl/noticias/mundo/ee-uu/donald-trump/que-esperar-de-ee-uu-en-2027-carrera-presidencial-mas-poder-democrata/2026-12-31/205029.html"
   },
   {
     "authority": "Ministerio de Salud",
