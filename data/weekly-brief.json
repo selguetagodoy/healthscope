@@ -1,9 +1,9 @@
 {
-  "window_start": "2026-12-25",
-  "window_end": "2026-12-31",
-  "generated_at": "2026-12-31T22:24:04-03:00",
-  "last_monitor_at": "2027-01-01T01:23:32Z",
-  "extra_checked_at": "2026-12-31T22:24:04-03:00",
+  "window_start": "2026-12-26",
+  "window_end": "2027-01-01",
+  "generated_at": "2027-01-01T15:52:50-03:00",
+  "last_monitor_at": "2027-01-01T18:51:32Z",
+  "extra_checked_at": "2027-01-01T15:52:50-03:00",
   "legislative_tracker": {
     "updated": "2026-12-24",
     "projects": [
@@ -192,7 +192,7 @@
       "status": "Verificado",
       "summary": "La Cámara informó el 30 de diciembre que el proyecto 18.803-13 avanzó en general en comisión. Propone incluir a menores de 20 años en casos de cáncer, trasplante o fase terminal, y elevar de menores de 5 a menores de 15 años el límite para enfermedades graves con hospitalización en UCI o UTI.",
       "implications": "El seguro permite ausentarse del trabajo y recibir un subsidio durante el acompañamiento. La propuesta aún no está vigente y no modifica la cobertura de los tratamientos.",
-      "new_since_previous": true
+      "new_since_previous": false
     },
     {
       "id": "isp-vincristina-rex-e6467-20261229",
@@ -553,7 +553,7 @@
       "name": "Cooperativa",
       "url": "https://www.cooperativa.cl/noticias/site/tax/port/all/rss____1.xml",
       "status": "ok",
-      "items_seen": 1,
+      "items_seen": 0,
       "errors": []
     },
     {
@@ -620,13 +620,13 @@
       "url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php",
       "status": "ok",
       "dates_checked": [
+        "2027-01-01",
         "2026-12-31",
         "2026-12-30",
         "2026-12-29",
         "2026-12-28",
         "2026-12-27",
-        "2026-12-26",
-        "2026-12-25"
+        "2026-12-26"
       ],
       "errors": [],
       "items_seen": 0
@@ -664,14 +664,12 @@
     {
       "id": "camara-xml-votos",
       "name": "Cámara · Votaciones oficiales XML",
-      "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarVotacionesXAnno?prmAnno=2026",
-      "status": "ok",
+      "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarVotacionesXAnno?prmAnno=2027",
+      "status": "error",
       "items_seen": 0,
-      "annual_records": 2027,
-      "latest_date": "2026-12-23",
-      "week_records": 0,
-      "budget_context_records": 0,
-      "errors": []
+      "errors": [
+        "Empty annual vote collection"
+      ]
     }
   ],
   "all_ids": [

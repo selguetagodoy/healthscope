@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T22:24:04-03:00",
+  "checked_at": "2027-01-01T15:52:50-03:00",
   "diario": [],
   "legislative": [],
   "sources": [
@@ -9,13 +9,13 @@
       "url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php",
       "status": "ok",
       "dates_checked": [
+        "2027-01-01",
         "2026-12-31",
         "2026-12-30",
         "2026-12-29",
         "2026-12-28",
         "2026-12-27",
-        "2026-12-26",
-        "2026-12-25"
+        "2026-12-26"
       ],
       "errors": [],
       "items_seen": 0
@@ -53,14 +53,12 @@
     {
       "id": "camara-xml-votos",
       "name": "Cámara · Votaciones oficiales XML",
-      "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarVotacionesXAnno?prmAnno=2026",
-      "status": "ok",
+      "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarVotacionesXAnno?prmAnno=2027",
+      "status": "error",
       "items_seen": 0,
-      "annual_records": 2027,
-      "latest_date": "2026-12-23",
-      "week_records": 0,
-      "budget_context_records": 0,
-      "errors": []
+      "errors": [
+        "Empty annual vote collection"
+      ]
     }
   ]
 }
