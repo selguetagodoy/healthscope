@@ -1,9 +1,9 @@
 {
-  "window_start": "2026-12-26",
-  "window_end": "2027-01-01",
-  "generated_at": "2027-01-01T22:13:42-03:00",
-  "last_monitor_at": "2027-01-02T01:12:19Z",
-  "extra_checked_at": "2027-01-01T22:13:42-03:00",
+  "window_start": "2026-12-27",
+  "window_end": "2027-01-02",
+  "generated_at": "2027-01-02T17:08:56-03:00",
+  "last_monitor_at": "2027-01-02T20:08:02Z",
+  "extra_checked_at": "2027-01-02T17:08:56-03:00",
   "legislative_tracker": {
     "updated": "2026-12-24",
     "projects": [
@@ -353,22 +353,6 @@
       "summary": "El Ministerio de Salud informó la suscripción de un convenio de colaboración para que COMPIN obtenga antecedentes migratorios relevantes para revisar licencias médicas vigentes. Contempla una fase transitoria de intercambio de información y una segunda de interoperabilidad tecnológica entre ambos organismos.",
       "implications": "Es un acuerdo institucional de fiscalización, no una nueva causal de rechazo automático ni una sanción individual. El comunicado no contiene el convenio íntegro, el calendario de implementación, los campos de datos compartidos ni las condiciones de acceso. No cambia cobertura GES, Ley Ricarte Soto ni prestaciones farmacéuticas.",
       "new_since_previous": false
-    },
-    {
-      "id": "do-minsal-enps-1565-20261226",
-      "published": "2026-12-26",
-      "title": "Minsal aprueba Estrategia Nacional para la Prevención del Suicidio 2026–2035",
-      "authority": "Ministerio de Salud · Subsecretaría de Salud Pública",
-      "source_type": "Diario Oficial",
-      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/26/44633/01/2922403.pdf",
-      "topic": "Regulación y Congreso",
-      "vote_result": "",
-      "vote_totals": "",
-      "score": 2,
-      "status": "Verificado",
-      "summary": "La Resolución Exenta N.º 1.565, publicada el 26 de diciembre, aprueba la estrategia decenal como marco rector de las acciones estatales de prevención. Contempla tres pilares: articulación intersectorial, decisiones informadas por evidencia y equidad e inclusión; seis componentes de intervención y nueve objetivos estratégicos.",
-      "implications": "La estrategia orienta los programas existentes, la prevención comunitaria, la comunicación segura, el apoyo en crisis y la continuidad de cuidados. El acto ordena difundir el anexo íntegro de 111 páginas por medio de DIPRECE; el anexo no figura en el PDF del Diario Oficial y no se recuperó su versión oficial íntegra en este corte. No establece por sí solo una nueva cobertura GES, financiación específica ni obligación de adquisición de medicamentos.",
-      "new_since_previous": false
     }
   ],
   "candidates": [
@@ -620,13 +604,13 @@
       "url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php",
       "status": "ok",
       "dates_checked": [
+        "2027-01-02",
         "2027-01-01",
         "2026-12-31",
         "2026-12-30",
         "2026-12-29",
         "2026-12-28",
-        "2026-12-27",
-        "2026-12-26"
+        "2026-12-27"
       ],
       "errors": [],
       "items_seen": 0
@@ -685,7 +669,6 @@
     "superdesalud-if549-plazos-continuos-20261228",
     "minsal-plan-una-salud-mapocho-20261228",
     "minsal-compin-pdi-convenio-licencias-medicas-20261228",
-    "do-minsal-enps-1565-20261226",
     "media-portal-red-salud-1675e802e858afa59f",
     "actor-colmed-81843b0686846ae3d6",
     "media-portal-red-salud-a33be2e370f6309728",
