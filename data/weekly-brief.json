@@ -1,9 +1,9 @@
 {
   "window_start": "2026-12-26",
   "window_end": "2027-01-01",
-  "generated_at": "2027-01-01T15:52:50-03:00",
-  "last_monitor_at": "2027-01-01T18:51:32Z",
-  "extra_checked_at": "2027-01-01T15:52:50-03:00",
+  "generated_at": "2027-01-01T22:13:42-03:00",
+  "last_monitor_at": "2027-01-02T01:12:19Z",
+  "extra_checked_at": "2027-01-01T22:13:42-03:00",
   "legislative_tracker": {
     "updated": "2026-12-24",
     "projects": [
@@ -560,7 +560,7 @@
       "name": "Diario El Día",
       "url": "https://www.diarioeldia.cl/rss/salud/",
       "status": "ok",
-      "items_seen": 19,
+      "items_seen": 20,
       "errors": []
     },
     {

@@ -1,5 +1,20 @@
 [
   {
+    "authority": "Ministerio de Salud",
+    "captured_at": "2027-01-01T22:12:19-03:00",
+    "category": "actualidad",
+    "date": "2027-01-01",
+    "id": "minsal-noticias-33b85d4da0bbd22c70",
+    "medication": "",
+    "published": "2027-01-01",
+    "source_id": "minsal-noticias",
+    "source_type": "Fuente oficial",
+    "status": "Pendiente de revisión",
+    "summary": "Durante la jornada, autoridades regionales visitaron a la familia para felicitarla por la llegada de su primer hijo. A las 00:00 horas, justo cuando el reloj marcaba el comienzo del nuevo año 2027, el Hospital San Pablo de Coquimbo recibió al pequeño Elías, quien se transformó en el primer recién nacido en el sistema de […] La entrada Justo a la medianoche: Primer bebé del año 2027 en todo el país nació en Coquimbo se publicó primero en Ministerio de Salud de Chile .",
+    "title": "Justo a la medianoche: Primer bebé del año 2027 en todo el país nació en Coquimbo",
+    "url": "https://www.minsal.cl/justo-a-la-medianoche-primer-bebe-del-ano-2027-en-todo-el-pais-nacio-en-coquimbo"
+  },
+  {
     "authority": "Portal Red Salud",
     "captured_at": "2027-01-01T15:51:32-03:00",
     "category": "prensa",
@@ -28,6 +43,21 @@
     "summary": "",
     "title": "Boletas de garantía: una herramienta clave para participar en licitaciones del sector salud en Chile",
     "url": "https://portalprensasalud.cl/2027/01/01/boletas-de-garantia-licitaciones-sector-salud-chile"
+  },
+  {
+    "authority": "Diario El Día",
+    "captured_at": "2027-01-01T22:12:19-03:00",
+    "category": "prensa",
+    "date": "2027-01-01",
+    "id": "media-diarioeldia-66e684827cdf7752c7",
+    "medication": "",
+    "published": "2027-01-01",
+    "source_id": "media-diarioeldia",
+    "source_type": "Prensa",
+    "status": "Pendiente de revisión",
+    "summary": "",
+    "title": "Con sabor a hogar: pacientes del Hospital de Ovalle reciben el 2027 con una especial cena",
+    "url": "https://www.diarioeldia.cl/articulo/con-sabor-a-hogar-pacientes-del-hospital-de-ovalle-reciben-el-2027-con-una-especial-cena-ch-3a33a1abe889973e"
   },
   {
     "authority": "Portal Red Salud",
